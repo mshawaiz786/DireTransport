@@ -1,0 +1,717 @@
+@import "tailwindcss";
+
+/* Dark mode is driven by data-theme on <html> (set before paint by the theme script). */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ==========================================================================
+   Design tokens (PROJECT_BRIEF §14.4 – §14.6)
+   Every token below becomes a Tailwind utility, e.g. bg-brand, text-ink,
+   rounded-card, shadow-card, max-w-content, text-display.
+   Colors are provisional until the logo colors are confirmed; re-check
+   every text/background pair with a contrast tool when they change.
+   ========================================================================== */
+@theme {
+  /* Typography */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Brand */
+  --color-brand: #f05a28; /* primary brand color (client instruction 2026-11-28) */
+  --color-brand-strong: #f05a28; /* buttons, links, small orange text: same primary orange (client instruction; white on it is 3.4:1, see DECISIONS) */
+  --color-brand-stronger: #d94a1c; /* hover / pressed state: a darker shade of the same orange */
+  --color-on-brand: #ffffff; /* text/icons on brand-strong backgrounds (buttons) */
+  --color-brand-deep: #c2410c; /* Deep Orange (Brand Book p.11): fold shadows, pattern depth. White on it is 5.2:1 */
+  --color-stone: #f4f3f0; /* Stone (Brand Book p.11): warm white space behind brand elements */
+
+  /* Logo colourways (Brand Book p.8): full colour on light, reversed on dark. Decorative only */
+  --color-logo-stem: #111111;
+  --color-logo-lower: #c2410c;
+  --color-fold-quiet: #e4e2dd; /* quiet arrows in the fold mark (neutral, no peach) */
+  --color-fold-quiet-deep: #d4d1cb;
+
+  /* Neutrals */
+  --color-ink: #111111; /* headlines */
+  --color-text: #374151; /* body text */
+  --color-muted: #5f6673; /* secondary text. ≥4.9:1 on every light surface (was #6b7280: failed on tint) */
+  --color-tint: #f4f3f0; /* Stone (Brand Book p.11): soft section backgrounds, tiles, image placeholders. Was peach #fff4ef (client feedback 2026-11-29) */
+  --color-surface: #ffffff; /* main background */
+  --color-surface-muted: #f5f5f4; /* chips, header pills, input fills, hover fills */
+  --color-canvas: #f6f6f4; /* app-shell background (portal/admin) behind white cards */
+  --color-dark: #0f0f0f; /* testimonials, footer */
+  --color-dark-raised: #1c1c1c; /* cards and inputs on dark sections */
+  --color-dark-border: #2e2e2e; /* dividers on dark sections (decorative) */
+  --color-on-dark: #f9fafb; /* text on dark sections */
+  --color-on-dark-muted: #d1d5db;
+  --color-border: #e5e7eb; /* dividers, card borders (decorative) */
+  --color-border-strong: #858c98; /* form input borders: ≥3.1:1 on white, tint, surface-muted (was #9ca3af: failed) */
+
+  /* Status: always pair with an icon + text, never color alone */
+  --color-success: #15803d;
+  --color-success-soft: #f0fdf4;
+  --color-warning: #935f08; /* 5.4:1 on white, 4.9:1 on Stone (was #a16207: 4.4:1 on Stone) */
+  --color-warning-soft: #fefce8;
+  --color-error: #b91c1c;
+  --color-error-soft: #fef2f2;
+  --color-info: #1d4ed8;
+  --color-info-soft: #eff6ff;
+
+  /* Focus ring: ≥3:1 against white and tint (WCAG 2.4.13 / 1.4.11) */
+  --color-focus: #f05a28; /* 3.4:1 on white: meets the 3:1 non-text minimum */
+
+  /* Radius */
+  --radius-card: 1.25rem; /* 20px: softer, modern card corners (2026-11-28 redesign) */
+  --radius-card-sm: 0.875rem; /* 14px: inner cards, inputs, chips inside cards */
+  --radius-pill: 9999px;
+  --radius-panel: 1.75rem; /* 28px: auth brand panel (large framed surfaces only) */
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgb(17 17 17 / 0.04), 0 8px 24px -6px rgb(17 17 17 / 0.08);
+  --shadow-floating: 0 2px 4px rgb(17 17 17 / 0.04), 0 24px 48px -12px rgb(17 17 17 / 0.18);
+  --shadow-soft:
+    0 1px 2px rgb(17 17 17 / 0.05), 0 1px 1px rgb(17 17 17 / 0.03); /* dashboard cards, chips, active nav items */
+  --shadow-glow: 0 24px 60px -24px rgb(240 90 40 / 0.22); /* soft orange halo behind the hero booking card (toned down 2026-11-29: no peach wash) */
+
+  /* Layout */
+  --container-content: 100%; /* full width: only the thin gutters remain at the sides (client request) */
+  --container-wide: 100%; /* app shells (portal, admin) also run full width */
+  --container-prose: 42rem; /* comfortable reading width */
+
+  /* Extra breakpoints on top of Tailwind's sm/md/lg/xl/2xl (mobile-first, §14.7) */
+  --breakpoint-xs: 22.5rem; /* 360px */
+  --breakpoint-3xl: 120rem; /* 1920px */
+
+  /* Fluid type scale: scales smoothly from 320px to 1440px viewports */
+  --text-display: clamp(2.25rem, 1.5rem + 3.75vw, 4.5rem);
+  --text-display--line-height: 1.05;
+  --text-display--letter-spacing: -0.045em;
+  --text-display--font-weight: 600;
+  --text-h1: clamp(2rem, 1.6rem + 2vw, 3.25rem);
+  --text-h1--line-height: 1.1;
+  --text-h1--letter-spacing: -0.035em;
+  --text-h1--font-weight: 600;
+  --text-h2: clamp(1.75rem, 1.45rem + 1.5vw, 2.5rem);
+  --text-h2--line-height: 1.15;
+  --text-h2--letter-spacing: -0.025em;
+  --text-h2--font-weight: 600;
+  --text-h3: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-h3--line-height: 1.3;
+  --text-h3--letter-spacing: -0.015em;
+  --text-h3--font-weight: 600;
+  --text-body-lg: 1.125rem; /* 18px */
+  --text-body-lg--line-height: 1.6;
+  --text-body: 1rem; /* 16px minimum for body text (§14.3) */
+  --text-body--line-height: 1.5;
+  /* Big numbers in dashboard KPI cards (Shippera-style). */
+  --text-metric: clamp(2rem, 1.75rem + 1vw, 2.5rem);
+  --text-metric--line-height: 1.1;
+  --text-metric--letter-spacing: -0.035em;
+  --text-metric--font-weight: 500;
+  /* Giant decorative wordmark at the bottom of the footer (aria-hidden). */
+  --text-mega: clamp(2.5rem, 11vw, 15rem);
+  --text-mega--line-height: 0.8;
+  --text-mega--letter-spacing: -0.06em;
+  --text-mega--font-weight: 600;
+
+  /* Motion easings (utilities: ease-out-soft, ease-in-out-soft, ease-spring). See docs/DESIGN_GUIDELINES.md §9 */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1); /* default: things arriving / responding */
+  --ease-in-out-soft: cubic-bezier(0.65, 0, 0.35, 1); /* things moving from A to B */
+  --ease-in-soft: cubic-bezier(0.55, 0, 1, 0.45); /* things leaving */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1); /* small playful overshoot: toggles, badges only */
+}
+
+/* ==========================================================================
+   Dark theme (DESIGN_GUIDELINES §3.6). Same token names, dark values.
+   Every pair re-checked for WCAG AA (see guidelines §3.7).
+   ========================================================================== */
+:root {
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-brand: #f05a28; /* 5.5:1 on dark surface: usable for text here */
+  --color-brand-strong: #f05a28; /* same primary orange as light mode: 5.5:1 on dark surface */
+  --color-brand-stronger: #ff6f3d;
+  --color-on-brand: #ffffff;
+  --color-brand-deep: #c2410c;
+  --color-stone: #1a1714;
+  --color-logo-stem: #ffffff; /* reversed colourway on dark */
+  --color-logo-lower: #ff8a5c; /* "on dark backgrounds the lower plane lightens to #FF8A5C" */
+  --color-fold-quiet: #34322f;
+  --color-fold-quiet-deep: #2e2e2e;
+  --color-ink: #f5f5f4;
+  --color-text: #d6d3d1;
+  --color-muted: #a8a29e;
+  --color-tint: #1b1a18; /* warm neutral, no brown/peach cast */
+  --color-surface: #121212;
+  --color-surface-muted: #1e1e1e;
+  --color-canvas: #0b0b0b;
+  --color-dark: #0a0a0a;
+  --color-dark-raised: #1c1c1c;
+  --color-dark-border: #2e2e2e;
+  --color-border: #2e2e2e;
+  --color-border-strong: #7a7a7a;
+  --color-success: #4ade80;
+  --color-success-soft: #0f2a1a;
+  --color-warning: #facc15;
+  --color-warning-soft: #2a2410;
+  --color-error: #f87171;
+  --color-error-soft: #2d1414;
+  --color-info: #60a5fa;
+  --color-info-soft: #0f1a2e;
+  --color-focus: #f05a28;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.5), 0 8px 24px -6px rgb(0 0 0 / 0.5);
+  --shadow-floating: 0 2px 4px rgb(0 0 0 / 0.5), 0 24px 48px -12px rgb(0 0 0 / 0.7);
+  --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-glow: 0 30px 80px -24px rgb(240 90 40 / 0.35);
+}
+
+/* Smooth color change when the user switches theme (not on first paint). */
+html.theme-transition,
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+  transition:
+    background-color var(--motion-base) var(--ease-out-soft),
+    border-color var(--motion-base) var(--ease-out-soft),
+    color var(--motion-base) var(--ease-out-soft),
+    fill var(--motion-base) var(--ease-out-soft) !important;
+}
+
+/* ==========================================================================
+   Non-utility tokens (use with arbitrary values, e.g. duration-(--motion-base))
+   ========================================================================== */
+:root {
+  --motion-instant: 100ms; /* hover color, press feedback */
+  --motion-fast: 180ms; /* buttons, inputs, small UI */
+  --motion-base: 280ms; /* menus, tabs, accordions, cards */
+  --motion-slow: 480ms; /* page transitions, large panels */
+  --motion-slower: 800ms; /* scroll reveals, hero entrance */
+
+  --reveal-distance: 24px;
+  --parallax-distance: 8%;
+
+  /* Layering scale. Never use arbitrary z-index values. */
+  --z-base: 0;
+  --z-raised: 10; /* floating booking card over hero image */
+  --z-sticky: 40; /* sticky header */
+  --z-overlay: 60; /* mobile menu, drawers, dialogs backdrop */
+  --z-modal: 70;
+  --z-toast: 80;
+  --z-skip-link: 100;
+
+  --header-height: 4.5rem;
+
+  /*
+   * Side space (client request).
+   * Client request: on large screens the navbar sits 200px and the content 225px from each side.
+   * --gutter: page content.
+   * --gutter-app: header bar, portal and admin shells.
+   */
+  --gutter: 1rem;
+  --gutter-app: 1rem;
+}
+@media (min-width: 40rem) {
+  :root {
+    --gutter: 1.5rem;
+    --gutter-app: 1.5rem;
+  }
+}
+@media (min-width: 48rem) {
+  :root {
+    --gutter: 2rem;
+    --gutter-app: 2rem;
+  }
+}
+@media (min-width: 64rem) {
+  :root {
+    /* 48px at 1024px → 225px from 1600px. */
+    --gutter: clamp(3rem, calc(3rem + (100vw - 64rem) * 0.3073), 14.0625rem);
+    --gutter-app: 3rem;
+  }
+}
+@media (min-width: 80rem) {
+  :root {
+    /* 48px at 1280px → 200px from 1600px (the nav needs ~1180px, so it can't be 200px on smaller screens). */
+    --gutter-app: clamp(3rem, calc(3rem + (100vw - 80rem) * 0.475), 12.5rem);
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --header-height: 5rem;
+    --reveal-distance: 32px;
+    --parallax-distance: 12%;
+  }
+}
+
+/* ==========================================================================
+   Motion utilities. Progressive enhancement: content is ALWAYS visible when
+   the browser lacks scroll-driven animations or the user prefers reduced motion.
+   ========================================================================== */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    translate: 0 var(--reveal-distance);
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes reveal-scale {
+  from {
+    opacity: 0;
+    scale: 0.94;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+@keyframes parallax-y {
+  from {
+    translate: 0 calc(var(--parallax-distance) * -1);
+  }
+  to {
+    translate: 0 var(--parallax-distance);
+  }
+}
+
+@keyframes route-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Fade + rise as the element scrolls into view. Stagger siblings with style={{ "--reveal-index": i }}. */
+/* Native <select> chevron (DESIGN_GUIDELINES §11, every dropdown). A utility, not an arbitrary Tailwind value:
+   the SVG has spaces, which split class names, so the old bg-[url(...)] never compiled. */
+@utility select-chevron {
+  appearance: none;
+  padding-right: 2.75rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23555555' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.875rem center;
+  background-size: 1.25rem;
+  [data-theme="dark"] & {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d6d3d1' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  }
+}
+
+@utility reveal {
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry calc(var(--reveal-index, 0) * 6%) cover calc(22% + var(--reveal-index, 0) * 6%);
+    }
+  }
+}
+
+/* Same, scaling up instead of rising: images, cards, the branded object image. */
+@utility reveal-scale {
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      animation: reveal-scale linear both;
+      animation-timeline: view();
+      animation-range: entry calc(var(--reveal-index, 0) * 6%) cover calc(26% + var(--reveal-index, 0) * 6%);
+    }
+  }
+}
+
+/* Parallax for media inside an overflow-hidden frame. Scaled up so edges never show. */
+@utility parallax {
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      scale: 1.2;
+      animation: parallax-y linear both;
+      animation-timeline: view();
+      animation-range: cover;
+      will-change: translate;
+    }
+  }
+}
+
+/* Animated SVG route lines (Europe map). Needs pathLength="1" on the <path>. Pausable (WCAG 2.2.2).
+   Inside an <InView> wrapper the lines wait until it scrolls into view (only when JS runs). */
+@utility route-line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  @media (prefers-reduced-motion: no-preference) {
+    stroke-dashoffset: 1;
+    animation: route-draw 2.4s var(--ease-in-out-soft) forwards;
+    animation-delay: calc(var(--route-index, 0) * 180ms);
+    [data-motion-paused] & {
+      animation-play-state: paused;
+    }
+    @media (scripting: enabled) {
+      [data-in-view-trigger]:not([data-in-view]) & {
+        animation-play-state: paused;
+      }
+    }
+  }
+}
+
+/* Faint square grid behind heroes and panels (Lumi / Tracklane reference). Decorative only. */
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--color-border) 70%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-border) 70%, transparent) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+}
+
+/* Soft orange glow blob (hero booking card, CTA). Put on an aria-hidden absolutely positioned element. */
+@utility glow-brand {
+  background: radial-gradient(closest-side, color-mix(in oklab, var(--color-brand) 55%, transparent), transparent);
+  filter: blur(48px);
+}
+
+/*
+ * Active navigation item (legal sidebar, portal and admin menus): dark gradient pill with a faint
+ * orange glow in the corner. Pair with text-on-dark. In dark mode a hairline keeps it off the surface.
+ */
+@utility bg-active-dark {
+  background-color: var(--color-dark);
+  background-image:
+    radial-gradient(120% 140% at 0% 0%, color-mix(in oklab, var(--color-brand) 22%, transparent), transparent 55%),
+    linear-gradient(135deg, var(--color-dark-raised), var(--color-dark));
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.08),
+    0 6px 16px -8px rgb(17 17 17 / 0.45);
+}
+
+/* ==========================================================================
+   Brand patterns (Brand Book v1.0 pp.16–19, DESIGN_GUIDELINES §8.5, §10.20).
+   All decorative: put them on aria-hidden elements, never behind body text
+   ("use it sparingly, never behind text"). Inline SVG only: no external requests.
+   ========================================================================== */
+
+/* Dot matrix: quiet texture for maps and the "across Europe" story. Light or dark surfaces. */
+@utility pattern-dots {
+  background-image: radial-gradient(
+    circle,
+    color-mix(in oklab, var(--color-border-strong) 55%, transparent) 1.25px,
+    transparent 1.75px
+  );
+  background-size: 1.5rem 1.5rem;
+}
+
+/* Fold: the main pattern, made from the logo's planes. Orange panels only. */
+@utility pattern-fold {
+  background-color: var(--color-brand);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='48' viewBox='0 0 56 48'%3E%3Cpath d='M10 4h11l13 16H23z' fill='%23f7956f'/%3E%3Cpath d='M23 20h11L21 36H10z' fill='%23c2410c'/%3E%3C/svg%3E");
+  background-size: 3.5rem 3rem;
+}
+
+/* Fold line: quiet outline version for light backgrounds. */
+@utility pattern-fold-line {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='48' viewBox='0 0 56 48'%3E%3Cpath d='M10 4h11l13 16-13 16H10l13-16z' fill='none' stroke='%23111111' stroke-opacity='.14' stroke-width='1.25' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size: 3.5rem 3rem;
+}
+
+/* Route: dashed routes and stops at the logo's 51° angle. Dark backgrounds. */
+@utility pattern-route {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='79' viewBox='0 0 64 79'%3E%3Cpath d='M0 79 64 0' stroke='%23f05a28' stroke-opacity='.55' stroke-width='1.5' stroke-dasharray='5 6'/%3E%3Ccircle cx='32' cy='39.5' r='2.25' fill='%23ffffff' fill-opacity='.7'/%3E%3C/svg%3E");
+  background-size: 4rem 4.9375rem;
+}
+
+/* Tape: the symbol on repeat. Orange strips (tape, trims), never large areas. */
+@utility pattern-tape {
+  background-color: var(--color-brand);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='40' viewBox='0 0 48 40'%3E%3Cg transform='translate(10 9) scale(.34)'%3E%3Crect width='14' height='64' fill='%23ffffff'/%3E%3Cpath d='M20 0h22l26 32H46z' fill='%23ffffff'/%3E%3Cpath d='M46 32h22L42 64H20z' fill='%23ffd2bf'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 3rem 2.5rem;
+}
+
+/* Arrow field: small chevrons that point onward. Light (tint / stone) backgrounds. */
+@utility pattern-arrows {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='m14 13 5 5-5 5' fill='none' stroke='%23c2410c' stroke-opacity='.35' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size: 2.25rem 2.25rem;
+}
+
+/* Arrows for dark panels (DarkPageHeader): the brighter brand orange so the chevrons read on near-black. */
+@utility pattern-arrows-dark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='m14 13 5 5-5 5' fill='none' stroke='%23f05a28' stroke-opacity='.4' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size: 2.25rem 2.25rem;
+}
+
+/* Stem rhythm: bars from the logo's stem. Thin dividers and header strips. */
+@utility pattern-stem {
+  background-image: linear-gradient(
+    to right,
+    var(--color-logo-stem) 0 6px,
+    transparent 6px 14px,
+    var(--color-logo-stem) 14px 17px,
+    transparent 17px 24px,
+    var(--color-brand) 24px 32px,
+    transparent 32px 40px,
+    var(--color-logo-stem) 40px 44px,
+    transparent 44px 50px,
+    var(--color-logo-stem) 50px 52px,
+    transparent 52px 64px
+  );
+  background-size: 64px 100%;
+}
+
+/* Diagonal cut: panels end in the logo's 51° angle (tan 51° ≈ 1.235), never a random slant. */
+@utility cut-51 {
+  --cut: 3.5rem;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut) / 1.235) 100%, 0 100%);
+}
+
+/* Hanging container: swings gently as it scrolls through the viewport (scroll-linked, so it never
+   moves on its own: WCAG 2.2.2). Pivot is the crane hook at the top centre. */
+@keyframes container-swing {
+  0% {
+    rotate: -3deg;
+  }
+  45% {
+    rotate: 1.6deg;
+  }
+  75% {
+    rotate: -0.6deg;
+  }
+  100% {
+    rotate: 0deg;
+  }
+}
+@utility swing {
+  transform-origin: 50% 0;
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      animation: container-swing linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 55%;
+    }
+  }
+}
+
+/* Pulse on the "current step" dot in tracking timelines. 3 × 1.6s, so it stops within 5s (WCAG 2.2.2). */
+@keyframes ping-soft {
+  75%,
+  100% {
+    scale: 2.2;
+    opacity: 0;
+  }
+}
+@utility ping {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: ping-soft 1.6s var(--ease-out-soft) 3 both;
+  }
+}
+
+/* Feedback (skeletons, toasts). */
+@keyframes skeleton-pulse {
+  50% {
+    opacity: 0.55;
+  }
+}
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+}
+
+/* Dropdown panels (DisclosureMenu). */
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    translate: 0 -6px;
+  }
+}
+
+/* Auth brand panel (DESIGN_GUIDELINES §12 "Auth"): soft glow → brand orange → near-black.
+   Always dark in both themes, like the footer; text sits in the dark lower half (≥ 7:1). */
+.auth-panel {
+  background-color: var(--color-dark);
+  background-image:
+    radial-gradient(120% 45% at 50% 0%, color-mix(in oklab, var(--color-brand) 35%, white) 0%, transparent 70%),
+    linear-gradient(
+      180deg,
+      color-mix(in oklab, var(--color-brand) 70%, white) 0%,
+      var(--color-brand) 22%,
+      color-mix(in oklab, var(--color-brand) 45%, var(--color-dark)) 45%,
+      color-mix(in oklab, var(--color-brand) 12%, var(--color-dark)) 65%,
+      var(--color-dark) 88%
+    );
+}
+
+/* Header gains a shadow once the page scrolls (CSS scroll timeline, no JS). */
+@keyframes header-elevate {
+  to {
+    box-shadow: var(--shadow-card);
+    border-color: var(--color-border);
+  }
+}
+
+@utility header-elevate {
+  @supports (animation-timeline: scroll()) {
+    border-color: transparent;
+    animation: header-elevate linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 64px;
+  }
+}
+
+/* Mobile menu (<dialog>): fade + slide in, background scroll locked while open. */
+.mobile-menu {
+  opacity: 0;
+  translate: 0 -12px;
+  transition:
+    opacity var(--motion-base) var(--ease-out-soft),
+    translate var(--motion-base) var(--ease-out-soft),
+    overlay var(--motion-base) allow-discrete,
+    display var(--motion-base) allow-discrete;
+}
+.mobile-menu[open] {
+  opacity: 1;
+  translate: 0 0;
+}
+@starting-style {
+  .mobile-menu[open] {
+    opacity: 0;
+    translate: 0 -12px;
+  }
+}
+.mobile-menu::backdrop {
+  background: rgb(15 15 15 / 0.4);
+}
+html:has(.mobile-menu[open]) {
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   Page transitions (React <ViewTransition>, built into React 19 / Next 16)
+   Class names are passed via <ViewTransition enter/exit>. See guidelines §9.4.
+   ========================================================================== */
+::view-transition-old(.page-fade) {
+  animation: var(--motion-fast) var(--ease-in-soft) both vt-fade-out;
+}
+::view-transition-new(.page-fade) {
+  animation: var(--motion-slow) var(--ease-out-soft) var(--motion-fast) both vt-rise-in;
+}
+::view-transition-old(.step-forward) {
+  animation: var(--motion-base) var(--ease-in-out-soft) both vt-slide-out-left;
+}
+::view-transition-new(.step-forward) {
+  animation: var(--motion-base) var(--ease-in-out-soft) both vt-slide-in-right;
+}
+::view-transition-old(.step-back) {
+  animation: var(--motion-base) var(--ease-in-out-soft) both vt-slide-out-right;
+}
+::view-transition-new(.step-back) {
+  animation: var(--motion-base) var(--ease-in-out-soft) both vt-slide-in-left;
+}
+/* The header is the fixed anchor: it never animates during navigation. */
+::view-transition-group(site-header) {
+  animation: none;
+  z-index: 100;
+}
+
+@keyframes vt-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-rise-in {
+  from {
+    opacity: 0;
+    translate: 0 16px;
+  }
+}
+@keyframes vt-slide-out-left {
+  to {
+    opacity: 0;
+    translate: -48px 0;
+  }
+}
+@keyframes vt-slide-in-right {
+  from {
+    opacity: 0;
+    translate: 48px 0;
+  }
+}
+@keyframes vt-slide-out-right {
+  to {
+    opacity: 0;
+    translate: 48px 0;
+  }
+}
+@keyframes vt-slide-in-left {
+  from {
+    opacity: 0;
+    translate: -48px 0;
+  }
+}
+
+/* Reduced motion: keep a quick crossfade (no movement), so the change is still perceivable. */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 120ms !important;
+    animation-delay: 0ms !important;
+    translate: none !important;
+  }
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    /* Keeps anchored/focused content clear of the sticky header (WCAG 2.4.11). */
+    scroll-padding-top: var(--header-height, 5rem);
+  }
+
+  body {
+    @apply bg-surface font-sans text-body text-text antialiased;
+    min-height: 100dvh;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-ink;
+    text-wrap: balance;
+    /* Long compound words (German, Dutch, Polish) in large headings must never overflow small screens. */
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  img,
+  svg,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Visible focus everywhere, keyboard only. */
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* Respect reduced motion (WCAG 2.3.3 / PROJECT_BRIEF §10). */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

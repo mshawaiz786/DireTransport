@@ -1,0 +1,2128 @@
+{
+  "Metadata": {
+    "title": "Dire Transport",
+    "description": "Kurierlieferungen in ganz Europa online buchen. Endpreis inkl. MwSt. sofort sehen, in wenigen Schritten buchen und jede Sendung verfolgen."
+  },
+  "Common": {
+    "skipToContent": "Zum Hauptinhalt springen",
+    "language": "Sprache",
+    "mainNavigation": "Hauptnavigation",
+    "documents": {
+      "preview": "Vorschau",
+      "previewName": "Vorschau: {name}",
+      "newTab": "(öffnet in neuem Tab)",
+      "label": "Versandlabel",
+      "invoice": "Rechnung"
+    }
+  },
+  "NotFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "backHome": "Zur Startseite",
+    "popular": "Beliebte Seiten"
+  },
+  "Error": {
+    "title": "Etwas ist schiefgelaufen",
+    "description": "Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es erneut.",
+    "retry": "Erneut versuchen"
+  },
+  "Brand": {
+    "homeLabel": "Dire Transport – Startseite"
+  },
+  "Navigation": {
+    "home": "Startseite",
+    "services": "Leistungen",
+    "allServices": "Alle Leistungen",
+    "tracking": "Sendungsverfolgung",
+    "business": "Geschäftskunden",
+    "support": "Hilfe",
+    "about": "Über uns",
+    "login": "Anmelden",
+    "menu": "Menü",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "callUs": "Rufen Sie uns an",
+    "changeLanguage": "Sprache ändern",
+    "mobileNavigation": "Mobile Navigation",
+    "theme": "Farbschema"
+  },
+  "Services": {
+    "items": {
+      "parcels": {
+        "title": "Pakete"
+      },
+      "documents": {
+        "title": "Dokumente"
+      },
+      "express": {
+        "title": "Express"
+      },
+      "pallets": {
+        "title": "Paletten"
+      },
+      "businessShipping": {
+        "title": "Geschäftsversand"
+      }
+    }
+  },
+  "Footer": {
+    "tagline": "Kurierlieferungen in ganz Europa, online gebucht.",
+    "servicesHeading": "Leistungen",
+    "companyHeading": "Unternehmen",
+    "helpHeading": "Hilfe",
+    "legalHeading": "Rechtliches",
+    "contactHeading": "Kontakt",
+    "languageHeading": "Sprache",
+    "pricing": "Preise",
+    "destinations": "Zielländer",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "faq": "FAQ",
+    "packingGuide": "Verpackungsratgeber",
+    "prohibitedItems": "Verbotene Artikel",
+    "insurance": "Versicherung",
+    "legalNotice": "Impressum",
+    "privacy": "Datenschutzerklärung",
+    "terms": "AGB",
+    "cancellationPolicy": "Widerrufsbelehrung",
+    "accessibility": "Barrierefreiheit",
+    "cookieSettings": "Cookie-Einstellungen",
+    "copyright": "© {year} {name}",
+    "footerNavigation": "Fußzeilen-Navigation",
+    "legalNavigation": "Rechtliche Informationen"
+  },
+  "AppBadges": {
+    "appStore": "Laden im App Store",
+    "googlePlay": "Jetzt bei Google Play",
+    "scanToDownload": "Scannen, um die App zu laden"
+  },
+  "Feedback": {
+    "loading": "Wird geladen …",
+    "loadingPage": "Seite wird geladen …",
+    "notifications": "Benachrichtigungen",
+    "close": "Schließen",
+    "retry": "Erneut versuchen",
+    "genericError": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+    "offline": "Sie scheinen offline zu sein. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+  },
+  "Home": {
+    "meta": {
+      "title": "Kurierversand in ganz Europa: Sofortpreis, online buchen",
+      "description": "Erhalten Sie sofort einen Preis für Kurierlieferungen in ganz Europa und buchen Sie in wenigen Schritten, ohne Konto. Verfolgen Sie jede Sendung online."
+    },
+    "hero": {
+      "title": "Kurier in ganz Europa, <highlight>Preis in Sekunden</highlight>",
+      "description": "Sagen Sie uns, wohin es geht und wie schwer es ist. Sie sehen sofort den Endpreis und buchen in wenigen Schritten, ganz ohne Konto.",
+      "secondaryCta": "Alle Preise ansehen",
+      "imageAlt": "Kurierfahrzeug in einer europäischen Innenstadt",
+      "trust": {
+        "noAccount": "Kein Konto nötig",
+        "vat": "Preise inkl. MwSt.",
+        "payment": "Sichere Online-Zahlung"
+      },
+      "badge": "Kurierversand in ganz Europa",
+      "trackCta": "Sendung verfolgen",
+      "chipPrice": "Endpreis inkl. MwSt.",
+      "chipTracking": "Jeden Schritt online verfolgen",
+      "bannerTitle": "Von der Abholung bis zur Haustür",
+      "bannerText": "Online buchen, Paket übergeben und jeden Schritt bis zur Zustellung verfolgen.",
+      "preview": {
+        "label": "Beispiel der Sendungsverfolgung",
+        "title": "Sendungsverfolgung",
+        "example": "Beispiel",
+        "idLabel": "Sendungsnummer"
+      },
+      "howLink": "So funktioniert's"
+    },
+    "services": {
+      "eyebrow": "Leistungen",
+      "title": "Eine einfache Buchung",
+      "subtitle": "für jede Art von Sendung",
+      "description": "Vom einzelnen Umschlag bis zur ganzen Palette: Wählen Sie, was Sie versenden, und erhalten Sie Ihren Preis.",
+      "carouselLabel": "Unsere Leistungen",
+      "previous": "Vorherige Leistungen",
+      "next": "Weitere Leistungen",
+      "viewAll": "Alle Leistungen",
+      "imageAlt": "Sendung: {service}"
+    },
+    "about": {
+      "eyebrow": "Über uns",
+      "description": "Wir sind ein Kurierdienst für Privat- und Geschäftskunden, die in ganz Europa versenden: ein klarer Preis vor der Buchung, einfache Online-Buchung und Tracking von der Abholung bis zur Zustellung.",
+      "imageAlt": "Dire-Transport-Paket bereit zur Abholung",
+      "features": {
+        "europe": "Lieferung in ganz Europa",
+        "price": "Sofortpreis, keine versteckten Kosten",
+        "tracking": "Live-Sendungsverfolgung",
+        "payment": "Sichere Zahlung"
+      },
+      "statement": "Bei Dire Transport machen wir <highlight>Kurierversand in ganz Europa</highlight> einfach. <muted>Preis in Sekunden, Buchung ohne Konto und jeden Schritt online verfolgen, von der Abholung bis zur Haustür.</muted>",
+      "cardTitle": "Vom Umschlag bis zur Palette",
+      "cardText": "Pakete, Dokumente, Express und Paletten, alles auf dieselbe einfache Weise gebucht."
+    },
+    "why": {
+      "eyebrow": "Warum wir",
+      "title": "Versand ganz einfach",
+      "subtitle": "vom ersten Preis bis zur Zustellung",
+      "description": "Alles, was Sie zum Versenden brauchen, ohne Anrufe, Papierkram oder Überraschungen an der Kasse.",
+      "imageAlt": "Kurier lädt Pakete in einen Transporter",
+      "items": {
+        "guest": {
+          "title": "Als Gast buchen",
+          "text": "Nur Ihre E-Mail-Adresse ist nötig. Wir richten ein Konto für Sie ein, damit Sie Sendungen verfolgen und Rechnungen herunterladen können.",
+          "link": "So funktioniert die Buchung"
+        },
+        "prices": {
+          "title": "Klare Endpreise",
+          "text": "Sie sehen den vollständigen Preis inklusive MwSt. und aller Zuschläge, bevor Sie bezahlen.",
+          "link": "Preise ansehen"
+        },
+        "tracking": {
+          "title": "Jeden Schritt verfolgen",
+          "text": "Verfolgen Sie Ihre Sendung online mit Ihrer Sendungsnummer und erhalten Sie Updates per E-Mail.",
+          "link": "Sendung verfolgen"
+        },
+        "business": {
+          "title": "Bereit für Unternehmen",
+          "text": "Buchen Sie als Firma, geben Sie Ihre USt-IdNr. an und erhalten Sie Rechnungen, die Ihre Buchhaltungssoftware lesen kann.",
+          "link": "Geschäftsversand"
+        }
+      },
+      "cta": "Preis berechnen"
+    },
+    "coverage": {
+      "eyebrow": "Liefergebiet",
+      "title": "Zustellung in ganz Europa",
+      "description": "Buchen Sie Kurierlieferungen innerhalb eines Landes oder zwischen europäischen Ländern mit wenigen Klicks, mit Preis vor der Buchung.",
+      "countriesHeading": "Länder, in die wir liefern",
+      "countriesPlaceholder": "Alle 27 EU-Länder, von Portugal bis Finnland.",
+      "viewAll": "Alle Zielländer"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Häufige Fragen",
+      "viewAll": "Alle Fragen",
+      "items": {
+        "account": {
+          "q": "Brauche ich ein Konto zum Buchen?",
+          "a": "Nein. Sie brauchen nur eine E-Mail-Adresse. Wir legen automatisch ein Konto für Sie an, damit Sie Ihre Sendung verfolgen und Ihre Rechnung herunterladen können, und senden Ihnen einen Link zum Festlegen eines Passworts."
+        },
+        "price": {
+          "q": "Wie wird der Preis berechnet?",
+          "a": "Der Preis hängt von Strecke, Gewicht und gewähltem Service ab. Sie sehen den Endpreis inklusive MwSt. und aller Zuschläge, bevor Sie bezahlen."
+        },
+        "countries": {
+          "q": "In welche Länder liefern Sie?",
+          "a": "Wir liefern innerhalb und zwischen allen 27 EU-Ländern. Alle Länder mit Preisen und Lieferinfos finden Sie auf unserer Zielländer-Seite."
+        },
+        "tracking": {
+          "q": "Wie verfolge ich meine Sendung?",
+          "a": "Geben Sie Ihre Sendungsnummer auf der Seite Sendungsverfolgung ein. Sie können mehrere Sendungen gleichzeitig verfolgen."
+        },
+        "prohibited": {
+          "q": "Gibt es Dinge, die ich nicht versenden darf?",
+          "a": "Ja, manche Artikel dürfen nicht per Kurier versendet werden. Bitte prüfen Sie vor der Buchung die Liste der verbotenen Artikel."
+        }
+      },
+      "description": "Schnelle Antworten zu Buchung, Preisen und Sendungsverfolgung."
+    },
+    "cta": {
+      "title": "Bereit zum Versenden?",
+      "text": "Preis in Sekunden berechnen und in wenigen Schritten buchen.",
+      "button": "Preis berechnen",
+      "track": "Sendung verfolgen"
+    },
+    "app": {
+      "eyebrow": "App",
+      "title": "Ihre Sendungen in der Hosentasche",
+      "text": "Buchen, verfolgen und verwalten Sie Ihre Sendungen mit der Dire-Transport-App.",
+      "imageAlt": "Dire-Transport-App auf einem Smartphone"
+    },
+    "journey": {
+      "eyebrow": "So funktioniert's",
+      "title": "Die Reise eines Pakets durch Europa",
+      "intro": "Vom ersten Preis bis zur Haustür, in vier einfachen Schritten.",
+      "steps": {
+        "price": {
+          "title": "Preis berechnen",
+          "text": "Abholort, Ziel und Gewicht eingeben und sofort den Preis sehen."
+        },
+        "pickup": {
+          "title": "Wir holen es ab",
+          "text": "Wählen Sie einen passenden Abholtermin, und wir holen Ihr Paket an der angegebenen Adresse ab."
+        },
+        "track": {
+          "title": "Live verfolgen",
+          "text": "Verfolgen Sie Ihr Paket bei jedem Schritt, von der Abholung bis zur Zustellung."
+        },
+        "delivered": {
+          "title": "Zugestellt",
+          "text": "Ihr Paket kommt an der Haustür an. Das war's."
+        }
+      },
+      "cta": "Preis berechnen",
+      "cities": {
+        "berlin": "Berlin",
+        "brussels": "Brüssel",
+        "paris": "Paris"
+      },
+      "graphics": {
+        "priceTitle": "Ihr Preis",
+        "example": "Beispiel",
+        "upTo": "Paket bis {kg} kg",
+        "vat": "inkl. MwSt.",
+        "pickupTitle": "Abholung geplant",
+        "pickupText": "Wir holen es an Ihrer Tür ab.",
+        "deliveredTitle": "Zugestellt",
+        "deliveredText": "An der Haustür übergeben."
+      }
+    },
+    "portal": {
+      "eyebrow": "Kundenkonto",
+      "title": "Alle Sendungen, Rechnungen und Adressen <highlight>an einem Ort</highlight>",
+      "description": "Buchen geht auch ohne Konto. Mit Konto bleibt alles beisammen und die nächste Buchung dauert Sekunden.",
+      "benefits": {
+        "tracking": {
+          "title": "Live-Status jeder Sendung",
+          "text": "Sehen Sie, wo jedes Paket ist – von der Buchung bis zur Zustellung, ohne Sendungsnummern einzugeben."
+        },
+        "invoices": {
+          "title": "Rechnungen zum Herunterladen",
+          "text": "Jede Rechnung als PDF, für Geschäftskonten zusätzlich als E-Rechnung (XML)."
+        },
+        "addresses": {
+          "title": "Schneller buchen mit dem Adressbuch",
+          "text": "Speichern Sie Absender und Empfänger einmal und füllen Sie Buchungen mit wenigen Klicks aus – oder buchen Sie eine frühere Sendung erneut."
+        },
+        "spend": {
+          "title": "Ihre Ausgaben auf einen Blick",
+          "text": "Wöchentliche Ausgaben, offene Rechnungen und zugestellte Sendungen – berechnet aus Ihren eigenen Buchungen."
+        }
+      },
+      "create": "Konto erstellen",
+      "login": "Anmelden",
+      "optional": "Ein Konto ist optional: Sie können jederzeit als Gast buchen.",
+      "imageAlt": "Das Dire-Transport-Kundenkonto: Übersicht mit aktiven Sendungen, Zustellungen im Monat, Monatsausgaben, offenen Rechnungen, Ausgabendiagramm und Live-Tracking einer Sendung.",
+      "caption": "Screenshot des Kundenkontos mit Demodaten."
+    }
+  },
+  "BookingWidget": {
+    "label": "Preis berechnen oder Sendung verfolgen",
+    "tabs": {
+      "send": "Paket versenden",
+      "track": "Verfolgen"
+    },
+    "from": "Von",
+    "to": "Nach",
+    "country": "Land",
+    "postcode": "PLZ",
+    "weight": "Gewicht",
+    "weightUpTo": "bis {weight} kg",
+    "exactWeightNote": "Genaues Gewicht und Maße können Sie im nächsten Schritt angeben.",
+    "service": "Service",
+    "services": {
+      "standard": "Standard",
+      "express": "Express"
+    },
+    "price": "Ihr Preis",
+    "priceHint": "Wählen Sie Strecke und Gewicht, um Ihren Preis zu sehen.",
+    "calculating": "Preis wird berechnet …",
+    "vatIncluded": "inkl. MwSt.",
+    "priceError": "Wir konnten gerade keinen Preis berechnen.",
+    "routeUnavailable": "Diese Strecke ist nicht buchbar.",
+    "demoNotice": "Beispielpreis: Endpreise werden zum Start bestätigt.",
+    "continue": "Weiter",
+    "trackLabel": "Sendungsnummern",
+    "trackHint": "Geben Sie eine oder mehrere Nummern ein, getrennt durch Kommas oder Zeilenumbrüche.",
+    "trackButton": "Verfolgen",
+    "needHelp": "Brauchen Sie Hilfe?",
+    "errors": {
+      "countryRequired": "Wählen Sie ein Land.",
+      "postcodeRequired": "Geben Sie eine Postleitzahl ein.",
+      "weightRequired": "Wählen Sie ein Gewicht.",
+      "trackRequired": "Geben Sie mindestens eine Sendungsnummer ein."
+    },
+    "scope": {
+      "legend": "Zustellung",
+      "domestic": "Innerhalb eines Landes",
+      "international": "In ein anderes Land"
+    }
+  },
+  "ServiceDescriptions": {
+    "parcels": "Kartons und Pakete, von Tür zu Tür abgeholt und zugestellt.",
+    "documents": "Verträge, Urkunden und andere wichtige Unterlagen.",
+    "express": "Für Sendungen, die nicht warten können.",
+    "pallets": "Größere und schwerere Waren auf einer Palette.",
+    "businessShipping": "Regelmäßiger Versand für Unternehmen, mit Monatsrechnung."
+  },
+  "BookingFlow": {
+    "meta": {
+      "quoteTitle": "Preis berechnen",
+      "detailsTitle": "Sendungsdetails",
+      "paymentTitle": "Prüfen und bezahlen",
+      "confirmationTitle": "Buchung bestätigt"
+    },
+    "header": {
+      "help": "Hilfe",
+      "secure": "Sicherer Bestellvorgang"
+    },
+    "progress": {
+      "label": "Buchungsfortschritt",
+      "step": "Schritt {current} von {total}",
+      "steps": {
+        "quote": "Preis",
+        "details": "Details",
+        "payment": "Bezahlen"
+      },
+      "completed": "erledigt"
+    },
+    "common": {
+      "continue": "Weiter",
+      "back": "Zurück",
+      "edit": "Ändern",
+      "optional": "optional",
+      "errorSummary": "Bitte korrigieren Sie Folgendes:",
+      "sessionExpiredTitle": "Ihre Buchungssitzung ist abgelaufen",
+      "sessionExpiredText": "Wir konnten die Angaben zu Ihrer Buchung nicht finden. Bitte beginnen Sie erneut, es dauert nur eine Minute.",
+      "startAgain": "Neu beginnen",
+      "loading": "Ihre Buchung wird geladen …"
+    },
+    "quote": {
+      "title": "Wohin geht die Sendung?",
+      "intro": "Wählen Sie Strecke, Gewicht und Service. Sie sehen sofort Ihren Endpreis.",
+      "from": "Von",
+      "to": "Nach",
+      "country": "Land",
+      "postcode": "Postleitzahl",
+      "postcodeHint": "Zum Beispiel {example}",
+      "weight": "Gewicht",
+      "byCategory": "Gewichtsklasse",
+      "exact": "Genaues Gewicht und Maße",
+      "weightUpTo": "bis {weight} kg",
+      "exactWeight": "Gewicht (kg)",
+      "length": "Länge (cm)",
+      "width": "Breite (cm)",
+      "height": "Höhe (cm)",
+      "service": "Service",
+      "services": {
+        "standard": {
+          "title": "Standard",
+          "description": "Unsere reguläre Zustellung."
+        },
+        "express": {
+          "title": "Express",
+          "description": "Schnellere Zustellung für eilige Sendungen."
+        }
+      },
+      "scope": {
+        "legend": "Zustellung",
+        "domestic": "Innerhalb eines Landes",
+        "international": "In ein anderes Land"
+      },
+      "fromPostcode": "Postleitzahl Abholung",
+      "toPostcode": "Postleitzahl Zustellung"
+    },
+    "summary": {
+      "title": "Ihre Sendung",
+      "route": "Strecke",
+      "weight": "Gewicht",
+      "service": "Service",
+      "total": "Gesamt",
+      "vatIncluded": "inkl. {rate} % MwSt. ({amount})",
+      "lines": {
+        "base": "Versand",
+        "express": "Express-Zuschlag",
+        "insurance": "Zusatzversicherung"
+      },
+      "calculating": "Preis wird berechnet …",
+      "unavailable": "Für diese Strecke und dieses Gewicht ist kein Preis verfügbar.",
+      "demoNotice": "Beispielpreis: Endpreise werden zum Start bestätigt.",
+      "withinCountry": "Innerhalb von {country}"
+    },
+    "details": {
+      "title": "Sendungsdetails",
+      "intro": "Sagen Sie uns, wer versendet, wer empfängt und wann wir abholen sollen.",
+      "sender": "Absender",
+      "recipient": "Empfänger",
+      "name": "Vollständiger Name",
+      "company": "Firma",
+      "street": "Straße und Hausnummer",
+      "postcode": "Postleitzahl",
+      "city": "Ort",
+      "country": "Land",
+      "pickup": "Abholung",
+      "pickupDate": "Abholdatum",
+      "pickupDateHint": "Nur werktags, außer an Feiertagen. Bis 12:00 Uhr buchen für Abholung am selben Tag.",
+      "pickupSlot": "Zeitfenster",
+      "slot": "{from}–{to} Uhr",
+      "contentsHeading": "Inhalt",
+      "contents": "Was versenden Sie?",
+      "contentsHint": "Zum Beispiel: Bücher, Kleidung, Ersatzteile.",
+      "declaredValue": "Warenwert (€)",
+      "declaredValueHint": "Für Versicherung und Zoll.",
+      "extraInsurance": "Zusatzversicherung hinzufügen",
+      "extraInsuranceHint": "Deckt den angegebenen Warenwert bis 2.500 € gegen Verlust und Beschädigung, ab 4,90 €. Der genaue Preis wird vor dem Bezahlen angezeigt.",
+      "customs": "Zoll",
+      "customsIntro": "Diese Sendung verlässt das EU-Zollgebiet, daher brauchen wir ein paar weitere Angaben.",
+      "customsReason": "Grund der Ausfuhr",
+      "customsReasons": {
+        "gift": "Geschenk",
+        "sale": "Warenverkauf",
+        "documents": "Dokumente",
+        "return": "Rücksendung",
+        "other": "Sonstiges"
+      },
+      "tariffCode": "Zolltarifnummer (HS)",
+      "contact": "Ihre Kontaktdaten",
+      "email": "E-Mail",
+      "emailHint": "Hierhin senden wir Ihre Bestätigung und Updates zur Sendung.",
+      "contactPhone": "Telefon",
+      "phoneHint": "Damit der Kurier Sie bei Bedarf erreichen kann.",
+      "business": "Als Unternehmen buchen",
+      "businessHint": "Firmendaten auf der Rechnung angeben.",
+      "companyName": "Firmenname",
+      "vatId": "USt-IdNr.",
+      "vatIdHint": "Zum Beispiel DE123456789. Wir prüfen sie über den EU-Dienst VIES.",
+      "poReference": "Bestell- oder Referenznummer",
+      "leitwegId": "Leitweg-ID",
+      "leitwegIdHint": "Nur für öffentliche Auftraggeber in Deutschland.",
+      "billing": "Rechnungsadresse",
+      "billingSame": "Rechnungsadresse entspricht der Absenderadresse"
+    },
+    "payment": {
+      "title": "Prüfen und bezahlen",
+      "intro": "Prüfen Sie Ihre Buchung und wählen Sie dann eine Zahlungsart.",
+      "review": "Ihre Buchung",
+      "route": "Strecke und Service",
+      "addresses": "Adressen",
+      "pickup": "Abholung",
+      "contact": "Kontakt",
+      "account": "Ihr Konto",
+      "accountText": "Wir legen ein Konto für {email} an, damit Sie Ihre Sendung verfolgen und Ihre Rechnung herunterladen können. Sie erhalten per E-Mail einen Link zum Festlegen eines Passworts.",
+      "paymentMethod": "Zahlung",
+      "expressPay": "Express-Bezahlung",
+      "otherMethods": "Weitere Zahlungsarten",
+      "methods": {
+        "apple_pay": "Apple Pay",
+        "google_pay": "Google Pay",
+        "paypal": "PayPal",
+        "card": "Kredit- oder Debitkarte",
+        "sepa": "SEPA-Lastschrift"
+      },
+      "providerNote": "Zahlungen werden sicher über unseren Zahlungsdienstleister abgewickelt. Sie können per Karte, PayPal, Apple Pay, Google Pay oder SEPA-Lastschrift zahlen.",
+      "legal": "Vor Ihrer Bestellung",
+      "termsNotice": "Mit Ihrer Bestellung akzeptieren Sie unsere <terms>AGB</terms>. Wie wir mit Ihren Daten umgehen, lesen Sie in unserer <privacy>Datenschutzerklärung</privacy>.",
+      "cancellationNotice": "Als Verbraucher haben Sie ein 14-tägiges Widerrufsrecht. <link>Widerrufsbelehrung</link>",
+      "earlyStart": "Ich verlange ausdrücklich, dass Sie vor Ablauf der Widerrufsfrist mit der Leistung beginnen. Mir ist bekannt, dass ich mein Widerrufsrecht bei vollständiger Vertragserfüllung verliere.",
+      "newsletter": "Senden Sie mir Neuigkeiten und Angebote per E-Mail. Ich kann mich jederzeit abmelden.",
+      "submit": "Zahlungspflichtig bestellen",
+      "submitting": "Bestellung wird ausgeführt …",
+      "paymentFailedTitle": "Zahlung fehlgeschlagen",
+      "paymentFailedText": "Ihre Zahlung wurde nicht ausgeführt und Ihnen wurde nichts berechnet. Bitte versuchen Sie es erneut oder wählen Sie eine andere Zahlungsart.",
+      "errorTitle": "Ihre Bestellung konnte nicht ausgeführt werden",
+      "errorText": "Bei uns ist etwas schiefgelaufen, es wurde keine Zahlung eingezogen. Bitte versuchen Sie es erneut.",
+      "signedIn": "Buchung mit Ihrem Konto",
+      "signedInText": "Sie sind als {email} angemeldet. Die Sendung und ihre Rechnung erscheinen in Ihrem Konto.",
+      "savedMethods": "Ihre gespeicherten Zahlungsarten",
+      "savedDefault": "Standard",
+      "savedExpiredHidden": "{count, plural, one {# abgelaufene Karte wird nicht angezeigt.} other {# abgelaufene Karten werden nicht angezeigt.}}",
+      "manageSaved": "Zahlungsarten verwalten",
+      "saveMethod": "Diese Zahlungsart für künftige Buchungen speichern",
+      "saveMethodHint": "Sicher gespeichert bei unserem Zahlungsdienstleister. Sie können sie jederzeit in Ihrem Konto entfernen.",
+      "provider": {
+        "cardTitle": "Kartendaten",
+        "sepaTitle": "Bankkonto für SEPA-Lastschrift",
+        "demoBadge": "Demo",
+        "cardNumber": "Kartennummer",
+        "expiry": "Ablaufdatum",
+        "expiryPlaceholder": "MM/JJ",
+        "cvc": "Sicherheitscode (CVC)",
+        "cvcHint": "3 oder 4 Ziffern auf der Rückseite deiner Karte.",
+        "cardName": "Name auf der Karte",
+        "accountHolder": "Kontoinhaber",
+        "iban": "IBAN",
+        "sepaMandate": "[TBD: SEPA-Mandatstext vom Zahlungsanbieter (offene Frage 26)]",
+        "cardDemoHint": "Demo: Deine Eingaben werden weder gesendet noch gespeichert. Testkarte {ok} wird bezahlt, {declined} wird abgelehnt. Beliebiges zukünftiges Ablaufdatum und beliebige CVC.",
+        "sepaDemoHint": "Demo: Deine Eingaben werden weder gesendet noch gespeichert. Jede gültige IBAN funktioniert, zum Beispiel DE89 3704 0044 0532 0130 00.",
+        "walletNote": "Nach „Zahlungspflichtig bestellen“ öffnet sich {method}, damit du die Zahlung bestätigen kannst.",
+        "walletTitle": "Mit {method} bestätigen",
+        "walletText": "Demo: Auf der Live-Seite öffnet sich hier {method}, damit du die Zahlung bestätigen kannst. Bestätige, um deine Demo-Bestellung aufzugeben.",
+        "walletConfirm": "Zahlung bestätigen",
+        "walletCancel": "Abbrechen"
+      }
+    },
+    "confirmation": {
+      "title": "Buchung bestätigt",
+      "intro": "Vielen Dank! Wir haben Ihre Bestätigung an {email} gesendet.",
+      "trackingNumber": "Ihre Sendungsnummer",
+      "total": "Bezahlt: {amount}",
+      "copy": "Nummer kopieren",
+      "copied": "Sendungsnummer kopiert",
+      "copyFailed": "Kopieren nicht möglich. Bitte markieren und kopieren Sie die Nummer manuell.",
+      "trackButton": "Sendung verfolgen",
+      "nextSteps": "So geht es weiter",
+      "steps": {
+        "label": {
+          "title": "Label vorbereiten",
+          "text": "Lade das Versandlabel unten herunter (es ist auch in deiner Bestätigungs-E-Mail), drucke es aus und klebe es auf die größte Seite deines Pakets."
+        },
+        "pickup": {
+          "title": "Paket bereitstellen",
+          "text": "Verpacken Sie es sicher und halten Sie es im Zeitfenster an der Abholadresse bereit."
+        },
+        "track": {
+          "title": "Sendung verfolgen",
+          "text": "Mit Ihrer Sendungsnummer sehen Sie jeden Schritt."
+        }
+      },
+      "downloadLabel": "Label herunterladen",
+      "downloadInvoice": "Rechnung herunterladen",
+      "documentsNote": "Etikett und Rechnung finden Sie auch im Anhang Ihrer Bestätigungs-E-Mail.",
+      "account": {
+        "title": "Passwort festlegen",
+        "text": "Wir haben ein Konto für {email} angelegt. Nutzen Sie den Link in Ihrer E-Mail, um ein Passwort festzulegen und alle Sendungen zu sehen.",
+        "button": "Zur Anmeldung"
+      },
+      "bookAnother": "Weitere Sendung buchen",
+      "noBooking": "Es gibt keine Buchung anzuzeigen. Sie wurde möglicherweise in einem anderen Tab abgeschlossen."
+    },
+    "errors": {
+      "countryRequired": "Wählen Sie ein Land.",
+      "postcodeRequired": "Geben Sie eine Postleitzahl ein.",
+      "postcodeInvalid": "Geben Sie eine gültige Postleitzahl ein, zum Beispiel {example}.",
+      "weightRequired": "Wählen Sie ein Gewicht.",
+      "positiveNumber": "Geben Sie eine Zahl größer als 0 ein.",
+      "tooHeavy": "Diese Sendung ist für eine Online-Buchung zu schwer. Bitte kontaktieren Sie uns für ein Angebot.",
+      "nameRequired": "Geben Sie den vollständigen Namen ein.",
+      "streetRequired": "Geben Sie Straße und Hausnummer ein.",
+      "cityRequired": "Geben Sie den Ort ein.",
+      "tooLong": "Das ist zu lang. Bitte kürzen Sie die Angabe.",
+      "dateRequired": "Wählen Sie ein Abholdatum.",
+      "slotRequired": "Wählen Sie ein Zeitfenster.",
+      "contentsRequired": "Beschreiben Sie, was Sie versenden.",
+      "valueRequired": "Geben Sie den Warenwert ein.",
+      "valueTooHigh": "Bei Werten über 100.000 € kontaktieren Sie uns bitte.",
+      "emailInvalid": "Geben Sie eine gültige E-Mail-Adresse ein, zum Beispiel name@beispiel.de.",
+      "phoneRequired": "Geben Sie eine Telefonnummer ein.",
+      "companyRequired": "Geben Sie den Firmennamen ein.",
+      "vatIdInvalid": "Geben Sie die USt-IdNr. mit Ländercode ein, zum Beispiel DE123456789.",
+      "customsReasonRequired": "Wählen Sie einen Ausfuhrgrund.",
+      "paymentMethodRequired": "Wählen Sie eine Zahlungsart.",
+      "earlyStartRequired": "Bitte bestätigen Sie dies, um Ihre Bestellung aufzugeben.",
+      "cardNumberRequired": "Gib deine Kartennummer ein.",
+      "cardNumberInvalid": "Prüfe deine Kartennummer: Sie ist ungültig.",
+      "expiryRequired": "Gib das Ablaufdatum ein.",
+      "expiryInvalid": "Gib das Ablaufdatum als MM/JJ ein, zum Beispiel 08/29.",
+      "expiryPast": "Diese Karte ist abgelaufen. Nutze eine andere Karte.",
+      "cvcRequired": "Gib den Sicherheitscode ein.",
+      "cvcInvalid": "Gib den 3- oder 4-stelligen Sicherheitscode ein.",
+      "ibanRequired": "Gib deine IBAN ein.",
+      "ibanInvalid": "Prüfe deine IBAN: Sie ist ungültig."
+    }
+  },
+  "Theme": {
+    "label": "Farbschema",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System"
+  },
+  "Tracking": {
+    "meta": {
+      "title": "Sendung verfolgen",
+      "description": "Geben Sie eine oder mehrere Sendungsnummern ein, um Status und Verlauf Ihrer Sendungen zu sehen."
+    },
+    "title": "Sendung verfolgen",
+    "intro": "Geben Sie eine oder mehrere Sendungsnummern ein, um zu sehen, wo Ihre Sendungen sind.",
+    "label": "Sendungsnummern",
+    "hint": "Trennen Sie mehrere Nummern durch Kommas oder Zeilenumbrüche (bis zu 10).",
+    "button": "Verfolgen",
+    "errors": {
+      "required": "Geben Sie mindestens eine Sendungsnummer ein."
+    },
+    "tooMany": "Wir zeigen die ersten 10 Nummern. Bitte verfolgen Sie die übrigen separat.",
+    "loading": "Sendungsinformationen werden geladen …",
+    "resultsTitle": "{count, plural, one {# Sendung} other {# Sendungen}}",
+    "number": "Sendungsnummer",
+    "from": "Von",
+    "to": "Nach",
+    "estimated": "Voraussichtliche Zustellung",
+    "deliveredOn": "Zugestellt am",
+    "progress": "Zustellfortschritt",
+    "done": "erledigt",
+    "pending": "noch offen",
+    "history": "Sendungsverlauf",
+    "states": {
+      "booked": "Gebucht",
+      "picked_up": "Abgeholt",
+      "in_transit": "Unterwegs",
+      "out_for_delivery": "In Zustellung",
+      "delivered": "Zugestellt",
+      "exception": "Problem bei der Zustellung"
+    },
+    "exceptionTitle": "Bei dieser Zustellung gibt es ein Problem",
+    "exceptionText": "Bei dieser Zustellung gibt es eine Verzögerung. Details finden Sie in der neuesten Meldung oben. Wenn Sie Hilfe brauchen, kontaktieren Sie unseren Support mit Ihrer Sendungsnummer – wir klären es gemeinsam mit Ihnen.",
+    "contactSupport": "Support kontaktieren",
+    "notFound": {
+      "title": "Wir konnten {number} nicht finden",
+      "text": "Prüfen Sie die Nummer auf Tippfehler. Neue Sendungen können einige Stunden brauchen, bis sie erscheinen."
+    },
+    "invalid": {
+      "title": "{number} ist keine gültige Sendungsnummer",
+      "text": "Sendungsnummern beginnen mit zwei Buchstaben, gefolgt von 6 bis 20 Buchstaben oder Ziffern, zum Beispiel DT1A2B3C4D."
+    },
+    "empty": {
+      "title": "Finden Sie Ihre Sendung",
+      "text": "Geben Sie oben eine Sendungsnummer ein, um den Status zu sehen."
+    },
+    "error": {
+      "title": "Die Sendungsverfolgung ist vorübergehend nicht verfügbar",
+      "text": "Bitte versuchen Sie es in ein paar Minuten erneut."
+    },
+    "help": {
+      "title": "Wo finde ich meine Sendungsnummer?",
+      "text": "Sie finden sie in Ihrer Buchungsbestätigung per E-Mail und in Ihrem Konto.",
+      "link": "Support kontaktieren"
+    },
+    "demoNotice": "Beispieldaten: Live-Tracking startet zum Launch."
+  },
+  "Auth": {
+    "meta": {
+      "loginTitle": "Anmelden",
+      "checkEmailTitle": "E-Mail prüfen",
+      "verifyTitle": "Bestätigung in zwei Schritten",
+      "registerTitle": "Konto erstellen",
+      "setPasswordTitle": "Passwort festlegen",
+      "resetTitle": "Passwort zurücksetzen"
+    },
+    "showPassword": "Passwort anzeigen",
+    "fields": {
+      "email": "E-Mail",
+      "password": "Passwort",
+      "name": "Vollständiger Name",
+      "newPassword": "Neues Passwort",
+      "confirmPassword": "Neues Passwort wiederholen",
+      "passwordHint": "Mindestens 12 Zeichen. Ein Passwortmanager oder ein kurzer Satz eignet sich gut."
+    },
+    "login": {
+      "title": "Anmelden",
+      "intro": "Sendungen verfolgen, Rechnungen herunterladen und schneller buchen.",
+      "forgot": "Passwort vergessen?",
+      "submit": "Anmelden",
+      "or": "oder",
+      "magicIntro": "Kein Passwort? Wir senden Ihnen einen Anmeldelink per E-Mail.",
+      "magicSubmit": "Anmeldelink per E-Mail senden",
+      "passkey": "Mit Passkey anmelden",
+      "passkeyNotice": "Mit Passkey anmelden: Fingerabdruck, Gesicht oder Geräte-PIN statt Passwort.",
+      "noAccount": "Noch kein Konto?",
+      "register": "Jetzt erstellen"
+    },
+    "checkEmail": {
+      "title": "Prüfen Sie Ihre E-Mails",
+      "text": "Wir haben einen Anmeldelink an {email} gesendet. Der Link ist nur begrenzt gültig.",
+      "verifyText": "Wir haben einen Link an {email} gesendet. Öffnen Sie ihn, um Ihre E-Mail-Adresse zu bestätigen.",
+      "yourEmail": "Ihre E-Mail-Adresse",
+      "spam": "Nicht gefunden? Sehen Sie im Spam-Ordner nach.",
+      "resend": "Link erneut senden",
+      "resendIn": "Erneut senden in {seconds} s",
+      "resent": "Wir haben einen neuen Link gesendet.",
+      "otherEmail": "Andere E-Mail-Adresse verwenden"
+    },
+    "verify": {
+      "title": "Bestätigung in zwei Schritten",
+      "intro": "Geben Sie den 6-stelligen Code aus Ihrer Authenticator-App ein.",
+      "code": "Bestätigungscode",
+      "submit": "Bestätigen",
+      "lostDevice": "Gerät verloren? Nutzen Sie einen der Wiederherstellungscodes, die Sie bei der Einrichtung gespeichert haben, oder kontaktieren Sie unseren Support."
+    },
+    "register": {
+      "title": "Konto erstellen",
+      "intro": "Adressen speichern, alle Sendungen und Rechnungen an einem Ort.",
+      "newsletter": "Senden Sie mir Neuigkeiten und Angebote per E-Mail. Ich kann mich jederzeit abmelden.",
+      "terms": "Mit der Kontoerstellung akzeptieren Sie unsere <terms>AGB</terms> und bestätigen, dass Sie unsere <privacy>Datenschutzerklärung</privacy> gelesen haben.",
+      "submit": "Konto erstellen",
+      "haveAccount": "Sie haben bereits ein Konto?",
+      "login": "Anmelden"
+    },
+    "reset": {
+      "title": "Passwort zurücksetzen",
+      "intro": "Geben Sie Ihre E-Mail-Adresse ein, und wir senden Ihnen einen Link zum Festlegen eines neuen Passworts.",
+      "submit": "Link senden",
+      "sent": "Falls ein Konto für {email} existiert, erhalten Sie in Kürze einen Link zum Zurücksetzen.",
+      "backToLogin": "Zurück zur Anmeldung"
+    },
+    "setPassword": {
+      "title": "Passwort festlegen",
+      "intro": "Wählen Sie ein Passwort für Ihr Konto. Sie können sich auch weiterhin per E-Mail-Link anmelden.",
+      "resetTitle": "Neues Passwort wählen",
+      "resetIntro": "Ihr neues Passwort ersetzt das alte.",
+      "submit": "Passwort speichern",
+      "done": "Passwort gespeichert",
+      "doneText": "Sie können sich jetzt mit Ihrem neuen Passwort anmelden.",
+      "toLogin": "Zur Anmeldung",
+      "newLink": "Neuen Link anfordern"
+    },
+    "errors": {
+      "emailInvalid": "Geben Sie eine gültige E-Mail-Adresse ein, zum Beispiel name@beispiel.de.",
+      "passwordRequired": "Geben Sie Ihr Passwort ein.",
+      "passwordTooShort": "Verwenden Sie mindestens 12 Zeichen.",
+      "passwordsDontMatch": "Die Passwörter stimmen nicht überein.",
+      "nameRequired": "Geben Sie Ihren Namen ein.",
+      "tooLong": "Das ist zu lang.",
+      "invalidCredentials": "E-Mail oder Passwort ist falsch. Versuchen Sie es erneut oder nutzen Sie einen Anmeldelink.",
+      "tokenInvalid": "Dieser Link ist ungültig oder abgelaufen.",
+      "tokenExpired": "Dieser Link ist ungültig oder abgelaufen.",
+      "codeFormat": "Geben Sie die 6 Ziffern aus Ihrer App ein.",
+      "codeInvalid": "Der Code ist nicht korrekt. Prüfen Sie Ihre App und versuchen Sie es erneut."
+    },
+    "panel": {
+      "title": "Jetzt starten",
+      "intro": "Erstellen Sie Ihr Konto, um schneller zu buchen und alle Sendungen an einem Ort zu sehen.",
+      "welcomeTitle": "Willkommen zurück",
+      "welcomeIntro": "Melden Sie sich an, um zu buchen, Sendungen zu verfolgen und Rechnungen herunterzuladen.",
+      "steps": {
+        "account": "Konto erstellen",
+        "book": "Sendung buchen",
+        "track": "Bis zur Haustür verfolgen"
+      }
+    }
+  },
+  "Portal": {
+    "bookNew": "Kurier buchen",
+    "accountMenu": "Kontomenü",
+    "logout": "Abmelden",
+    "demoBanner": "Demokonto: Die angezeigten Sendungen und Rechnungen sind Beispieldaten.",
+    "nav": {
+      "label": "Kontonavigation",
+      "dashboard": "Übersicht",
+      "shipments": "Sendungen",
+      "invoices": "Rechnungen",
+      "addresses": "Adressbuch",
+      "profile": "Profil",
+      "privacy": "Datenschutz & Daten",
+      "business": "Geschäftskonto",
+      "groupMain": "Menü",
+      "groupAccount": "Konto",
+      "badgeActive": "{count} aktiv",
+      "badgeOpen": "{count} offen",
+      "paymentMethods": "Zahlungsarten"
+    },
+    "dashboard": {
+      "title": "Übersicht",
+      "greeting": "Hallo, {name}",
+      "intro": "Ihre Sendungen, Rechnungen und Einstellungen an einem Ort.",
+      "bookNew": "Neuen Kurier buchen",
+      "active": "{count, plural, =0 {Keine aktiven Sendungen} one {# aktive Sendung} other {# aktive Sendungen}}",
+      "details": "Details ansehen",
+      "noActive": "Sie haben keine Sendungen unterwegs.",
+      "openInvoices": "{count, plural, one {# offene Rechnung} other {# offene Rechnungen}} ({total})",
+      "viewInvoices": "Rechnungen ansehen",
+      "recent": "Letzte Sendungen",
+      "allShipments": "Alle Sendungen",
+      "track": "Sendung verfolgen",
+      "activeMeta": "Auf dem Weg zu den Empfängern",
+      "stats": {
+        "active": {
+          "label": "Aktive Sendungen",
+          "sub": "Gerade unterwegs"
+        },
+        "delivered": {
+          "label": "Zugestellt",
+          "sub": "{count, plural, one {Von # Sendung} other {Von # Sendungen}}",
+          "labelMonth": "Diesen Monat zugestellt"
+        },
+        "invoices": {
+          "label": "Offene Rechnungen",
+          "subOpen": "{count, plural, one {# Rechnung zu bezahlen} other {# Rechnungen zu bezahlen}}",
+          "subNone": "Nichts zu bezahlen"
+        },
+        "addresses": {
+          "label": "Gespeicherte Adressen",
+          "sub": "Absender und Empfänger"
+        },
+        "spent": {
+          "label": "Ausgaben diesen Monat"
+        }
+      },
+      "attention": {
+        "title": "Braucht Ihre Aufmerksamkeit",
+        "count": "{count, plural, =0 {Keine offenen Punkte} one {# offener Punkt} other {# offene Punkte}}",
+        "problem": "Zustellproblem: {number}",
+        "pay": "Rechnung {number} bezahlen",
+        "payText": "{amount} · ausgestellt am {date}",
+        "empty": "Alles erledigt."
+      },
+      "vsLastMonth": "ggü. Vormonat",
+      "chart": {
+        "title": "Versandausgaben",
+        "meta": "Pro Woche, letzte 8 Wochen",
+        "series": "Ausgaben",
+        "shipments": "{count, plural, =0 {Keine Sendungen} one {# Sendung} other {# Sendungen}}"
+      }
+    },
+    "shipments": {
+      "title": "Sendungen",
+      "intro": "Alle Ihre Sendungen. Suchen, filtern oder dieselbe Sendung erneut buchen.",
+      "tableCaption": "Ihre Sendungen",
+      "columns": {
+        "number": "Sendungsnummer",
+        "route": "Strecke",
+        "date": "Gebucht",
+        "status": "Status",
+        "total": "Betrag",
+        "actions": "Aktionen",
+        "customer": "Kunde",
+        "service": "Service"
+      },
+      "bookAgain": "Erneut buchen",
+      "search": "Suche",
+      "searchPlaceholder": "Nummer, Name oder Ort",
+      "status": "Status",
+      "allStatuses": "Alle Status",
+      "apply": "Anwenden",
+      "count": "{count, plural, =0 {Keine Sendungen} one {# Sendung} other {# Sendungen}}",
+      "emptyTitle": "Keine Sendungen gefunden",
+      "emptyText": "Versuchen Sie eine andere Suche oder setzen Sie die Filter zurück.",
+      "clearFilters": "Filter zurücksetzen",
+      "pagination": "Seiten",
+      "previous": "Zurück",
+      "next": "Weiter",
+      "pageOf": "Seite {current} von {total}"
+    },
+    "detail": {
+      "back": "Alle Sendungen",
+      "overview": "Überblick",
+      "route": "Strecke",
+      "recipient": "Empfänger",
+      "booked": "Gebucht am",
+      "service": "Service",
+      "total": "Betrag",
+      "fullTracking": "Vollständiger Sendungsverlauf",
+      "documents": "Dokumente",
+      "label": "Label herunterladen",
+      "invoice": "Rechnung herunterladen",
+      "documentsNote": "Etikett und Rechnung dieser Sendung finden Sie auch in Ihrer Bestätigungs-E-Mail.",
+      "actions": "Aktionen",
+      "bookAgain": "Erneut buchen",
+      "reportProblem": "Problem melden"
+    },
+    "invoices": {
+      "title": "Rechnungen",
+      "intro": "Laden Sie Ihre Rechnungen herunter. Geschäftskonten erhalten zusätzlich E-Rechnungen (XML).",
+      "downloadsNote": "Jede Rechnung steht hier bereit, sobald die Sendung gebucht ist.",
+      "status": {
+        "paid": "Bezahlt",
+        "open": "Offen"
+      },
+      "emptyTitle": "Noch keine Rechnungen",
+      "emptyText": "Rechnungen erscheinen hier nach Ihrer ersten Buchung."
+    },
+    "addresses": {
+      "title": "Adressbuch",
+      "intro": "Speichern Sie Absender und Empfänger, um schneller zu buchen.",
+      "add": "Adresse hinzufügen",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "save": "Adresse speichern",
+      "cancel": "Abbrechen",
+      "saved": "Adresse gespeichert",
+      "deleted": "Adresse gelöscht",
+      "default": "Standard",
+      "deleteTitle": "Diese Adresse löschen?",
+      "deleteText": "„{name}“ wird aus Ihrem Adressbuch entfernt. Bestehende Sendungen sind nicht betroffen.",
+      "emptyTitle": "Keine gespeicherten Adressen",
+      "emptyText": "Fügen Sie eine Adresse hinzu, um Buchungen schneller auszufüllen.",
+      "fields": {
+        "label": "Bezeichnung (zum Beispiel: Büro)",
+        "default": "Als Standard-Absenderadresse verwenden"
+      }
+    },
+    "paymentMethods": {
+      "title": "Zahlungsarten",
+      "intro": "Speichern Sie eine Karte oder ein Bankkonto, um Buchungen mit einem Klick zu bezahlen.",
+      "add": "Zahlungsart hinzufügen",
+      "save": "Zahlungsart speichern",
+      "saving": "Wird gespeichert …",
+      "cancel": "Abbrechen",
+      "typeLegend": "Was möchten Sie hinzufügen?",
+      "providerFormTitle": "Sicheres Formular unseres Zahlungsdienstleisters",
+      "providerFormText": "Demo: Auf der Live-Website öffnet sich hier das sichere Formular unseres Zahlungsdienstleisters. Dort geben Sie Ihre Karten- oder Bankdaten ein, sie erreichen Dire Transport nie. Wählen Sie „Speichern“, um eine Demo-Zahlungsart hinzuzufügen.",
+      "makeDefault": "Als Standard-Zahlungsart verwenden",
+      "consentNote": "Mit dem Speichern erlauben Sie uns, diese Zahlungsart für Ihre Buchungen zu belasten. Sie können sie jederzeit entfernen.",
+      "addErrorTitle": "Die Zahlungsart konnte nicht gespeichert werden",
+      "addErrorText": "Es wurde nichts belastet. Bitte versuchen Sie es erneut oder nutzen Sie eine andere Zahlungsart.",
+      "added": "{name} gespeichert",
+      "defaultSet": "{name} ist jetzt Ihre Standard-Zahlungsart",
+      "removed": "Zahlungsart entfernt",
+      "promoted": "{name} ist jetzt Ihre Standard-Zahlungsart.",
+      "errorTitle": "Das hat nicht geklappt",
+      "errorText": "Es wurde nichts geändert. Bitte versuchen Sie es erneut.",
+      "setDefault": "Als Standard festlegen",
+      "remove": "Entfernen",
+      "removeTitle": "Diese Zahlungsart entfernen?",
+      "removeText": "{name} wird aus Ihrem Konto entfernt. Bereits bezahlte Buchungen sind nicht betroffen.",
+      "removeTextDefault": "{name} ist Ihre Standard-Zahlungsart. Wenn Sie sie entfernen, wird Ihre nächste gespeicherte Zahlungsart zum Standard. Bereits bezahlte Buchungen sind nicht betroffen.",
+      "expiredHint": "Diese Karte ist abgelaufen und kann nicht verwendet werden. Entfernen Sie sie oder fügen Sie Ihre neue Karte hinzu.",
+      "soonHint": "Diese Karte läuft bald ab. Fügen Sie Ihre neue Karte hinzu, sobald Sie sie erhalten.",
+      "emptyTitle": "Keine gespeicherten Zahlungsarten",
+      "emptyText": "Speichern Sie hier oder beim Bezahlen eine Karte oder ein Bankkonto und bezahlen Sie Ihre nächste Buchung mit einem Klick.",
+      "securityTitle": "So schützen wir Ihre Zahlungsdaten",
+      "securityText": "Ihre Karten- und Bankdaten speichert unser Zahlungsdienstleister, nicht Dire Transport. Wir sehen nur die Art, die letzten vier Ziffern und das Ablaufdatum. Ihre Bank kann einzelne Zahlungen trotzdem bestätigen lassen.",
+      "plainCard": "{brand} mit Endziffern {last4}",
+      "plainSepa": "Bankkonto mit Endziffern {last4}",
+      "plainPaypal": "PayPal-Konto",
+      "types": {
+        "card": "Kredit- oder Debitkarte",
+        "cardHint": "Mit Ihrer Karte per Klick bezahlen",
+        "sepa": "SEPA-Lastschrift",
+        "sepaHint": "Von Ihrem Bankkonto bezahlen (IBAN)"
+      }
+    },
+    "profile": {
+      "title": "Profil",
+      "intro": "Ihre Kontaktdaten, Kommunikationseinstellungen und Anmeldesicherheit.",
+      "contact": "Kontaktdaten",
+      "name": "Vollständiger Name",
+      "phone": "Telefon",
+      "email": "E-Mail",
+      "emailNote": "Um Ihre E-Mail-Adresse zu ändern, kontaktieren Sie bitte den Support.",
+      "save": "Änderungen speichern",
+      "communication": "Kommunikation",
+      "communicationIntro": "Wählen Sie, welche E-Mails Sie erhalten.",
+      "updates": "Sendungs-Updates",
+      "updatesHint": "Buchungsbestätigungen und Zustellinformationen werden immer gesendet.",
+      "marketing": "Neuigkeiten und Angebote",
+      "password": "Passwort",
+      "currentPassword": "Aktuelles Passwort",
+      "newPassword": "Neues Passwort",
+      "changePassword": "Passwort ändern",
+      "security": "Anmeldesicherheit",
+      "securityNote": "Passkeys und die Bestätigung in zwei Schritten machen Ihr Konto sicherer.",
+      "addPasskey": "Passkey hinzufügen",
+      "enable2fa": "Bestätigung in zwei Schritten aktivieren",
+      "messages": {
+        "profileSaved": "Profil gespeichert",
+        "passwordChanged": "Passwort geändert",
+        "currentWrong": "Ihr aktuelles Passwort ist falsch.",
+        "subscribed": "Sie erhalten Neuigkeiten und Angebote.",
+        "unsubscribed": "Sie erhalten keine Neuigkeiten und Angebote.",
+        "backend": "Demokonto: Änderungen werden nicht gespeichert."
+      }
+    },
+    "privacy": {
+      "title": "Datenschutz & Daten",
+      "intro": "Laden Sie eine Kopie Ihrer Daten herunter oder löschen Sie Ihr Konto.",
+      "exportTitle": "Ihre Daten herunterladen",
+      "exportText": "Wir erstellen eine Datei mit Ihren Kontodaten und Sendungen und senden Ihnen einen Download-Link per E-Mail.",
+      "exportButton": "Datenexport anfordern",
+      "exportRequested": "Export angefordert. Wir benachrichtigen Sie per E-Mail, sobald er bereit ist.",
+      "deleteTitle": "Konto löschen",
+      "deleteText": "Ihr Konto und Ihre gespeicherten Daten werden gelöscht. Rechnungen werden für die gesetzliche Aufbewahrungsfrist (in Deutschland 8 Jahre) gesondert aufbewahrt.",
+      "deleteButton": "Konto löschen",
+      "confirmTitle": "Konto wirklich löschen?",
+      "confirmText": "Das kann nicht rückgängig gemacht werden. Sie werden abgemeldet und verlieren den Zugriff auf Ihre Sendungen und gespeicherten Adressen.",
+      "confirmButton": "Ja, Konto löschen",
+      "cancel": "Abbrechen",
+      "deleteRequested": "Die Löschung Ihres Kontos wurde beantragt."
+    },
+    "business": {
+      "title": "Geschäftskonto",
+      "intro": "Firmendaten, USt-IdNr., Teammitglieder und Monatsrechnung.",
+      "comingWithBackend": "Unternehmenseinstellungen",
+      "scope": "Hier verwalten Sie Firmendaten und USt-IdNr., laden Kolleginnen und Kollegen ein und legen fest, an welche E-Mail-Adresse Rechnungen gehen."
+    },
+    "help": "Hilfe",
+    "search": {
+      "label": "Sendungen suchen",
+      "placeholder": "Sendungen nach Nummer, Name oder Ort suchen"
+    },
+    "accountType": {
+      "private": "Privatkonto",
+      "business": "Geschäftskonto"
+    }
+  },
+  "Payments": {
+    "paypal": "PayPal ({email})",
+    "sepa": "SEPA-Lastschrift",
+    "endingIn": "mit Endziffern",
+    "expires": "Gültig bis {date}",
+    "expired": "Abgelaufen {date}",
+    "default": "Standard",
+    "expiresSoon": "Läuft bald ab",
+    "expiredBadge": "Abgelaufen"
+  },
+  "Admin": {
+    "badge": "Admin",
+    "demoBanner": "Demo-Admindaten: Änderungen werden nicht gespeichert.",
+    "nav": {
+      "label": "Admin-Navigation",
+      "dashboard": "Dashboard",
+      "orders": "Aufträge",
+      "customers": "Kunden",
+      "pricing": "Preise",
+      "invoices": "Rechnungen",
+      "content": "Inhalte",
+      "reports": "Berichte",
+      "users": "Nutzer & Rollen",
+      "settings": "Einstellungen",
+      "audit": "Protokoll",
+      "groupOps": "Betrieb",
+      "groupBusiness": "Geschäft",
+      "groupSystem": "System",
+      "badgeIssues": "{count} mit Zustellproblem"
+    },
+    "common": {
+      "saved": "Änderungen gespeichert",
+      "cancel": "Abbrechen",
+      "exportLabel": "Demo-Export herunterladen"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "intro": "Der heutige Betrieb auf einen Blick.",
+      "orders": "Aufträge",
+      "revenue": "Umsatz",
+      "demoHint": "Demodaten",
+      "inTransit": "Unterwegs",
+      "issues": "Zustellprobleme",
+      "recent": "Neueste Aufträge",
+      "allOrders": "Alle Aufträge",
+      "topRoutes": "Top-Strecken",
+      "reports": "Berichte",
+      "pricing": "Preise bearbeiten",
+      "attention": "Braucht Aufmerksamkeit",
+      "attentionCount": "{count, plural, =0 {Keine Zustellprobleme} one {# Zustellproblem} other {# Zustellprobleme}}",
+      "noIssues": "Derzeit keine Zustellprobleme.",
+      "vsLastMonth": "ggü. Vormonat",
+      "period": "Zeitraum",
+      "ordersMonth": "Aufträge diesen Monat",
+      "revenueMonth": "Umsatz diesen Monat",
+      "activeOrders": "{count, plural, one {Von # laufenden Auftrag} other {Von # laufenden Aufträgen}}",
+      "issuesHint": "Brauchen eine Klärung",
+      "chartTitle": "Umsatz pro Woche",
+      "chartMeta": "Letzte 8 Wochen, alle Aufträge",
+      "seriesRevenue": "Umsatz",
+      "ordersCount": "{count, plural, one {# Auftrag} other {# Aufträge}}",
+      "recentMeta": "Die neuesten Buchungen",
+      "splitTitle": "Umsatz nach Service",
+      "splitMeta": "Alle Aufträge",
+      "total": "Gesamt",
+      "service": {
+        "standard": "Standard",
+        "express": "Express"
+      }
+    },
+    "orders": {
+      "title": "Aufträge",
+      "intro": "Alle Buchungen suchen, filtern und verwalten.",
+      "searchPlaceholder": "Nummer, Kunde, Empfänger oder Ort"
+    },
+    "order": {
+      "back": "Alle Aufträge",
+      "overview": "Überblick",
+      "customer": "Kunde",
+      "route": "Strecke",
+      "recipient": "Empfänger",
+      "booked": "Gebucht am",
+      "total": "Betrag",
+      "updateStatus": "Status ändern",
+      "status": "Status",
+      "note": "Interne Notiz",
+      "noteHint": "Nur für Mitarbeitende sichtbar. Wird im Protokoll gespeichert.",
+      "saveStatus": "Status speichern",
+      "statusSaved": "Status aktualisiert",
+      "actions": "Auftragsaktionen",
+      "cancel": "Auftrag stornieren",
+      "cancelTitle": "Diesen Auftrag stornieren?",
+      "cancelText": "Der Kunde wird benachrichtigt und die Abholung storniert. Bis zum Vortag der Abholung ist die Stornierung kostenlos, danach gilt der volle Preis.",
+      "cancelled": "Auftrag storniert",
+      "refund": "Erstatten",
+      "refundTitle": "Diesen Auftrag erstatten?",
+      "refundText": "Der volle Betrag wird über den Zahlungsanbieter erstattet und eine Gutschrift erstellt.",
+      "refunded": "Erstattung gestartet"
+    },
+    "customers": {
+      "title": "Kunden",
+      "intro": "Privat- und Geschäftskunden.",
+      "type": {
+        "private": "Privat",
+        "business": "Geschäftlich"
+      },
+      "orders": "{count, plural, =0 {Keine Aufträge} one {# Auftrag} other {# Aufträge}}",
+      "blocked": "Gesperrt",
+      "back": "Alle Kunden",
+      "since": "Kunde seit {date}",
+      "actions": "Kundenaktionen",
+      "block": "Kunden sperren",
+      "unblock": "Kunden entsperren",
+      "blockTitle": "Sperrstatus ändern?",
+      "blockText": "Gesperrte Kunden können sich nicht anmelden und nicht buchen.",
+      "blockDone": "Sperrstatus aktualisiert",
+      "export": "Daten exportieren (DSGVO)",
+      "exportTitle": "Daten dieses Kunden exportieren?",
+      "exportText": "Für die Auskunftsanfrage wird eine Datei mit allen personenbezogenen Daten erstellt.",
+      "exportDone": "Export gestartet",
+      "delete": "Kunden löschen",
+      "deleteTitle": "Diesen Kunden löschen?",
+      "deleteText": "Personenbezogene Daten werden gelöscht. Rechnungen bleiben für die gesetzliche Aufbewahrungsfrist erhalten.",
+      "deleteDone": "Löschung gestartet"
+    },
+    "pricing": {
+      "title": "Preise",
+      "intro": "Gewichtsklassen, Zuschläge, MwSt. und Gutscheincodes. Preise auf der Website kommen immer aus diesen Tabellen.",
+      "liveNote": "Änderungen sind sofort auf der Website aktiv, sobald das Backend angebunden ist.",
+      "tabsLabel": "Preisbereiche",
+      "tabs": {
+        "weights": "Gewichtsklassen",
+        "surcharges": "Zuschläge",
+        "vat": "MwSt.",
+        "promo": "Gutscheincodes"
+      },
+      "weightsIntro": "Grundpreis (inkl. MwSt.) je Gewichtsklasse. Die Klassen müssen im Gewicht ansteigen.",
+      "maxKg": "Bis (kg)",
+      "basePrice": "Grundpreis (€)",
+      "addBracket": "Klasse hinzufügen",
+      "save": "Speichern",
+      "bracketsSaved": "Gewichtsklassen gespeichert",
+      "surchargesSaved": "Zuschläge gespeichert",
+      "percentOfBase": "Prozent vom Grundpreis",
+      "fixedAmount": "Fester Betrag in €",
+      "surcharges": {
+        "express": "Express",
+        "remote": "Entlegenes Gebiet",
+        "fuel": "Treibstoff",
+        "insurance": "Zusatzversicherung",
+        "saturday": "Samstagszustellung",
+        "oversize": "Übergröße"
+      },
+      "vatCurrent": "Aktueller Regelsatz: {rate} %",
+      "vatNote": "Preise enthalten 19 % deutsche MwSt. Für Geschäftskunden in anderen EU-Ländern mit gültiger USt-IdNr. gilt das Reverse-Charge-Verfahren.",
+      "promoEmpty": "Keine Gutscheincodes",
+      "promoText": "Erstellen Sie Codes mit prozentualem oder festem Rabatt, Gültigkeitszeitraum und Nutzungslimit.",
+      "errors": {
+        "positive": "Geben Sie eine Zahl größer als 0 ein.",
+        "ascending": "Muss höher sein als die vorherige Klasse."
+      }
+    },
+    "invoices": {
+      "title": "Rechnungen",
+      "intro": "Ausgestellte Rechnungen können nicht geändert werden. Korrekturen erfolgen per Gutschrift.",
+      "creditNote": "Gutschrift",
+      "creditTitle": "Gutschrift erstellen?",
+      "creditText": "Die Gutschrift storniert diese Rechnung vollständig und erhält die nächste fortlaufende Nummer.",
+      "creditDone": "Gutschrift erstellt"
+    },
+    "content": {
+      "title": "Inhalte",
+      "intro": "Seiten, FAQ, Blog, Streckenseiten, Übersetzungen und SEO-Metadaten.",
+      "types": {
+        "pages": {
+          "title": "Seiten",
+          "text": "Marketing- und Rechtsseiten."
+        },
+        "faq": {
+          "title": "FAQ",
+          "text": "Fragen und Antworten nach Kategorie."
+        },
+        "blog": {
+          "title": "Blog & Ratgeber",
+          "text": "Artikel für Long-Tail-Suchen."
+        },
+        "services": {
+          "title": "Leistungsseiten",
+          "text": "Eine Seite pro Leistung."
+        },
+        "routes": {
+          "title": "Strecken- & Länderseiten",
+          "text": "Generierte Seiten mit Live-Preisen."
+        },
+        "translations": {
+          "title": "Übersetzungen",
+          "text": "Oberflächentexte in allen Sprachen."
+        },
+        "seo": {
+          "title": "SEO-Metadaten",
+          "text": "Titel, Beschreibungen und Vorschaubilder."
+        }
+      },
+      "cmsNote": "Seiten, FAQ und Blogartikel werden im CMS bearbeitet, mit je einer Fassung pro Sprache."
+    },
+    "settings": {
+      "title": "Einstellungen",
+      "intro": "Funktionsschalter, App-Store-Links und Firmendaten.",
+      "switches": "Funktionsschalter",
+      "flags": {
+        "appPromotion": {
+          "label": "App-Werbung",
+          "description": "App-Store- und Google-Play-Badges anzeigen. Benötigt mindestens eine Store-URL."
+        },
+        "reviews": {
+          "label": "Kundenbewertungen",
+          "description": "Nur mit einem verifizierten Bewertungsanbieter."
+        },
+        "stats": {
+          "label": "Statistiken",
+          "description": "Nur Zahlen, die aus echten Plattformdaten berechnet werden."
+        },
+        "business": {
+          "label": "Geschäftskunden",
+          "description": "Seite für Geschäftskunden, B2B-Buchungsfelder und Geschäftskonten."
+        }
+      },
+      "apps": "App-Store-Links",
+      "appStoreUrl": "App-Store-URL",
+      "playUrl": "Google-Play-URL",
+      "appsNote": "Badges sind ausgeblendet, solange der Schalter aus ist oder keine URL gesetzt ist.",
+      "save": "Einstellungen speichern",
+      "errors": {
+        "storeUrlRequired": "Fügen Sie mindestens eine Store-URL hinzu, um die App-Werbung zu aktivieren."
+      }
+    },
+    "users": {
+      "title": "Nutzer & Rollen",
+      "intro": "Mitarbeiterkonten und ihre Berechtigungen.",
+      "email": "E-Mail",
+      "role": "Rolle",
+      "invite": "Einladung senden",
+      "invited": "Einladung an {email} gesendet",
+      "lastActive": "Zuletzt aktiv {date}",
+      "roles": {
+        "owner": "Inhaber",
+        "admin": "Admin",
+        "operations": "Betrieb",
+        "support": "Support",
+        "finance": "Finanzen"
+      },
+      "errors": {
+        "email": "Geben Sie eine gültige E-Mail-Adresse ein."
+      }
+    },
+    "reports": {
+      "title": "Berichte",
+      "intro": "Buchungen und Umsatz im Zeitverlauf.",
+      "bookingsPerWeek": "Buchungen pro Woche",
+      "week": "Woche bis",
+      "bookings": "Buchungen",
+      "revenue": "Umsatz",
+      "demoNote": "Die Zahlen werden aus den Aufträgen im System berechnet."
+    },
+    "audit": {
+      "title": "Protokoll",
+      "intro": "Jede Admin-Aktion, neueste zuerst."
+    },
+    "panelTitle": "Adminbereich",
+    "panelSubtitle": "Team Dire Transport",
+    "viewSite": "Website ansehen",
+    "logout": "Abmelden",
+    "staffMenu": "Mitarbeitermenü",
+    "search": {
+      "label": "Aufträge suchen",
+      "placeholder": "Aufträge nach Nummer, Kunde oder Ort suchen"
+    }
+  },
+  "ServicesPage": {
+    "meta": {
+      "title": "Kurierdienste in ganz Europa",
+      "description": "Pakete, Dokumente, Express, Paletten und Geschäftsversand: Service wählen und sofort den Preis sehen."
+    },
+    "eyebrow": "Leistungen",
+    "title": "Kurierdienste für jede Sendung",
+    "intro": "Wählen Sie, was Sie versenden. Jeder Service wird online mit Sofortpreis gebucht.",
+    "comparison": "Unsicher, welche Leistung passt? Geben Sie Strecke und Gewicht im Preisrechner ein und vergleichen Sie Standard und Express vor der Buchung.",
+    "included": "Bei jeder Buchung inklusive",
+    "includedItems": {
+      "pickup": "Abholung an der Adresse Ihrer Wahl",
+      "tracking": "Sendungsnummer direkt nach der Buchung",
+      "price": "Endpreis inklusive MwSt. vor der Zahlung",
+      "support": "Hilfe von unserem Support-Team"
+    },
+    "limitsTitle": "Grenzen und Laufzeiten",
+    "limits": "Pakete bis 31,5 kg und 120 × 60 × 60 cm, Paletten bis 1.000 kg. Standard dauert innerhalb Deutschlands 1–2 Werktage, in andere EU-Länder meist 2–5 Werktage; Express ist schneller. Laufzeiten sind Richtwerte, keine Garantie.",
+    "packingLink": "So verpacken Sie Ihre Sendung"
+  },
+  "PricingPage": {
+    "meta": {
+      "title": "Preise",
+      "description": "Transparente Kurierpreise in ganz Europa, inklusive MwSt. Sehen Sie den Preis für Ihre Strecke sofort."
+    },
+    "eyebrow": "Preise",
+    "title": "Transparente Preise, inklusive MwSt.",
+    "intro": "Der Preis hängt von Strecke, Gewicht und Service ab. Ihren genauen Preis sehen Sie in Sekunden.",
+    "cta": "Preis berechnen",
+    "tableTitle": "Standard-Service, Preise ab",
+    "weight": "Gewicht",
+    "domestic": "Innerhalb Deutschlands",
+    "eu": "Deutschland → Frankreich",
+    "upTo": "bis {weight} kg",
+    "vatNote": "Alle Preise inklusive MwSt. Der genaue Preis hängt von Postleitzahlen und Service ab.",
+    "demoNotice": "Ab-Preise: Ihr genauer Preis hängt von den Postleitzahlen ab und wird vor dem Bezahlen angezeigt.",
+    "surchargesTitle": "Mögliche Zuschläge",
+    "surcharges": "Manche Sendungen kosten extra: Express, abgelegene Gebiete und Inseln, Zusatzversicherung, Samstagszustellung und Übergrößen. Jeder Zuschlag wird vor dem Bezahlen vollständig angezeigt."
+  },
+  "BusinessPage": {
+    "meta": {
+      "title": "Kurierversand für Unternehmen",
+      "description": "Als Firma buchen, E-Rechnungen erhalten und Sendungen fürs ganze Team verwalten."
+    },
+    "eyebrow": "Geschäftskunden",
+    "title": "Versand für Unternehmen",
+    "intro": "Buchen Sie als Firma, geben Sie Ihre USt-IdNr. an und erhalten Sie Rechnungen, die Ihre Buchhaltungssoftware lesen kann.",
+    "imageAlt": "Gepackte Pakete für den Geschäftsversand",
+    "benefitsTitle": "Gemacht für Geschäftskunden",
+    "benefits": {
+      "invoicing": {
+        "title": "Monatsrechnung",
+        "text": "Eine Sammelrechnung pro Monat statt einer pro Sendung."
+      },
+      "einvoice": {
+        "title": "E-Rechnungen",
+        "text": "ZUGFeRD und XRechnung für Ihre Buchhaltungssoftware."
+      },
+      "team": {
+        "title": "Teamzugang",
+        "text": "Kolleginnen und Kollegen einladen und alle Firmensendungen sehen."
+      },
+      "vat": {
+        "title": "Korrekte Umsatzsteuer",
+        "text": "Ihre USt-IdNr. wird über den EU-Dienst VIES geprüft."
+      }
+    },
+    "contactTitle": "Sprechen Sie uns an",
+    "contactText": "Erzählen Sie uns von Ihrem Versandbedarf, wir melden uns bei Ihnen."
+  },
+  "AboutPage": {
+    "meta": {
+      "title": "Über uns",
+      "description": "Wer wir sind und wie wir Kurierversand in Europa einfach machen."
+    },
+    "eyebrow": "Über uns",
+    "title": "Kurierversand ganz einfach",
+    "intro": "Online buchen, klare Preise und Sendungsverfolgung für Sendungen in ganz Europa.",
+    "storyTitle": "Unsere Geschichte",
+    "story": "Dire Transport begann mit einer einfachen Idee: Ein Paket in ein anderes europäisches Land zu senden, sollte so einfach sein wie in die Nachbarstraße. Keine verwirrenden Preislisten, kein Konto nötig und keine Überraschungen an der Kasse. Sie geben Strecke und Gewicht ein, sehen den Endpreis inklusive MwSt. und buchen in wenigen Schritten. Ist Ihre Sendung unterwegs, verfolgen Sie sie online von der Abholung bis zur Haustür. Ob einzelner Umschlag oder Palette – alles wird auf dieselbe einfache Weise gebucht.",
+    "factsTitle": "Unternehmensangaben",
+    "legalName": "Unternehmen",
+    "address": "Anschrift"
+  },
+  "Contact": {
+    "meta": {
+      "title": "Kontakt und Hilfe",
+      "description": "Hilfe zu einer Buchung, einer Sendung oder einer Rechnung."
+    },
+    "eyebrow": "Hilfe",
+    "title": "Wie können wir helfen?",
+    "intro": "Schreiben Sie uns, wir antworten per E-Mail.",
+    "formTitle": "Nachricht senden",
+    "quickHelp": "Schnelle Hilfe",
+    "trackLink": "Sendung verfolgen",
+    "faqLink": "Häufige Fragen",
+    "prohibitedLink": "Was Sie nicht versenden dürfen",
+    "detailsTitle": "Kontaktdaten",
+    "hours": "Montag bis Freitag, 8:00–18:00 Uhr (MEZ)",
+    "form": {
+      "errorSummary": "Bitte korrigieren Sie Folgendes:",
+      "name": "Vollständiger Name",
+      "email": "E-Mail",
+      "topic": "Thema",
+      "chooseTopic": "Thema wählen",
+      "topics": {
+        "booking": "Eine neue Buchung",
+        "tracking": "Wo ist meine Sendung?",
+        "damage": "Schaden oder Verlust",
+        "invoice": "Rechnungen und Zahlung",
+        "business": "Geschäftsversand",
+        "other": "Etwas anderes"
+      },
+      "trackingNumber": "Sendungsnummer",
+      "company": "Firma",
+      "optional": "optional",
+      "message": "Ihre Nachricht",
+      "privacyNote": "Wir nutzen Ihre Angaben nur, um Ihre Nachricht zu beantworten. Siehe Datenschutzerklärung.",
+      "submit": "Nachricht senden",
+      "successTitle": "Nachricht gesendet",
+      "successText": "Vielen Dank. Wir antworten so schnell wie möglich an {email}.",
+      "errors": {
+        "nameRequired": "Geben Sie Ihren Namen ein.",
+        "emailInvalid": "Geben Sie eine gültige E-Mail-Adresse ein, zum Beispiel name@beispiel.de.",
+        "topicRequired": "Wählen Sie ein Thema.",
+        "messageTooShort": "Bitte schreiben Sie mindestens 10 Zeichen.",
+        "tooLong": "Das ist zu lang."
+      }
+    }
+  },
+  "FaqPage": {
+    "meta": {
+      "title": "Häufige Fragen",
+      "description": "Antworten zu Buchung, Preisen, Zustellung, Sendungsverfolgung und Versandregeln."
+    },
+    "eyebrow": "FAQ",
+    "title": "Häufige Fragen",
+    "intro": "Schnelle Antworten zu Buchung, Preisen, Zustellung und Sendungsverfolgung.",
+    "categoriesLabel": "FAQ-Kategorien",
+    "categories": {
+      "booking": "Buchung",
+      "prices": "Preise und Zahlung",
+      "delivery": "Abholung und Zustellung",
+      "tracking": "Sendungsverfolgung",
+      "shipping": "Verpackung und Versicherung"
+    },
+    "items": {
+      "booking": {
+        "account": {
+          "q": "Brauche ich ein Konto zum Buchen?",
+          "a": "Nein. Sie brauchen nur eine E-Mail-Adresse. Wir legen automatisch ein Konto an, damit Sie Ihre Sendung verfolgen und Ihre Rechnung herunterladen können."
+        },
+        "steps": {
+          "q": "Wie funktioniert die Buchung?",
+          "a": "Strecke und Gewicht wählen, Adressen und Abholtermin eingeben, bezahlen. Das sind drei Schritte."
+        },
+        "change": {
+          "q": "Kann ich eine Buchung ändern oder stornieren?",
+          "a": "Sie können eine Buchung bis zum Vortag der Abholung kostenlos ändern oder stornieren, im Konto oder über den Support. Nach der Abholung ist keine Stornierung mehr möglich."
+        }
+      },
+      "prices": {
+        "price": {
+          "q": "Wie wird der Preis berechnet?",
+          "a": "Nach Strecke, Gewicht und Service. Sie sehen den Endpreis inklusive MwSt. und aller Zuschläge vor der Zahlung."
+        },
+        "payment": {
+          "q": "Wie kann ich bezahlen?",
+          "a": "Sie können per Kredit- oder Debitkarte, PayPal, Apple Pay, Google Pay oder SEPA-Lastschrift zahlen. Geschäftskunden können auch per Monatsrechnung zahlen."
+        },
+        "vat": {
+          "q": "Sind die Preise inklusive MwSt.?",
+          "a": "Ja. Preise für Privatkunden enthalten immer die MwSt."
+        }
+      },
+      "delivery": {
+        "countries": {
+          "q": "In welche Länder liefern Sie?",
+          "a": "Wir liefern innerhalb und zwischen allen 27 EU-Ländern. Alle Länder mit Preisen und Lieferinfos finden Sie auf der Zielländer-Seite."
+        },
+        "pickup": {
+          "q": "Wann wird meine Sendung abgeholt?",
+          "a": "Am Datum und im Zeitfenster, das Sie bei der Buchung wählen."
+        },
+        "times": {
+          "q": "Wie lange dauert die Zustellung?",
+          "a": "Innerhalb Deutschlands dauert Standard 1–2 Werktage. In andere EU-Länder meist 2–5 Werktage mit Standard und 1–3 Werktage mit Express. Gezählt ab Abholung, ohne Wochenenden und Feiertage; Richtwerte, keine Garantie."
+        }
+      },
+      "tracking": {
+        "tracking": {
+          "q": "Wie verfolge ich meine Sendung?",
+          "a": "Geben Sie Ihre Sendungsnummer auf der Seite Sendungsverfolgung ein. Sie können mehrere Sendungen gleichzeitig verfolgen."
+        },
+        "notFound": {
+          "q": "Meine Sendungsnummer wird nicht gefunden. Was nun?",
+          "a": "Neue Sendungen erscheinen nach einigen Stunden. Wenn sie dann noch nicht gefunden wird, kontaktieren Sie uns."
+        }
+      },
+      "shipping": {
+        "prohibited": {
+          "q": "Was darf ich nicht versenden?",
+          "a": "Manche Artikel dürfen nicht per Kurier versendet werden. Siehe unsere Liste der verbotenen Artikel."
+        },
+        "packing": {
+          "q": "Wie verpacke ich meine Sendung?",
+          "a": "Stabilen Karton verwenden, Hohlräume füllen und alle Nähte verkleben. Unser Verpackungsratgeber erklärt die Details."
+        },
+        "insurance": {
+          "q": "Ist meine Sendung versichert?",
+          "a": "Jede Sendung ist bis 500 € gegen Verlust und Beschädigung abgesichert. Bei der Buchung können Sie eine Zusatzversicherung für den Warenwert bis 2.500 € hinzufügen."
+        }
+      }
+    },
+    "stillQuestions": "Noch Fragen?",
+    "contactLink": "Support kontaktieren"
+  },
+  "PackingGuide": {
+    "meta": {
+      "title": "Verpackungsratgeber",
+      "description": "So verpacken Sie Pakete sicher für den Kurierversand."
+    },
+    "eyebrow": "Hilfe",
+    "title": "Verpackungsratgeber",
+    "intro": "Gute Verpackung schützt Ihre Sendung und vermeidet Verzögerungen.",
+    "tocLabel": "Auf dieser Seite",
+    "sections": {
+      "box": {
+        "title": "Den richtigen Karton wählen",
+        "text": "Verwenden Sie einen stabilen, unbeschädigten Karton, der etwas größer als der Inhalt ist. Für schwere Artikel eignen sich doppelwellige Kartons am besten. Alte Etiketten entfernen."
+      },
+      "padding": {
+        "title": "Hohlräume füllen",
+        "text": "Jeden Artikel einwickeln und alle Lücken mit Polstermaterial füllen, damit nichts verrutscht. Schütteln Sie den Karton leicht: Hören Sie Bewegung, polstern Sie nach."
+      },
+      "sealing": {
+        "title": "Gut verschließen",
+        "text": "Alle Nähte mit kräftigem Packband verschließen, oben und unten in H-Form. Keine Schnur und kein Packpapier außen verwenden."
+      },
+      "labels": {
+        "title": "Etiketten und Dokumente",
+        "text": "Kleben Sie das Etikett auf die größte flache Seite und entfernen oder überkleben Sie alte Etiketten und Barcodes."
+      },
+      "fragile": {
+        "title": "Zerbrechliches",
+        "text": "Zerbrechliche Artikel einzeln einwickeln, Abstand zu den Kartonwänden halten und rundum zusätzlich polstern. Ein Aufkleber „Zerbrechlich“ ersetzt keine gute Verpackung."
+      },
+      "measure": {
+        "title": "Wiegen und messen",
+        "text": "Wiegen Sie den gepackten Karton und messen Sie Länge, Breite und Höhe in Zentimetern. Genaue Angaben vermeiden Zuschläge und Verzögerungen."
+      }
+    }
+  },
+  "ProhibitedPage": {
+    "meta": {
+      "title": "Verbotene Artikel",
+      "description": "Artikel, die nicht per Kurier versendet werden dürfen, und Artikel mit Einschränkungen."
+    },
+    "eyebrow": "Hilfe",
+    "title": "Verbotene und eingeschränkte Artikel",
+    "intro": "Bitte prüfen Sie diese Liste vor der Buchung.",
+    "tocLabel": "Auf dieser Seite",
+    "sections": {
+      "prohibited": {
+        "title": "Artikel, die wir nicht versenden",
+        "text": "Gefahrgut und alles, dessen Versand verboten ist, können wir nicht befördern. Dazu gehören Sprengstoffe, Feuerwerk und Munition, Waffen und Nachbildungen, entzündliche, giftige oder ätzende Stoffe, Drogen, Bargeld, Schecks und Edelmetalle, lebende Tiere sowie gefälschte Waren. Wenn Sie unsicher sind, fragen Sie vor der Buchung unseren Support."
+      },
+      "restricted": {
+        "title": "Artikel mit Einschränkungen",
+        "text": "Manche Gegenstände dürfen nur unter Auflagen oder mit besonderer Verpackung versendet werden, zum Beispiel Lithiumbatterien, Parfüm und Spraydosen, Alkohol, Medikamente, verderbliche Lebensmittel sowie zerbrechliche oder wertvolle Gegenstände. Kontaktieren Sie vor der Buchung unseren Support, wenn Ihre Sendung so etwas enthält."
+      },
+      "countries": {
+        "title": "Länderspezifische Regeln",
+        "text": "Innerhalb der EU-Zollunion ist keine Zollanmeldung nötig. Für Ziele außerhalb ist eine Zollanmeldung erforderlich, und es gelten die Einfuhrbestimmungen des Ziellandes, die strenger sein können als die Listen oben."
+      },
+      "questions": {
+        "title": "Unsicher?",
+        "text": "Wenn Sie nicht sicher sind, ob ein Artikel erlaubt ist, kontaktieren Sie uns vor der Buchung."
+      }
+    }
+  },
+  "InsurancePage": {
+    "meta": {
+      "title": "Versicherung",
+      "description": "Was versichert ist, Zusatzschutz und wie Sie einen Schaden melden."
+    },
+    "eyebrow": "Hilfe",
+    "title": "Versicherung und Haftung",
+    "intro": "Was passiert, wenn etwas schiefgeht.",
+    "tocLabel": "Auf dieser Seite",
+    "sections": {
+      "covered": {
+        "title": "Was versichert ist",
+        "text": "Jede Sendung ist während des Transports bis 500 € gegen Verlust und Beschädigung abgesichert, im Preis enthalten. Der Schutz beginnt mit der Abholung und endet mit der Zustellung."
+      },
+      "extra": {
+        "title": "Zusatzschutz",
+        "text": "Für wertvolle Inhalte können Sie bei der Buchung eine Zusatzversicherung für den Warenwert bis 2.500 € hinzufügen, ab 4,90 €. Der genaue Preis wird vor dem Bezahlen angezeigt. Bewahren Sie einen Wertnachweis auf, etwa Quittung oder Rechnung."
+      },
+      "excluded": {
+        "title": "Was nicht versichert ist",
+        "text": "Nicht versichert sind verbotene oder ohne Freigabe versendete eingeschränkte Gegenstände, Schäden durch unzureichende Verpackung, Bargeld und Edelmetalle, Folgeschäden wie entgangener Gewinn sowie Verspätungen."
+      },
+      "claims": {
+        "title": "Schaden melden",
+        "text": "Kommt Ihre Sendung beschädigt oder gar nicht an, wenden Sie sich so schnell wie möglich mit Ihrer Sendungsnummer an unseren Support. Bewahren Sie Verpackung und Inhalt auf und fotografieren Sie Schäden. Wir begleiten Sie durch die Schadensmeldung."
+      }
+    }
+  },
+  "Destinations": {
+    "meta": {
+      "title": "Zielländer",
+      "description": "Pakete in Länder in ganz Europa versenden. Preise für jedes Zielland ansehen."
+    },
+    "eyebrow": "Zielländer",
+    "title": "Wohin wir liefern",
+    "intro": "Wählen Sie ein Zielland, um Preise, Zustellinformationen und Zollhinweise zu sehen.",
+    "mapNote": "Illustration. Die Liste zeigt die buchbaren Länder.",
+    "listLabel": "Länder",
+    "countryTitle": "Paket nach {country} versenden",
+    "countryDescription": "Kurierpreise und Zustellinformationen für Pakete nach {country}. In wenigen Minuten online buchen.",
+    "countryIntro": "Preise, Zustellinformationen und Zollhinweise für Pakete nach {country}. Ihren genauen Preis sehen Sie in Sekunden.",
+    "pricesTo": "Preise {from} → {to}",
+    "weight": "Gewicht",
+    "standard": "Standard",
+    "express": "Express",
+    "upTo": "bis {weight} kg",
+    "vatNote": "Preise inklusive MwSt. Der genaue Preis hängt von den Postleitzahlen ab.",
+    "demoNotice": "Ab-Preise: Ihr genauer Preis hängt von den Postleitzahlen ab und wird vor dem Bezahlen angezeigt.",
+    "timesTitle": "Laufzeiten",
+    "times": "Standard: meist 2–5 Werktage. Express: meist 1–3 Werktage. Gezählt ab Abholung, ohne Wochenenden und Feiertage; Richtwerte, keine Garantie.",
+    "customsTitle": "Zoll",
+    "customsEu": "Für Sendungen innerhalb der EU-Zollunion ist keine Zollanmeldung nötig.",
+    "customsNonEu": "Diese Strecke verlässt das EU-Zollgebiet, daher ist eine Zollanmeldung nötig. Die Angaben fragen wir bei der Buchung ab.",
+    "faqTitle": "Fragen zu diesem Zielland",
+    "faq": {
+      "priceQ": "Was kostet ein Paket nach {country}?",
+      "priceA": "Das hängt von Gewicht und Service ab. Die Tabelle oben zeigt Preise ab Deutschland; Ihren genauen Preis sehen Sie, sobald Sie beide Postleitzahlen eingeben.",
+      "customsQ": "Brauche ich Zollpapiere für {country}?"
+    },
+    "relatedRoutes": "Weitere Zielländer",
+    "routeEyebrow": "Strecke",
+    "routeTitle": "Kurier {from} → {to}",
+    "routeDescription": "Kurierversand von {from} nach {to}: Live-Preise nach Gewicht, Zustellinformationen und Online-Buchung.",
+    "routeIntro": "Pakete von {from} nach {to} versenden, mit Sofortpreis und Online-Buchung.",
+    "routeCta": "Diese Strecke buchen"
+  },
+  "Blog": {
+    "meta": {
+      "title": "Blog und Ratgeber",
+      "description": "Ratgeber und Neuigkeiten zum Paketversand in Europa."
+    },
+    "eyebrow": "Blog",
+    "title": "Blog und Ratgeber",
+    "intro": "Praktische Ratgeber zum Versand in ganz Europa.",
+    "readingTime": "{minutes} Min. Lesezeit",
+    "guidesTitle": "Hilfe-Ratgeber"
+  },
+  "LegalNotice": {
+    "meta": {
+      "title": "Impressum",
+      "description": "Angaben gemäß § 5 DDG."
+    },
+    "title": "Impressum",
+    "sections": {
+      "provider": {
+        "title": "Diensteanbieter",
+        "text": "Dire Transport wird betrieben von [CLIENT: legal company name], [CLIENT: company address]."
+      },
+      "contact": {
+        "title": "Kontakt",
+        "text": "Telefon: [CLIENT: phone number] · E-Mail: [CLIENT: contact email]"
+      },
+      "register": {
+        "title": "Registereintrag",
+        "text": "Eingetragen im Handelsregister des Amtsgerichts [CLIENT: register court] unter [CLIENT: register number]. Geschäftsführung: [CLIENT: managing director]."
+      },
+      "vat": {
+        "title": "Umsatzsteuer-ID",
+        "text": "Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: [CLIENT: VAT ID]"
+      },
+      "responsible": {
+        "title": "Verantwortlich für den Inhalt",
+        "text": "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: [CLIENT: name], Anschrift wie oben."
+      },
+      "disputes": {
+        "title": "Verbraucherstreitbeilegung",
+        "text": "Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen (§ 36 VSBG). Bei Beschwerden wenden Sie sich bitte zuerst an unseren Support."
+      },
+      "images": {
+        "title": "Bildnachweise",
+        "text": "Fotos und Illustrationen auf dieser Website wurden für Dire Transport erstellt. Screenshots des Kundenkontos zeigen unsere eigene Software mit Demodaten."
+      }
+    }
+  },
+  "Privacy": {
+    "meta": {
+      "title": "Datenschutzerklärung",
+      "description": "Wie wir Ihre personenbezogenen Daten verarbeiten."
+    },
+    "title": "Datenschutzerklärung",
+    "sections": {
+      "controller": {
+        "title": "Verantwortlicher",
+        "text": "Verantwortlich für die Verarbeitung Ihrer personenbezogenen Daten ist [CLIENT: legal company name], [CLIENT: company address], E-Mail: [CLIENT: privacy email]."
+      },
+      "data": {
+        "title": "Welche Daten wir verarbeiten",
+        "text": "Wir verarbeiten die Daten, die Sie uns geben (Name, Adressen, E-Mail, Telefon, Sendungsdaten, Zahlungsstatus), sowie technische Daten für den sicheren Betrieb der Website (IP-Adresse, Browser, Zugriffszeit). Wir nutzen keine Werbe-Tracker."
+      },
+      "booking": {
+        "title": "Buchungen",
+        "text": "Ihre Buchungsdaten nutzen wir, um die Sendung durchzuführen, die Rechnung zu erstellen und Sie über den Status zu informieren (Art. 6 Abs. 1 lit. b DSGVO). Absender- und Empfängerdaten werden an den transportierenden Frachtführer weitergegeben."
+      },
+      "account": {
+        "title": "Automatische Kontoerstellung",
+        "text": "Wenn Sie ein Kundenkonto haben, speichern wir Profil, Adressen, Sendungen und Rechnungen, damit Sie jederzeit darauf zugreifen können. Unter „Datenschutz & Daten“ können Sie Ihre Daten herunterladen oder löschen."
+      },
+      "contact": {
+        "title": "Kontaktformular",
+        "text": "Wenn Sie uns kontaktieren, nutzen wir Ihre Angaben nur zur Beantwortung Ihrer Anfrage (Art. 6 Abs. 1 lit. b und f DSGVO) und löschen sie, sobald sie nicht mehr benötigt werden."
+      },
+      "storage": {
+        "title": "Speicherung in Ihrem Browser",
+        "text": "Wir nutzen nur Cookies und lokale Speicherung, die für den Betrieb der Website nötig sind, etwa Sprache, Darstellung und Anmeldung. Optionale Cookies setzen wir nur mit Ihrer Einwilligung, die Sie jederzeit unter „Cookie-Einstellungen“ ändern können."
+      },
+      "processors": {
+        "title": "Auftragsverarbeiter (alle in der EU)",
+        "text": "Wir arbeiten mit Dienstleistern, die Daten in unserem Auftrag auf Grundlage eines Auftragsverarbeitungsvertrags verarbeiten: Hosting, E-Mail-Versand, Zahlungsabwicklung und die Frachtführer, die Ihre Sendung transportieren. Daten bleiben nach Möglichkeit in der EU."
+      },
+      "retention": {
+        "title": "Speicherdauer",
+        "text": "Wir speichern Ihre Daten nur so lange, wie es für die genannten Zwecke nötig ist. Rechnungen und Buchungsbelege bewahren wir für die gesetzlichen Fristen des deutschen Steuer- und Handelsrechts auf (bis zu 10 Jahre)."
+      },
+      "rights": {
+        "title": "Ihre Rechte",
+        "text": "Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung, auf Datenübertragbarkeit sowie auf Widerspruch. Beruht eine Verarbeitung auf Einwilligung, können Sie diese jederzeit widerrufen."
+      },
+      "complaints": {
+        "title": "Beschwerderecht",
+        "text": "Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren, insbesondere in dem EU-Land Ihres Wohnorts oder des mutmaßlichen Verstoßes."
+      }
+    }
+  },
+  "Terms": {
+    "meta": {
+      "title": "Allgemeine Geschäftsbedingungen",
+      "description": "AGB für Kurierdienstleistungen."
+    },
+    "title": "Allgemeine Geschäftsbedingungen",
+    "sections": {
+      "scope": {
+        "title": "Geltungsbereich",
+        "text": "Diese AGB gelten für alle über Dire Transport gebuchten Kurier- und Transportleistungen mit [CLIENT: legal company name], für Verbraucher und Unternehmer. Abweichende Bedingungen des Kunden gelten nur bei schriftlicher Zustimmung."
+      },
+      "contract": {
+        "title": "Vertragsschluss",
+        "text": "Der Vertrag kommt zustande, wenn Sie die Buchung mit „Zahlungspflichtig bestellen“ abschließen und wir sie per E-Mail bestätigen. Vor der Buchung können Sie Ihre Eingaben in jedem Schritt korrigieren."
+      },
+      "prices": {
+        "title": "Preise und Zahlung",
+        "text": "Es gilt der vor der Zahlung angezeigte Preis inklusive MwSt. und aller Zuschläge. Weichen Gewicht oder Maße vom gebuchten Paket ab, können wir die Differenz nach aktueller Preisliste berechnen und informieren Sie vorher."
+      },
+      "pickup": {
+        "title": "Abholung und Zustellung",
+        "text": "Bitte halten Sie das Paket am vereinbarten Tag verpackt, etikettiert und abholbereit an der Abholadresse bereit. Ist es nicht bereit oder niemand anwesend, kann ein erneuter Versuch kostenpflichtig sein oder die Buchung storniert werden."
+      },
+      "liability": {
+        "title": "Haftung",
+        "text": "Wir haften für Verlust oder Beschädigung der Sendung von der Abholung bis zur Zustellung bis 500 € je Sendung bzw. bis zum versicherten Wert bei Zusatzversicherung. Für Vorsatz, grobe Fahrlässigkeit und Verletzung von Leben, Körper oder Gesundheit haften wir unbeschränkt."
+      },
+      "law": {
+        "title": "Anwendbares Recht",
+        "text": "Es gilt deutsches Recht unter Ausschluss des UN-Kaufrechts. Für Verbraucher bleiben zwingende Verbraucherschutzvorschriften ihres Wohnsitzstaates unberührt. Für Unternehmer ist Gerichtsstand unser Sitz."
+      }
+    }
+  },
+  "AccessibilityStatement": {
+    "meta": {
+      "title": "Erklärung zur Barrierefreiheit",
+      "description": "Wie barrierefrei diese Website ist und wie Sie uns Rückmeldung geben."
+    },
+    "title": "Erklärung zur Barrierefreiheit",
+    "sections": {
+      "status": {
+        "title": "Stand der Vereinbarkeit",
+        "text": "Wir haben diese Website nach WCAG 2.2 Stufe AA gestaltet und getestet – inklusive Tastaturbedienung, Screenreader, Zoom bis 400 % und reduzierter Bewegung. Eine unabhängige Prüfung steht noch aus; das Ergebnis veröffentlichen wir hier."
+      },
+      "limitations": {
+        "title": "Bekannte Einschränkungen",
+        "text": "Einige orangefarbene Schaltflächen, Links und kleine orangefarbene Texte haben einen Farbkontrast unter der WCAG-2.2-AA-Anforderung für normale Schriftgröße (4,5:1). Wir prüfen das gemeinsam mit unseren Markenfarben."
+      },
+      "feedback": {
+        "title": "Feedback und Kontakt",
+        "text": "Wenn auf dieser Website etwas für Sie nicht funktioniert, schreiben Sie uns über das Kontaktformular und beschreiben Sie Seite und Problem. Wir antworten Ihnen per E-Mail."
+      },
+      "enforcement": {
+        "title": "Durchsetzungsverfahren",
+        "text": "Wenn Sie mit unserer Antwort nicht zufrieden sind, können Sie sich an die Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (MLBF) in Magdeburg wenden."
+      }
+    }
+  },
+  "Cancellation": {
+    "meta": {
+      "title": "Widerrufsbelehrung",
+      "description": "Ihr Widerrufsrecht als Verbraucher."
+    },
+    "title": "Widerrufsbelehrung",
+    "sections": {
+      "right": {
+        "title": "Widerrufsrecht",
+        "text": "Als Verbraucher können Sie diesen Vertrag binnen 14 Tagen ohne Angabe von Gründen widerrufen. Die Frist beginnt mit Vertragsschluss. Um zu widerrufen, informieren Sie uns ([CLIENT: legal company name], [CLIENT: company address], E-Mail: [CLIENT: contact email]) mit einer eindeutigen Erklärung, etwa per E-Mail oder mit dem Widerrufsformular unten."
+      },
+      "consequences": {
+        "title": "Folgen des Widerrufs",
+        "text": "Wenn Sie widerrufen, erstatten wir alle erhaltenen Zahlungen unverzüglich, spätestens binnen 14 Tagen ab Eingang des Widerrufs, über dasselbe Zahlungsmittel. Dafür berechnen wir keine Entgelte."
+      },
+      "earlyStart": {
+        "title": "Vorzeitiger Beginn der Dienstleistung",
+        "text": "Haben Sie verlangt, dass die Leistung vor Ablauf der Widerrufsfrist beginnt, zahlen Sie bei Widerruf einen angemessenen Betrag für den bereits erbrachten Teil. Das Widerrufsrecht erlischt vorzeitig, wenn wir die Leistung auf Ihren ausdrücklichen Wunsch vollständig erbracht haben."
+      },
+      "modelForm": {
+        "title": "Muster-Widerrufsformular",
+        "text": "Muster-Widerrufsformular: An [CLIENT: legal company name], [CLIENT: company address], [CLIENT: contact email]. Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über die folgende Dienstleistung: … Bestellt am: … Name: … Anschrift: … Datum: … (Unterschrift nur bei Mitteilung auf Papier.)"
+      }
+    }
+  },
+  "CookieSettings": {
+    "meta": {
+      "title": "Cookie-Einstellungen",
+      "description": "Welche Daten diese Website in Ihrem Browser speichert."
+    },
+    "title": "Cookie-Einstellungen",
+    "sections": {
+      "summary": {
+        "title": "Zusammenfassung",
+        "text": "Diese Website setzt keine Cookies und nutzt kein Tracking und keine Analyse. Sie speichert nur, was für die von Ihnen genutzten Funktionen unbedingt nötig ist, direkt in Ihrem Browser."
+      },
+      "storage": {
+        "title": "Was wir speichern",
+        "text": "Die Tabelle oben listet jeden Eintrag. Nichts wird an Dritte übertragen."
+      },
+      "consent": {
+        "title": "Einwilligung",
+        "text": "Da nur unbedingt erforderlicher Speicher genutzt wird, ist keine Einwilligung nötig. Sollte sich das ändern, fragen wir Sie vorher, und Ablehnen ist so einfach wie Zustimmen."
+      }
+    },
+    "tableTitle": "Von dieser Website genutzter Browserspeicher",
+    "columns": {
+      "name": "Name",
+      "type": "Typ",
+      "purpose": "Zweck"
+    },
+    "purposes": {
+      "booking": "Speichert Ihre Buchungsangaben während der Buchung (wird beim Schließen des Tabs gelöscht).",
+      "confirmation": "Zeigt Ihre Buchungsbestätigung an (wird beim Schließen des Tabs gelöscht).",
+      "theme": "Merkt sich das von Ihnen gewählte helle/dunkle Farbschema."
+    }
+  },
+  "Legal": {
+    "lastUpdated": "Stand: {date}",
+    "lawyerNotice": "Entwurf: Diese Seite wird von unserer Rechtsberatung geprüft.",
+    "toc": "Inhalt",
+    "withdrawal": {
+      "title": "Online widerrufen",
+      "intro": "Mit diesem Formular widerrufen Sie Ihren Vertrag. Wir bestätigen den Eingang per E-Mail.",
+      "name": "Vollständiger Name",
+      "email": "E-Mail",
+      "address": "Anschrift",
+      "order": "Buchungs- oder Sendungsnummer",
+      "orderHint": "Sie finden sie in Ihrer Bestätigungs-E-Mail.",
+      "orderedOn": "Gebucht am",
+      "statement": "Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über die oben genannte Dienstleistung.",
+      "submit": "Widerruf senden",
+      "successTitle": "Widerruf eingegangen",
+      "successText": "Wir haben Ihren Widerruf erhalten und bestätigen ihn an {email}.",
+      "errors": {
+        "nameRequired": "Geben Sie Ihren Namen ein.",
+        "emailInvalid": "Geben Sie eine gültige E-Mail-Adresse ein, zum Beispiel name@beispiel.de.",
+        "addressRequired": "Geben Sie Ihre Anschrift ein.",
+        "orderRequired": "Geben Sie die Buchungs- oder Sendungsnummer ein.",
+        "dateRequired": "Wählen Sie das Buchungsdatum."
+      }
+    }
+  },
+  "Newsletter": {
+    "home": "Zur Startseite",
+    "confirmed": {
+      "title": "Anmeldung bestätigt",
+      "text": "Vielen Dank. Sie erhalten nun unsere Neuigkeiten und Angebote. Sie können sich jederzeit abmelden."
+    },
+    "unsubscribed": {
+      "title": "Sie sind abgemeldet",
+      "text": "Sie erhalten keine Neuigkeiten und Angebote mehr von uns."
+    },
+    "expired": {
+      "title": "Dieser Link ist abgelaufen",
+      "text": "Der Link ist ungültig oder abgelaufen. Bitte fordern Sie einen neuen an."
+    }
+  },
+  "Dashboard": {
+    "tracker": {
+      "title": "Sendungsverfolgung",
+      "meta": "Aktueller Status einer laufenden Sendung",
+      "number": "Sendungsnummer",
+      "details": "Sendungsdetails ansehen",
+      "from": "Von",
+      "to": "Nach",
+      "steps": "Sendungsverlauf",
+      "stepDone": "abgeschlossen",
+      "stepCurrent": "aktueller Schritt",
+      "stepUpcoming": "noch nicht erreicht"
+    }
+  },
+  "TabStats": {
+    "vsLastMonth": "ggü. Vormonat",
+    "shipments": {
+      "total": "Alle Sendungen",
+      "totalSub": "Mit diesem Konto gebucht",
+      "active": "Unterwegs",
+      "activeSub": "Gebucht, abgeholt oder unterwegs",
+      "delivered": "Zugestellt",
+      "deliveredSub": "{percent} aller Sendungen",
+      "problems": "Brauchen Aufmerksamkeit",
+      "problemsSub": "{count, plural, =0 {Keine Zustellprobleme} one {# Zustellproblem} other {# Zustellprobleme}}"
+    },
+    "invoices": {
+      "month": "Diesen Monat berechnet",
+      "open": "Offener Betrag",
+      "openSub": "{count, plural, =0 {Nichts zu bezahlen} one {# Rechnung offen} other {# Rechnungen offen}}",
+      "paid": "Bezahlte Rechnungen",
+      "paidSub": "{amount} insgesamt",
+      "average": "Durchschnittliche Rechnung",
+      "averageSub": "{count, plural, one {Aus # Rechnung} other {Aus # Rechnungen}}"
+    },
+    "addresses": {
+      "recipients": "Empfänger",
+      "recipientsSub": "Personen, an die Sie gesendet haben",
+      "countries": "Zielländer",
+      "countriesSub": "Länder, in die Sie versendet haben",
+      "top": "Häufigstes Ziel",
+      "topSub": "{count, plural, one {# Sendung} other {# Sendungen}}",
+      "origins": "Abholorte",
+      "originsSub": "Wo Ihre Pakete starten"
+    },
+    "paymentMethods": {
+      "saved": "Gespeicherte Zahlungsarten",
+      "savedSub": "{count, plural, one {# einsatzbereit} other {# einsatzbereit}}",
+      "default": "Standard-Zahlungsart",
+      "defaultSub": "Beim Bezahlen vorausgewählt",
+      "none": "Keine",
+      "attention": "Handlungsbedarf",
+      "attentionSub": "Abgelaufen oder läuft in 60 Tagen ab",
+      "stored": "Gespeicherte Kartennummern",
+      "storedValue": "Keine",
+      "storedSub": "Liegen bei unserem Zahlungsdienstleister"
+    },
+    "profile": {
+      "shipments": "Gebuchte Sendungen",
+      "spent": "Gesamtausgaben",
+      "spentSub": "Alle Sendungen, inkl. MwSt.",
+      "language": "E-Mail-Sprache",
+      "languageSub": "Für Bestätigungen und Updates",
+      "type": "Kontotyp",
+      "private": "Privat",
+      "business": "Geschäftlich"
+    },
+    "privacy": {
+      "shipments": "Gespeicherte Sendungen",
+      "invoices": "Gespeicherte Rechnungen",
+      "addresses": "Gespeicherte Adressen",
+      "oldest": "Ältester Eintrag",
+      "sub": "Im Datenexport enthalten"
+    },
+    "business": {
+      "month": "Sendungen diesen Monat",
+      "spent": "Ausgaben diesen Monat",
+      "express": "Express-Anteil",
+      "expressSub": "Aller Sendungen"
+    },
+    "orders": {
+      "total": "Alle Aufträge",
+      "totalSub": "Im System",
+      "active": "Aktive Aufträge",
+      "delivered": "Zustellquote",
+      "deliveredSub": "{count, plural, one {# Auftrag zugestellt} other {# Aufträge zugestellt}}",
+      "problems": "Probleme"
+    },
+    "customers": {
+      "total": "Kunden",
+      "totalSub": "Mit mindestens einem Auftrag",
+      "business": "Geschäftskunden",
+      "businessSub": "{percent} der Kunden",
+      "average": "Durchschnittlicher Umsatz",
+      "averageSub": "Pro Kunde, gesamt",
+      "blocked": "Gesperrt",
+      "blockedSub": "Können nicht bestellen"
+    },
+    "pricing": {
+      "brackets": "Gewichtsstufen",
+      "bracketsSub": "Bis {kg} kg",
+      "surcharges": "Aktive Zuschläge",
+      "surchargesSub": "Von {count} eingerichteten",
+      "vat": "MwSt.-Satz",
+      "vatSub": "In jedem angezeigten Preis enthalten",
+      "base": "Niedrigster Grundpreis",
+      "baseSub": "Kleinste Gewichtsstufe"
+    },
+    "content": {
+      "languages": "Sprachen",
+      "languagesSub": "Website, E-Mails und App",
+      "services": "Leistungen",
+      "servicesSub": "Leistungsseiten",
+      "destinations": "Zielländer",
+      "destinationsSub": "Länderseiten",
+      "types": "Inhaltstypen",
+      "typesSub": "Im CMS verwaltet"
+    },
+    "reports": {
+      "bookings": "Buchungen, 8 Wochen",
+      "revenue": "Umsatz, 8 Wochen",
+      "weekly": "Buchungen pro Woche",
+      "weeklySub": "Durchschnitt über 8 Wochen",
+      "aov": "Durchschnittlicher Auftragswert",
+      "aovSub": "Inkl. MwSt."
+    },
+    "users": {
+      "staff": "Mitarbeiterkonten",
+      "staffSub": "Mit Zugang zu diesem Bereich",
+      "roles": "Verwendete Rollen",
+      "rolesSub": "Von {count} Rollen",
+      "active": "Diese Woche aktiv",
+      "activeSub": "In den letzten 7 Tagen angemeldet",
+      "owners": "Inhaber",
+      "ownersSub": "Voller Zugriff inkl. Abrechnung"
+    },
+    "settings": {
+      "features": "Aktive Funktionen",
+      "featuresSub": "Von {count} Schaltern"
+    },
+    "audit": {
+      "events": "Protokollierte Ereignisse",
+      "eventsSub": "Schreibgeschützt, vom Backend gespeichert",
+      "recent": "Letzte 24 Stunden",
+      "recentSub": "Vor dem neuesten Ereignis",
+      "actors": "Personen",
+      "actorsSub": "Mitarbeiter mit Änderungen",
+      "top": "Häufigste Aktion"
+    }
+  },
+  "Placeholders": {
+    "name": "z. B. Erika Mustermann",
+    "company": "z. B. Beispiel GmbH",
+    "label": "z. B. Büro, Mama, Lager",
+    "street": "z. B. Musterstraße 12",
+    "postcode": "z. B. 10115",
+    "city": "z. B. Berlin",
+    "email": "name@beispiel.de",
+    "colleagueEmail": "kollegin@beispiel.de",
+    "phone": "z. B. +49 30 1234567",
+    "password": "Passwort eingeben",
+    "currentPassword": "Ihr aktuelles Passwort",
+    "newPassword": "Sicheres Passwort wählen",
+    "confirmPassword": "Neues Passwort wiederholen",
+    "code": "6-stelliger Code",
+    "trackingNumber": "z. B. DT1A2B3C4D",
+    "trackingNumbers": "z. B. DT1A2B3C4D, DT77777777",
+    "weightKg": "z. B. 2,5",
+    "sizeCm": "z. B. 40",
+    "contents": "z. B. 2 Bücher und ein Pullover",
+    "amount": "z. B. 50,00",
+    "tariffCode": "z. B. 4901 10 00",
+    "vatId": "z. B. DE123456789",
+    "poReference": "z. B. BE-2026-001",
+    "leitwegId": "z. B. 04011000-12345-67",
+    "message": "Wie können wir helfen?",
+    "fullAddress": "Straße, PLZ, Ort, Land",
+    "internalNote": "Interne Notiz für das Team…",
+    "appStoreUrl": "https://apps.apple.com/…",
+    "playUrl": "https://play.google.com/…",
+    "price": "0,00"
+  },
+  "Visuals": {
+    "monthlyInvoice": "Monatsrechnung",
+    "month": "November",
+    "combined": "{count} Sendungen · 1 Rechnung",
+    "roles": {
+      "owner": "Inhaber",
+      "admin": "Admin",
+      "finance": "Buchhaltung"
+    },
+    "invite": "Kollegin einladen",
+    "vatId": "USt-IdNr.",
+    "valid": "Gültig · VIES",
+    "email": "E-Mail",
+    "continueGuest": "Als Gast fortfahren",
+    "price": {
+      "base": "Grundpreis",
+      "surcharges": "Zuschläge",
+      "vat": "MwSt.",
+      "total": "Gesamt"
+    },
+    "steps": {
+      "booked": "Gebucht",
+      "transit": "Unterwegs",
+      "delivered": "Zugestellt"
+    }
+  }
+}

@@ -1,0 +1,2128 @@
+{
+  "Metadata": {
+    "title": "Dire Transport",
+    "description": "Book courier deliveries across Europe online. See the final price including VAT straight away, book in a few steps and track every shipment."
+  },
+  "Common": {
+    "skipToContent": "Skip to main content",
+    "language": "Language",
+    "mainNavigation": "Main navigation",
+    "documents": {
+      "preview": "Preview",
+      "previewName": "Preview {name}",
+      "newTab": "(opens in a new tab)",
+      "label": "Shipping label",
+      "invoice": "Invoice"
+    }
+  },
+  "NotFound": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist or has moved.",
+    "backHome": "Back to the homepage",
+    "popular": "Popular pages"
+  },
+  "Error": {
+    "title": "Something Went Wrong",
+    "description": "An unexpected error occurred. Please try again.",
+    "retry": "Try again"
+  },
+  "Brand": {
+    "homeLabel": "Dire Transport – home"
+  },
+  "Navigation": {
+    "home": "Home",
+    "services": "Services",
+    "allServices": "All services",
+    "tracking": "Tracking",
+    "business": "Business",
+    "support": "Support",
+    "about": "About",
+    "login": "Log in",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "callUs": "Call us",
+    "changeLanguage": "Change language",
+    "mobileNavigation": "Mobile navigation",
+    "theme": "Theme"
+  },
+  "Services": {
+    "items": {
+      "parcels": {
+        "title": "Parcels"
+      },
+      "documents": {
+        "title": "Documents"
+      },
+      "express": {
+        "title": "Express"
+      },
+      "pallets": {
+        "title": "Pallets"
+      },
+      "businessShipping": {
+        "title": "Business Shipping"
+      }
+    }
+  },
+  "Footer": {
+    "tagline": "Courier deliveries across Europe, booked online.",
+    "servicesHeading": "Services",
+    "companyHeading": "Company",
+    "helpHeading": "Help",
+    "legalHeading": "Legal",
+    "contactHeading": "Contact",
+    "languageHeading": "Language",
+    "pricing": "Prices",
+    "destinations": "Destinations",
+    "blog": "Blog",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "packingGuide": "Packing guide",
+    "prohibitedItems": "Prohibited items",
+    "insurance": "Insurance",
+    "legalNotice": "Legal notice",
+    "privacy": "Privacy policy",
+    "terms": "Terms and conditions",
+    "cancellationPolicy": "Cancellation policy",
+    "accessibility": "Accessibility",
+    "cookieSettings": "Cookie settings",
+    "copyright": "© {year} {name}",
+    "footerNavigation": "Footer navigation",
+    "legalNavigation": "Legal information"
+  },
+  "AppBadges": {
+    "appStore": "Download on the App Store",
+    "googlePlay": "Get it on Google Play",
+    "scanToDownload": "Scan to download the app"
+  },
+  "Feedback": {
+    "loading": "Loading…",
+    "loadingPage": "Loading page…",
+    "notifications": "Notifications",
+    "close": "Close",
+    "retry": "Try again",
+    "genericError": "Something went wrong. Please try again.",
+    "offline": "You seem to be offline. Check your connection and try again."
+  },
+  "Home": {
+    "meta": {
+      "title": "Courier Delivery Across Europe: Instant Price, Book Online",
+      "description": "Get an instant price for courier delivery across Europe and book in a few steps, without an account. Track every shipment online."
+    },
+    "hero": {
+      "title": "Courier Across Europe, <highlight>Priced in Seconds</highlight>",
+      "description": "Tell us where it's going and how heavy it is. You see the final price straight away and book in a few steps, no account needed.",
+      "secondaryCta": "See all prices",
+      "imageAlt": "Courier van on a European city street",
+      "trust": {
+        "noAccount": "No account needed",
+        "vat": "Prices include VAT",
+        "payment": "Secure online payment"
+      },
+      "badge": "Courier delivery across Europe",
+      "trackCta": "Track a parcel",
+      "chipPrice": "Final price, VAT included",
+      "chipTracking": "Track every step online",
+      "bannerTitle": "From Pickup to the Front Door",
+      "bannerText": "Book online, hand over your parcel and follow every step until it arrives.",
+      "preview": {
+        "label": "Example of the shipment tracking view",
+        "title": "Shipment Tracking",
+        "example": "Example",
+        "idLabel": "Tracking number"
+      },
+      "howLink": "How it works"
+    },
+    "services": {
+      "eyebrow": "Services",
+      "title": "One Simple Booking",
+      "subtitle": "for every kind of shipment",
+      "description": "From a single envelope to a full pallet: choose what you're sending and get your price.",
+      "carouselLabel": "Our services",
+      "previous": "Previous services",
+      "next": "Next services",
+      "viewAll": "All services",
+      "imageAlt": "{service} shipment"
+    },
+    "about": {
+      "eyebrow": "About us",
+      "description": "We're a courier service for people and businesses sending across Europe: a clear price before you book, simple online booking and tracking from pickup to delivery.",
+      "imageAlt": "Dire Transport parcel ready for pickup",
+      "features": {
+        "europe": "Delivery across Europe",
+        "price": "Instant price, no hidden fees",
+        "tracking": "Live tracking",
+        "payment": "Secure payment"
+      },
+      "statement": "At Dire Transport, we make <highlight>courier delivery across Europe</highlight> simple. <muted>Get a price in seconds, book without an account and follow every step online, from pickup to the front door.</muted>",
+      "cardTitle": "From an Envelope to a Pallet",
+      "cardText": "Parcels, documents, express shipments and pallets, all booked the same simple way."
+    },
+    "why": {
+      "eyebrow": "Why us",
+      "title": "Shipping Made Simple",
+      "subtitle": "from the first price to the last mile",
+      "description": "Everything you need to send a parcel, without phone calls, paperwork or surprises at checkout.",
+      "imageAlt": "Courier loading parcels into a van",
+      "items": {
+        "guest": {
+          "title": "Book as a Guest",
+          "text": "Only your email address is needed. We set up an account for you so you can track shipments and download invoices.",
+          "link": "How booking works"
+        },
+        "prices": {
+          "title": "Clear, Final Prices",
+          "text": "You see the full price including VAT and every surcharge before you pay.",
+          "link": "See prices"
+        },
+        "tracking": {
+          "title": "Track Every Step",
+          "text": "Follow your shipment online with your tracking number, and get updates by email.",
+          "link": "Track a shipment"
+        },
+        "business": {
+          "title": "Ready for Businesses",
+          "text": "Book as a company, add your VAT ID and get invoices your accounting software can read.",
+          "link": "Business shipping"
+        }
+      },
+      "cta": "Get a price"
+    },
+    "coverage": {
+      "eyebrow": "Coverage",
+      "title": "Delivering Across Europe",
+      "description": "Book courier deliveries within one country or between European countries in a few clicks, with the price shown before you book.",
+      "countriesHeading": "Countries we deliver to",
+      "countriesPlaceholder": "All 27 EU countries, from Portugal to Finland.",
+      "viewAll": "All destinations"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Questions, Answered",
+      "viewAll": "All questions",
+      "items": {
+        "account": {
+          "q": "Do I need an account to book?",
+          "a": "No. You only need an email address. We create an account for you automatically so you can track your shipment and download your invoice, and we send you a link to set a password."
+        },
+        "price": {
+          "q": "How is the price calculated?",
+          "a": "The price depends on the route, the weight and the service you choose. You see the final price including VAT and any surcharges before you pay."
+        },
+        "countries": {
+          "q": "Which countries do you deliver to?",
+          "a": "We deliver within and between all 27 EU countries. You'll find every country, with prices and delivery information, on our destinations page."
+        },
+        "tracking": {
+          "q": "How do I track my shipment?",
+          "a": "Enter your tracking number on the tracking page. You can track several shipments at once."
+        },
+        "prohibited": {
+          "q": "Is there anything I can't send?",
+          "a": "Yes, some items can't be sent by courier. Please check the list of prohibited items before you book."
+        }
+      },
+      "description": "Quick answers about booking, prices and tracking."
+    },
+    "cta": {
+      "title": "Ready to Send?",
+      "text": "Get your price in seconds and book in a few steps.",
+      "button": "Get a price",
+      "track": "Track a parcel"
+    },
+    "app": {
+      "eyebrow": "App",
+      "title": "Your Shipments in Your Pocket",
+      "text": "Book, track and manage your shipments with the Dire Transport app.",
+      "imageAlt": "Dire Transport app on a phone"
+    },
+    "journey": {
+      "eyebrow": "How it works",
+      "title": "A Parcel's Journey Across Europe",
+      "intro": "From your first price to the front door, in four simple steps.",
+      "steps": {
+        "price": {
+          "title": "Get Your Price",
+          "text": "Enter where from, where to and the weight, and see your price instantly."
+        },
+        "pickup": {
+          "title": "We Pick It Up",
+          "text": "Choose a pickup date that suits you, and we collect your parcel from the address you give us."
+        },
+        "track": {
+          "title": "Track It Live",
+          "text": "Follow your parcel at every step, from pickup to delivery."
+        },
+        "delivered": {
+          "title": "Delivered",
+          "text": "Your parcel arrives at the door. That's it."
+        }
+      },
+      "cta": "Get your price",
+      "cities": {
+        "berlin": "Berlin",
+        "brussels": "Brussels",
+        "paris": "Paris"
+      },
+      "graphics": {
+        "priceTitle": "Your price",
+        "example": "Example",
+        "upTo": "Parcel up to {kg} kg",
+        "vat": "incl. VAT",
+        "pickupTitle": "Pickup scheduled",
+        "pickupText": "We collect it from your door.",
+        "deliveredTitle": "Delivered",
+        "deliveredText": "Handed over at the front door."
+      }
+    },
+    "portal": {
+      "eyebrow": "Customer account",
+      "title": "Every Shipment, Invoice and Address <highlight>in One Place</highlight>",
+      "description": "Booking works without an account. With one, everything stays together and your next booking takes seconds.",
+      "benefits": {
+        "tracking": {
+          "title": "Live Status of Every Shipment",
+          "text": "See where each parcel is, from booking to delivery, without typing in tracking numbers."
+        },
+        "invoices": {
+          "title": "Invoices Ready to Download",
+          "text": "Every invoice as a PDF, plus e-invoices (XML) for business accounts."
+        },
+        "addresses": {
+          "title": "Book Faster with Your Address Book",
+          "text": "Save senders and recipients once, then fill in a booking in a few clicks or book a past shipment again."
+        },
+        "spend": {
+          "title": "Your Spending at a Glance",
+          "text": "Weekly spend, open invoices and delivered shipments, calculated from your own bookings."
+        }
+      },
+      "create": "Create an account",
+      "login": "Log in",
+      "optional": "An account is optional: you can always book as a guest.",
+      "imageAlt": "The Dire Transport customer account: overview with active shipments, delivered this month, monthly spend, open invoices, a spending chart and live tracking of a shipment.",
+      "caption": "Screenshot of the customer account with demo data."
+    }
+  },
+  "BookingWidget": {
+    "label": "Get a price or track a shipment",
+    "tabs": {
+      "send": "Send a parcel",
+      "track": "Track"
+    },
+    "from": "From",
+    "to": "To",
+    "country": "Country",
+    "postcode": "Postcode",
+    "weight": "Weight",
+    "weightUpTo": "up to {weight} kg",
+    "exactWeightNote": "You can add the exact weight and size in the next step.",
+    "service": "Service",
+    "services": {
+      "standard": "Standard",
+      "express": "Express"
+    },
+    "price": "Your price",
+    "priceHint": "Choose the route and the weight to see your price.",
+    "calculating": "Calculating price…",
+    "vatIncluded": "incl. VAT",
+    "priceError": "We couldn't calculate a price right now.",
+    "routeUnavailable": "This route isn't available for booking.",
+    "demoNotice": "Example price: final prices are confirmed at launch.",
+    "continue": "Continue",
+    "trackLabel": "Tracking numbers",
+    "trackHint": "Enter one or more numbers, separated by commas or new lines.",
+    "trackButton": "Track",
+    "needHelp": "Need help?",
+    "errors": {
+      "countryRequired": "Choose a country.",
+      "postcodeRequired": "Enter a postcode.",
+      "weightRequired": "Choose a weight.",
+      "trackRequired": "Enter at least one tracking number."
+    },
+    "scope": {
+      "legend": "Delivery",
+      "domestic": "Within a country",
+      "international": "To another country"
+    }
+  },
+  "ServiceDescriptions": {
+    "parcels": "Boxes and packages, collected and delivered door to door.",
+    "documents": "Contracts, certificates and other important paperwork.",
+    "express": "For shipments that can't wait.",
+    "pallets": "Larger and heavier goods on a pallet.",
+    "businessShipping": "Regular shipping for companies, with monthly invoices."
+  },
+  "BookingFlow": {
+    "meta": {
+      "quoteTitle": "Get a Price",
+      "detailsTitle": "Shipment Details",
+      "paymentTitle": "Review and Pay",
+      "confirmationTitle": "Booking Confirmed"
+    },
+    "header": {
+      "help": "Help",
+      "secure": "Secure checkout"
+    },
+    "progress": {
+      "label": "Booking progress",
+      "step": "Step {current} of {total}",
+      "steps": {
+        "quote": "Price",
+        "details": "Details",
+        "payment": "Pay"
+      },
+      "completed": "completed"
+    },
+    "common": {
+      "continue": "Continue",
+      "back": "Back",
+      "edit": "Edit",
+      "optional": "optional",
+      "errorSummary": "Please correct the following:",
+      "sessionExpiredTitle": "Your Booking Session Has Expired",
+      "sessionExpiredText": "We couldn't find the details of your booking. Please start again; it only takes a minute.",
+      "startAgain": "Start again",
+      "loading": "Loading your booking…"
+    },
+    "quote": {
+      "title": "Where Is It Going?",
+      "intro": "Choose the route, the weight and the service. You see your final price straight away.",
+      "from": "From",
+      "to": "To",
+      "country": "Country",
+      "postcode": "Postcode",
+      "postcodeHint": "For example {example}",
+      "weight": "Weight",
+      "byCategory": "Weight category",
+      "exact": "Exact weight and size",
+      "weightUpTo": "up to {weight} kg",
+      "exactWeight": "Weight (kg)",
+      "length": "Length (cm)",
+      "width": "Width (cm)",
+      "height": "Height (cm)",
+      "service": "Service",
+      "services": {
+        "standard": {
+          "title": "Standard",
+          "description": "Our regular delivery."
+        },
+        "express": {
+          "title": "Express",
+          "description": "Faster delivery for urgent shipments."
+        }
+      },
+      "scope": {
+        "legend": "Delivery",
+        "domestic": "Within a country",
+        "international": "To another country"
+      },
+      "fromPostcode": "Pickup postcode",
+      "toPostcode": "Delivery postcode"
+    },
+    "summary": {
+      "title": "Your Shipment",
+      "route": "Route",
+      "weight": "Weight",
+      "service": "Service",
+      "total": "Total",
+      "vatIncluded": "incl. {rate}% VAT ({amount})",
+      "lines": {
+        "base": "Shipping",
+        "express": "Express surcharge",
+        "insurance": "Extra insurance"
+      },
+      "calculating": "Calculating price…",
+      "unavailable": "No price is available for this route and weight.",
+      "demoNotice": "Example price: final prices are confirmed at launch.",
+      "withinCountry": "Within {country}"
+    },
+    "details": {
+      "title": "Shipment Details",
+      "intro": "Tell us who sends, who receives and when we should pick up.",
+      "sender": "Sender",
+      "recipient": "Recipient",
+      "name": "Full name",
+      "company": "Company",
+      "street": "Street and house number",
+      "postcode": "Postcode",
+      "city": "City",
+      "country": "Country",
+      "pickup": "Pickup",
+      "pickupDate": "Pickup date",
+      "pickupDateHint": "Weekdays only, excluding public holidays. Book by 12:00 for pickup on the same day.",
+      "pickupSlot": "Time window",
+      "slot": "{from}–{to}",
+      "contentsHeading": "Contents",
+      "contents": "What are you sending?",
+      "contentsHint": "For example: books, clothing, spare parts.",
+      "declaredValue": "Value of the contents (€)",
+      "declaredValueHint": "Used for insurance and customs.",
+      "extraInsurance": "Add extra insurance",
+      "extraInsuranceHint": "Covers the declared value up to €2,500 against loss and damage, from €4.90. The exact price is shown before you pay.",
+      "customs": "Customs",
+      "customsIntro": "This shipment leaves the EU customs area, so we need a few more details.",
+      "customsReason": "Reason for export",
+      "customsReasons": {
+        "gift": "Gift",
+        "sale": "Sale of goods",
+        "documents": "Documents",
+        "return": "Returned goods",
+        "other": "Other"
+      },
+      "tariffCode": "HS tariff code",
+      "contact": "Your contact details",
+      "email": "Email",
+      "emailHint": "We send your confirmation and tracking updates here.",
+      "contactPhone": "Phone",
+      "phoneHint": "So the courier can reach you if needed.",
+      "business": "Booking as a business",
+      "businessHint": "Add your company details to the invoice.",
+      "companyName": "Company name",
+      "vatId": "VAT ID",
+      "vatIdHint": "For example DE123456789. We check it with the EU VIES service.",
+      "poReference": "PO or reference number",
+      "leitwegId": "Leitweg-ID",
+      "leitwegIdHint": "Only for German public-sector customers.",
+      "billing": "Billing address",
+      "billingSame": "Billing address is the same as the sender address"
+    },
+    "payment": {
+      "title": "Review and Pay",
+      "intro": "Check your booking, then choose how you'd like to pay.",
+      "review": "Your booking",
+      "route": "Route and service",
+      "addresses": "Addresses",
+      "pickup": "Pickup",
+      "contact": "Contact",
+      "account": "Your account",
+      "accountText": "We'll create an account for {email} so you can track your shipment and download your invoice. We'll email you a link to set a password.",
+      "paymentMethod": "Payment",
+      "expressPay": "Express checkout",
+      "otherMethods": "Other payment methods",
+      "methods": {
+        "apple_pay": "Apple Pay",
+        "google_pay": "Google Pay",
+        "paypal": "PayPal",
+        "card": "Credit or debit card",
+        "sepa": "SEPA Direct Debit"
+      },
+      "providerNote": "Payments are processed securely by our payment provider. You can pay by card, PayPal, Apple Pay, Google Pay or SEPA direct debit.",
+      "legal": "Before you order",
+      "termsNotice": "By placing your order you accept our <terms>terms and conditions</terms>. Read how we handle your data in our <privacy>privacy policy</privacy>.",
+      "cancellationNotice": "As a consumer, you have a 14-day right of withdrawal. <link>Cancellation policy</link>",
+      "earlyStart": "I expressly request that you start the service before the withdrawal period ends. I know that I lose my right of withdrawal once the service has been fully performed.",
+      "newsletter": "Send me news and offers by email. I can unsubscribe at any time.",
+      "submit": "Order and pay",
+      "submitting": "Placing your order…",
+      "paymentFailedTitle": "Payment Failed",
+      "paymentFailedText": "Your payment didn't go through and you haven't been charged. Please try again or choose another payment method.",
+      "errorTitle": "We Couldn't Place Your Order",
+      "errorText": "Something went wrong on our side and no payment was taken. Please try again.",
+      "signedIn": "Booking with your account",
+      "signedInText": "You're signed in as {email}. The shipment and its invoice will appear in your account.",
+      "savedMethods": "Your saved payment methods",
+      "savedDefault": "Default",
+      "savedExpiredHidden": "{count, plural, one {# expired card is hidden.} other {# expired cards are hidden.}}",
+      "manageSaved": "Manage payment methods",
+      "saveMethod": "Save this payment method for future bookings",
+      "saveMethodHint": "Stored securely by our payment provider. You can remove it in your account at any time.",
+      "provider": {
+        "cardTitle": "Card details",
+        "sepaTitle": "Bank account for SEPA Direct Debit",
+        "demoBadge": "Demo",
+        "cardNumber": "Card number",
+        "expiry": "Expiry date",
+        "expiryPlaceholder": "MM/YY",
+        "cvc": "Security code (CVC)",
+        "cvcHint": "3 or 4 digits on the back of your card.",
+        "cardName": "Name on card",
+        "accountHolder": "Account holder",
+        "iban": "IBAN",
+        "sepaMandate": "[TBD: SEPA mandate text from the payment provider (Open Question 26)]",
+        "cardDemoHint": "Demo: nothing you enter here is sent or stored. Test card {ok} pays successfully, {declined} is declined. Use any future expiry date and any CVC.",
+        "sepaDemoHint": "Demo: nothing you enter here is sent or stored. Any valid IBAN works, for example DE89 3704 0044 0532 0130 00.",
+        "walletNote": "After you select “Order and pay”, {method} opens so you can confirm the payment.",
+        "walletTitle": "Confirm with {method}",
+        "walletText": "Demo: on the live site, {method} opens here so you can confirm the payment. Confirm to place your demo order.",
+        "walletConfirm": "Confirm payment",
+        "walletCancel": "Cancel"
+      }
+    },
+    "confirmation": {
+      "title": "Booking Confirmed",
+      "intro": "Thank you! We've sent your confirmation to {email}.",
+      "trackingNumber": "Your tracking number",
+      "total": "Total paid: {amount}",
+      "copy": "Copy number",
+      "copied": "Tracking number copied",
+      "copyFailed": "Couldn't copy. Please select the number and copy it manually.",
+      "trackButton": "Track shipment",
+      "nextSteps": "What happens next",
+      "steps": {
+        "label": {
+          "title": "Prepare the Label",
+          "text": "Download and print the shipping label below (it's also in your confirmation email) and attach it to the largest side of your parcel."
+        },
+        "pickup": {
+          "title": "Have Your Parcel Ready",
+          "text": "Pack it securely and have it ready at the pickup address in your time window."
+        },
+        "track": {
+          "title": "Follow Your Shipment",
+          "text": "Use your tracking number to see every step."
+        }
+      },
+      "downloadLabel": "Download label",
+      "downloadInvoice": "Download invoice",
+      "documentsNote": "Your label and invoice are also attached to your confirmation email.",
+      "account": {
+        "title": "Set Your Password",
+        "text": "We created an account for {email}. Use the link in your email to set a password and see all your shipments.",
+        "button": "Go to login"
+      },
+      "bookAnother": "Book another shipment",
+      "noBooking": "There's no booking to show. It may have been completed in another tab."
+    },
+    "errors": {
+      "countryRequired": "Choose a country.",
+      "postcodeRequired": "Enter a postcode.",
+      "postcodeInvalid": "Enter a valid postcode, for example {example}.",
+      "weightRequired": "Choose a weight.",
+      "positiveNumber": "Enter a number greater than 0.",
+      "tooHeavy": "This is too heavy to book online. Please contact us for a quote.",
+      "nameRequired": "Enter the full name.",
+      "streetRequired": "Enter the street and house number.",
+      "cityRequired": "Enter the city.",
+      "tooLong": "This is too long. Please shorten it.",
+      "dateRequired": "Choose a pickup date.",
+      "slotRequired": "Choose a time window.",
+      "contentsRequired": "Describe what you're sending.",
+      "valueRequired": "Enter the value of the contents.",
+      "valueTooHigh": "For values over €100,000 please contact us.",
+      "emailInvalid": "Enter a valid email address, for example name@example.com.",
+      "phoneRequired": "Enter a phone number.",
+      "companyRequired": "Enter the company name.",
+      "vatIdInvalid": "Enter the VAT ID with its country code, for example DE123456789.",
+      "customsReasonRequired": "Choose a reason for export.",
+      "paymentMethodRequired": "Choose a payment method.",
+      "earlyStartRequired": "Please confirm this to place your order.",
+      "cardNumberRequired": "Enter your card number.",
+      "cardNumberInvalid": "Check your card number: it isn't valid.",
+      "expiryRequired": "Enter the expiry date.",
+      "expiryInvalid": "Enter the expiry date as MM/YY, for example 08/29.",
+      "expiryPast": "This card has expired. Use another card.",
+      "cvcRequired": "Enter the security code.",
+      "cvcInvalid": "Enter the 3 or 4 digit security code.",
+      "ibanRequired": "Enter your IBAN.",
+      "ibanInvalid": "Check your IBAN: it isn't valid."
+    }
+  },
+  "Theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "Tracking": {
+    "meta": {
+      "title": "Track Your Shipment",
+      "description": "Enter one or more tracking numbers to see the status and history of your shipments."
+    },
+    "title": "Track Your Shipment",
+    "intro": "Enter one or more tracking numbers to see where your shipments are.",
+    "label": "Tracking numbers",
+    "hint": "Separate several numbers with commas or new lines (up to 10).",
+    "button": "Track",
+    "errors": {
+      "required": "Enter at least one tracking number."
+    },
+    "tooMany": "We show the first 10 numbers. Please track the others separately.",
+    "loading": "Loading tracking information…",
+    "resultsTitle": "{count, plural, one {# shipment} other {# shipments}}",
+    "number": "Tracking number",
+    "from": "From",
+    "to": "To",
+    "estimated": "Estimated delivery",
+    "deliveredOn": "Delivered on",
+    "progress": "Delivery progress",
+    "done": "done",
+    "pending": "not yet",
+    "history": "Shipment history",
+    "states": {
+      "booked": "Booked",
+      "picked_up": "Picked up",
+      "in_transit": "In transit",
+      "out_for_delivery": "Out for delivery",
+      "delivered": "Delivered",
+      "exception": "Delivery problem"
+    },
+    "exceptionTitle": "There's a Problem with This Delivery",
+    "exceptionText": "Something has held up this delivery. Check the latest update above for details. If you need help, contact our support team with your tracking number and we'll work it out with you.",
+    "contactSupport": "Contact support",
+    "notFound": {
+      "title": "We Couldn't Find {number}",
+      "text": "Check the number for typos. New shipments can take a few hours to appear."
+    },
+    "invalid": {
+      "title": "{number} Isn't a Valid Tracking Number",
+      "text": "Tracking numbers start with two letters followed by 6 to 20 letters or digits, for example DT1A2B3C4D."
+    },
+    "empty": {
+      "title": "Find Your Shipment",
+      "text": "Enter a tracking number above to see its status."
+    },
+    "error": {
+      "title": "Tracking Is Temporarily Unavailable",
+      "text": "Please try again in a few minutes."
+    },
+    "help": {
+      "title": "Where Is My Tracking Number?",
+      "text": "You'll find it in your booking confirmation email and in your account.",
+      "link": "Contact support"
+    },
+    "demoNotice": "Example tracking data: live tracking starts at launch."
+  },
+  "Auth": {
+    "meta": {
+      "loginTitle": "Log In",
+      "checkEmailTitle": "Check Your Email",
+      "verifyTitle": "Two-Step Verification",
+      "registerTitle": "Create an Account",
+      "setPasswordTitle": "Set Your Password",
+      "resetTitle": "Reset Your Password"
+    },
+    "showPassword": "Show password",
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "name": "Full name",
+      "newPassword": "New password",
+      "confirmPassword": "Repeat new password",
+      "passwordHint": "At least 12 characters. A password manager or a short sentence works well."
+    },
+    "login": {
+      "title": "Log In",
+      "intro": "Track your shipments, download invoices and book faster.",
+      "forgot": "Forgot your password?",
+      "submit": "Log in",
+      "or": "or",
+      "magicIntro": "No password? We'll email you a sign-in link.",
+      "magicSubmit": "Email me a sign-in link",
+      "passkey": "Sign in with a passkey",
+      "passkeyNotice": "Sign in with a passkey: use your fingerprint, face or device PIN instead of a password.",
+      "noAccount": "No account yet?",
+      "register": "Create one"
+    },
+    "checkEmail": {
+      "title": "Check Your Email",
+      "text": "We've sent a sign-in link to {email}. The link is valid for a limited time.",
+      "verifyText": "We've sent a link to {email}. Open it to confirm your email address.",
+      "yourEmail": "your email address",
+      "spam": "Can't find it? Check your spam folder.",
+      "resend": "Send the link again",
+      "resendIn": "Send again in {seconds} s",
+      "resent": "We've sent a new link.",
+      "otherEmail": "Use a different email"
+    },
+    "verify": {
+      "title": "Two-Step Verification",
+      "intro": "Enter the 6-digit code from your authenticator app.",
+      "code": "Verification code",
+      "submit": "Verify",
+      "lostDevice": "Lost your device? Use one of the recovery codes you saved when you set up two-step verification, or contact our support team."
+    },
+    "register": {
+      "title": "Create an Account",
+      "intro": "Save addresses, see all shipments and invoices in one place.",
+      "newsletter": "Send me news and offers by email. I can unsubscribe at any time.",
+      "terms": "By creating an account you accept our <terms>terms and conditions</terms> and confirm you've read our <privacy>privacy policy</privacy>.",
+      "submit": "Create account",
+      "haveAccount": "Already have an account?",
+      "login": "Log in"
+    },
+    "reset": {
+      "title": "Reset Your Password",
+      "intro": "Enter your email and we'll send you a link to choose a new password.",
+      "submit": "Send reset link",
+      "sent": "If an account exists for {email}, you'll receive a link to reset your password shortly.",
+      "backToLogin": "Back to login"
+    },
+    "setPassword": {
+      "title": "Set Your Password",
+      "intro": "Choose a password for your account. You can also keep signing in with email links.",
+      "resetTitle": "Choose a New Password",
+      "resetIntro": "Your new password replaces the old one.",
+      "submit": "Save password",
+      "done": "Password saved",
+      "doneText": "You can now log in with your new password.",
+      "toLogin": "Go to login",
+      "newLink": "Request a new link"
+    },
+    "errors": {
+      "emailInvalid": "Enter a valid email address, for example name@example.com.",
+      "passwordRequired": "Enter your password.",
+      "passwordTooShort": "Use at least 12 characters.",
+      "passwordsDontMatch": "The passwords don't match.",
+      "nameRequired": "Enter your name.",
+      "tooLong": "This is too long.",
+      "invalidCredentials": "Email or password is incorrect. Please try again or use a sign-in link.",
+      "tokenInvalid": "This link is invalid or has expired.",
+      "tokenExpired": "This link is invalid or has expired.",
+      "codeFormat": "Enter the 6 digits from your app.",
+      "codeInvalid": "That code isn't right. Check your app and try again."
+    },
+    "panel": {
+      "title": "Get Started with Us",
+      "intro": "Create your account to book faster and keep every shipment in one place.",
+      "welcomeTitle": "Welcome Back",
+      "welcomeIntro": "Log in to book, track your shipments and download invoices.",
+      "steps": {
+        "account": "Create your account",
+        "book": "Book your shipment",
+        "track": "Track it to the door"
+      }
+    }
+  },
+  "Portal": {
+    "bookNew": "Book courier",
+    "accountMenu": "Account menu",
+    "logout": "Log out",
+    "demoBanner": "Demo account: the shipments and invoices shown are example data.",
+    "nav": {
+      "label": "Account navigation",
+      "dashboard": "Overview",
+      "shipments": "Shipments",
+      "invoices": "Invoices",
+      "addresses": "Address book",
+      "profile": "Profile",
+      "privacy": "Privacy & data",
+      "business": "Business account",
+      "groupMain": "Menu",
+      "groupAccount": "Account",
+      "badgeActive": "{count} active",
+      "badgeOpen": "{count} open",
+      "paymentMethods": "Payment methods"
+    },
+    "dashboard": {
+      "title": "Overview",
+      "greeting": "Hello, {name}",
+      "intro": "Your shipments, invoices and settings in one place.",
+      "bookNew": "Book a new courier",
+      "active": "{count, plural, =0 {No active shipments} one {# active shipment} other {# active shipments}}",
+      "details": "View details",
+      "noActive": "You have no shipments on the way.",
+      "openInvoices": "{count, plural, one {# open invoice} other {# open invoices}} ({total})",
+      "viewInvoices": "View invoices",
+      "recent": "Recent shipments",
+      "allShipments": "All shipments",
+      "track": "Track a parcel",
+      "activeMeta": "On the way to their recipients",
+      "stats": {
+        "active": {
+          "label": "Active Shipments",
+          "sub": "On the way now"
+        },
+        "delivered": {
+          "label": "Delivered",
+          "sub": "{count, plural, one {Out of # shipment} other {Out of # shipments}}",
+          "labelMonth": "Delivered This Month"
+        },
+        "invoices": {
+          "label": "Open Invoices",
+          "subOpen": "{count, plural, one {# invoice to pay} other {# invoices to pay}}",
+          "subNone": "Nothing to pay"
+        },
+        "addresses": {
+          "label": "Saved Addresses",
+          "sub": "Senders and recipients"
+        },
+        "spent": {
+          "label": "Spent This Month"
+        }
+      },
+      "attention": {
+        "title": "Needs Your Attention",
+        "count": "{count, plural, =0 {No open items} one {# open item} other {# open items}}",
+        "problem": "Delivery problem: {number}",
+        "pay": "Pay invoice {number}",
+        "payText": "{amount} · issued {date}",
+        "empty": "You're all caught up."
+      },
+      "vsLastMonth": "vs last month",
+      "chart": {
+        "title": "Shipping Spend",
+        "meta": "Per week, last 8 weeks",
+        "series": "Spend",
+        "shipments": "{count, plural, =0 {No shipments} one {# shipment} other {# shipments}}"
+      }
+    },
+    "shipments": {
+      "title": "Shipments",
+      "intro": "All your shipments. Search, filter, or book the same shipment again.",
+      "tableCaption": "Your shipments",
+      "columns": {
+        "number": "Tracking number",
+        "route": "Route",
+        "date": "Booked",
+        "status": "Status",
+        "total": "Total",
+        "actions": "Actions",
+        "customer": "Customer",
+        "service": "Service"
+      },
+      "bookAgain": "Book again",
+      "search": "Search",
+      "searchPlaceholder": "Number, name or city",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "apply": "Apply",
+      "count": "{count, plural, =0 {No shipments} one {# shipment} other {# shipments}}",
+      "emptyTitle": "No Shipments Found",
+      "emptyText": "Try a different search or clear the filters.",
+      "clearFilters": "Clear filters",
+      "pagination": "Pages",
+      "previous": "Previous",
+      "next": "Next",
+      "pageOf": "Page {current} of {total}"
+    },
+    "detail": {
+      "back": "All shipments",
+      "overview": "Overview",
+      "route": "Route",
+      "recipient": "Recipient",
+      "booked": "Booked on",
+      "service": "Service",
+      "total": "Total",
+      "fullTracking": "Full tracking history",
+      "documents": "Documents",
+      "label": "Download label",
+      "invoice": "Download invoice",
+      "documentsNote": "Label and invoice for this shipment are also in your confirmation email.",
+      "actions": "Actions",
+      "bookAgain": "Book again",
+      "reportProblem": "Report a problem"
+    },
+    "invoices": {
+      "title": "Invoices",
+      "intro": "Download your invoices. Business accounts also get e-invoices (XML).",
+      "downloadsNote": "Each invoice is available here as soon as the shipment is booked.",
+      "status": {
+        "paid": "Paid",
+        "open": "Open"
+      },
+      "emptyTitle": "No Invoices Yet",
+      "emptyText": "Invoices appear here after your first booking."
+    },
+    "addresses": {
+      "title": "Address Book",
+      "intro": "Save senders and recipients to book faster.",
+      "add": "Add address",
+      "edit": "Edit",
+      "delete": "Delete",
+      "save": "Save address",
+      "cancel": "Cancel",
+      "saved": "Address saved",
+      "deleted": "Address deleted",
+      "default": "Default",
+      "deleteTitle": "Delete This Address?",
+      "deleteText": "\"{name}\" will be removed from your address book. Existing shipments aren't affected.",
+      "emptyTitle": "No Saved Addresses",
+      "emptyText": "Add an address to fill in bookings faster.",
+      "fields": {
+        "label": "Label (for example: Office)",
+        "default": "Use as my default sender address"
+      }
+    },
+    "paymentMethods": {
+      "title": "Payment Methods",
+      "intro": "Save a card or bank account to pay for bookings in one click.",
+      "add": "Add payment method",
+      "save": "Save payment method",
+      "saving": "Saving…",
+      "cancel": "Cancel",
+      "typeLegend": "What would you like to add?",
+      "providerFormTitle": "Secure form from our payment provider",
+      "providerFormText": "Demo: on the live site, our payment provider's secure form opens here. You enter your card or bank details there, and they never reach Dire Transport. Select Save to add a demo method.",
+      "makeDefault": "Use as my default payment method",
+      "consentNote": "By saving, you allow us to charge this method for bookings you place. You can remove it at any time.",
+      "addErrorTitle": "We couldn't save this payment method",
+      "addErrorText": "Nothing was charged. Please try again or use a different method.",
+      "added": "{name} saved",
+      "defaultSet": "{name} is now your default",
+      "removed": "Payment method removed",
+      "promoted": "{name} is now your default.",
+      "errorTitle": "That didn't work",
+      "errorText": "Nothing was changed. Please try again.",
+      "setDefault": "Set as default",
+      "remove": "Remove",
+      "removeTitle": "Remove This Payment Method?",
+      "removeText": "{name} will be removed from your account. Bookings you've already paid for aren't affected.",
+      "removeTextDefault": "{name} is your default payment method. If you remove it, your next saved method becomes the default. Bookings you've already paid for aren't affected.",
+      "expiredHint": "This card has expired and can't be used. Remove it, or add your new card.",
+      "soonHint": "This card expires soon. Add your new card when it arrives.",
+      "emptyTitle": "No Saved Payment Methods",
+      "emptyText": "Save a card or bank account here or at checkout, and pay for your next booking in one click.",
+      "securityTitle": "How We Keep Your Payment Details Safe",
+      "securityText": "Your card and bank details are stored by our payment provider, not by Dire Transport. We only see the type, the last four digits and the expiry date. Your bank may still ask you to confirm some payments.",
+      "plainCard": "{brand} ending in {last4}",
+      "plainSepa": "Bank account ending in {last4}",
+      "plainPaypal": "PayPal account",
+      "types": {
+        "card": "Credit or debit card",
+        "cardHint": "Pay with your card in one click",
+        "sepa": "SEPA Direct Debit",
+        "sepaHint": "Pay from your bank account (IBAN)"
+      }
+    },
+    "profile": {
+      "title": "Profile",
+      "intro": "Your contact details, communication preferences and sign-in security.",
+      "contact": "Contact details",
+      "name": "Full name",
+      "phone": "Phone",
+      "email": "Email",
+      "emailNote": "To change your email address, please contact support.",
+      "save": "Save changes",
+      "communication": "Communication",
+      "communicationIntro": "Choose which emails you receive.",
+      "updates": "Shipment updates",
+      "updatesHint": "Booking confirmations and delivery updates are always sent.",
+      "marketing": "News and offers",
+      "password": "Password",
+      "currentPassword": "Current password",
+      "newPassword": "New password",
+      "changePassword": "Change password",
+      "security": "Sign-in security",
+      "securityNote": "Passkeys and two-step verification make your account safer.",
+      "addPasskey": "Add a passkey",
+      "enable2fa": "Turn on two-step verification",
+      "messages": {
+        "profileSaved": "Profile saved",
+        "passwordChanged": "Password changed",
+        "currentWrong": "Your current password is incorrect.",
+        "subscribed": "You'll receive news and offers.",
+        "unsubscribed": "You won't receive news and offers.",
+        "backend": "Demo account: changes are not saved."
+      }
+    },
+    "privacy": {
+      "title": "Privacy & Data",
+      "intro": "Download a copy of your data or delete your account.",
+      "exportTitle": "Download Your Data",
+      "exportText": "We'll prepare a file with your account data and shipments and email you a download link.",
+      "exportButton": "Request data export",
+      "exportRequested": "Export requested. We'll email you when it's ready.",
+      "deleteTitle": "Delete Your Account",
+      "deleteText": "Your account and saved data will be deleted. Invoices are kept separately for the legally required period (8 years in Germany).",
+      "deleteButton": "Delete account",
+      "confirmTitle": "Delete Your Account?",
+      "confirmText": "This can't be undone. You'll be logged out and lose access to your shipments and saved addresses.",
+      "confirmButton": "Yes, delete my account",
+      "cancel": "Cancel",
+      "deleteRequested": "Your account deletion has been requested."
+    },
+    "business": {
+      "title": "Business Account",
+      "intro": "Company details, VAT ID, team members and monthly invoicing.",
+      "comingWithBackend": "Company settings",
+      "scope": "Here you'll manage your company details and VAT ID, invite colleagues and choose the email address that receives your invoices."
+    },
+    "help": "Help",
+    "search": {
+      "label": "Search shipments",
+      "placeholder": "Search shipments by number, name or city"
+    },
+    "accountType": {
+      "private": "Private account",
+      "business": "Business account"
+    }
+  },
+  "Payments": {
+    "paypal": "PayPal ({email})",
+    "sepa": "SEPA Direct Debit",
+    "endingIn": "ending in",
+    "expires": "Expires {date}",
+    "expired": "Expired {date}",
+    "default": "Default",
+    "expiresSoon": "Expires soon",
+    "expiredBadge": "Expired"
+  },
+  "Admin": {
+    "badge": "Admin",
+    "demoBanner": "Demo admin data: changes are not saved.",
+    "nav": {
+      "label": "Admin navigation",
+      "dashboard": "Dashboard",
+      "orders": "Orders",
+      "customers": "Customers",
+      "pricing": "Pricing",
+      "invoices": "Invoices",
+      "content": "Content",
+      "reports": "Reports",
+      "users": "Users & roles",
+      "settings": "Settings",
+      "audit": "Audit log",
+      "groupOps": "Operations",
+      "groupBusiness": "Business",
+      "groupSystem": "System",
+      "badgeIssues": "{count} with a delivery problem"
+    },
+    "common": {
+      "saved": "Changes saved",
+      "cancel": "Cancel",
+      "exportLabel": "download demo export"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "intro": "Today's operations at a glance.",
+      "orders": "Orders",
+      "revenue": "Revenue",
+      "demoHint": "Demo data",
+      "inTransit": "In Transit",
+      "issues": "Delivery Problems",
+      "recent": "Latest Orders",
+      "allOrders": "All orders",
+      "topRoutes": "Top Routes",
+      "reports": "Reports",
+      "pricing": "Edit pricing",
+      "attention": "Needs Attention",
+      "attentionCount": "{count, plural, =0 {No delivery problems} one {# delivery problem} other {# delivery problems}}",
+      "noIssues": "No delivery problems right now.",
+      "vsLastMonth": "vs last month",
+      "period": "Period",
+      "ordersMonth": "Orders This Month",
+      "revenueMonth": "Revenue This Month",
+      "activeOrders": "{count, plural, one {Out of # active order} other {Out of # active orders}}",
+      "issuesHint": "Need a follow-up",
+      "chartTitle": "Revenue per Week",
+      "chartMeta": "Last 8 weeks, all orders",
+      "seriesRevenue": "Revenue",
+      "ordersCount": "{count, plural, one {# order} other {# orders}}",
+      "recentMeta": "The newest bookings",
+      "splitTitle": "Revenue by Service",
+      "splitMeta": "All orders",
+      "total": "Total",
+      "service": {
+        "standard": "Standard",
+        "express": "Express"
+      }
+    },
+    "orders": {
+      "title": "Orders",
+      "intro": "Search, filter and manage all bookings.",
+      "searchPlaceholder": "Number, customer, recipient or city"
+    },
+    "order": {
+      "back": "All orders",
+      "overview": "Overview",
+      "customer": "Customer",
+      "route": "Route",
+      "recipient": "Recipient",
+      "booked": "Booked on",
+      "total": "Total",
+      "updateStatus": "Update status",
+      "status": "Status",
+      "note": "Internal note",
+      "noteHint": "Visible to staff only. Saved in the audit log.",
+      "saveStatus": "Save status",
+      "statusSaved": "Status updated",
+      "actions": "Order actions",
+      "cancel": "Cancel order",
+      "cancelTitle": "Cancel This Order?",
+      "cancelText": "The customer is notified and the pickup is cancelled. Cancelling is free until the day before pickup; after pickup, the full price applies.",
+      "cancelled": "Order cancelled",
+      "refund": "Refund",
+      "refundTitle": "Refund This Order?",
+      "refundText": "The full amount is refunded via the payment provider and a credit note is issued.",
+      "refunded": "Refund started"
+    },
+    "customers": {
+      "title": "Customers",
+      "intro": "Private and business customers.",
+      "type": {
+        "private": "Private",
+        "business": "Business"
+      },
+      "orders": "{count, plural, =0 {No orders} one {# order} other {# orders}}",
+      "blocked": "Blocked",
+      "back": "All customers",
+      "since": "Customer since {date}",
+      "actions": "Customer actions",
+      "block": "Block customer",
+      "unblock": "Unblock customer",
+      "blockTitle": "Change Block Status?",
+      "blockText": "Blocked customers can't log in or place new bookings.",
+      "blockDone": "Block status updated",
+      "export": "Export data (GDPR)",
+      "exportTitle": "Export This Customer's Data?",
+      "exportText": "A file with all personal data is prepared for the customer's data request.",
+      "exportDone": "Export started",
+      "delete": "Delete customer",
+      "deleteTitle": "Delete This Customer?",
+      "deleteText": "Personal data is deleted. Invoices are kept for the legal retention period.",
+      "deleteDone": "Deletion started"
+    },
+    "pricing": {
+      "title": "Pricing",
+      "intro": "Weight brackets, surcharges, VAT and promo codes. Prices on the site always come from these tables.",
+      "liveNote": "Changes go live on the website immediately once the backend is connected.",
+      "tabsLabel": "Pricing sections",
+      "tabs": {
+        "weights": "Weight brackets",
+        "surcharges": "Surcharges",
+        "vat": "VAT",
+        "promo": "Promo codes"
+      },
+      "weightsIntro": "Base price (incl. VAT) for each weight bracket. Brackets must increase in weight.",
+      "maxKg": "Up to (kg)",
+      "basePrice": "Base price (€)",
+      "addBracket": "Add bracket",
+      "save": "Save",
+      "bracketsSaved": "Weight brackets saved",
+      "surchargesSaved": "Surcharges saved",
+      "percentOfBase": "Percentage of the base price",
+      "fixedAmount": "Fixed amount in €",
+      "surcharges": {
+        "express": "Express",
+        "remote": "Remote area",
+        "fuel": "Fuel",
+        "insurance": "Extra insurance",
+        "saturday": "Saturday delivery",
+        "oversize": "Oversize"
+      },
+      "vatCurrent": "Current standard rate: {rate}%",
+      "vatNote": "Prices include 19% German VAT. For business customers in other EU countries with a valid VAT ID, the reverse-charge procedure applies.",
+      "promoEmpty": "No promo codes",
+      "promoText": "Create codes with a percentage or fixed discount, a validity period and a usage limit.",
+      "errors": {
+        "positive": "Enter a number greater than 0.",
+        "ascending": "Must be higher than the previous bracket."
+      }
+    },
+    "invoices": {
+      "title": "Invoices",
+      "intro": "Issued invoices can't be edited. Corrections are made with credit notes.",
+      "creditNote": "Credit note",
+      "creditTitle": "Create a Credit Note?",
+      "creditText": "A credit note cancels this invoice in full and gets the next number in the sequence.",
+      "creditDone": "Credit note created"
+    },
+    "content": {
+      "title": "Content",
+      "intro": "Pages, FAQ, blog, route pages, translations and SEO metadata.",
+      "types": {
+        "pages": {
+          "title": "Pages",
+          "text": "Marketing and legal pages."
+        },
+        "faq": {
+          "title": "FAQ",
+          "text": "Questions and answers by category."
+        },
+        "blog": {
+          "title": "Blog & Guides",
+          "text": "Articles for long-tail search."
+        },
+        "services": {
+          "title": "Service Pages",
+          "text": "One page per service."
+        },
+        "routes": {
+          "title": "Route & Country Pages",
+          "text": "Generated pages with live prices."
+        },
+        "translations": {
+          "title": "Translations",
+          "text": "Interface texts in every language."
+        },
+        "seo": {
+          "title": "SEO Metadata",
+          "text": "Titles, descriptions and share images."
+        }
+      },
+      "cmsNote": "Pages, FAQ and blog posts are edited in the CMS, with one version per language."
+    },
+    "settings": {
+      "title": "Settings",
+      "intro": "Feature switches, app store links and company data.",
+      "switches": "Feature switches",
+      "flags": {
+        "appPromotion": {
+          "label": "App promotion",
+          "description": "Show App Store / Google Play badges. Needs at least one store URL."
+        },
+        "reviews": {
+          "label": "Customer reviews",
+          "description": "Only with a verified review provider."
+        },
+        "stats": {
+          "label": "Statistics",
+          "description": "Only numbers computed from real platform data."
+        },
+        "business": {
+          "label": "Business customers",
+          "description": "Business page, B2B booking fields and business accounts."
+        }
+      },
+      "apps": "App store links",
+      "appStoreUrl": "App Store URL",
+      "playUrl": "Google Play URL",
+      "appsNote": "Badges are hidden while the switch is off or no URL is set.",
+      "save": "Save settings",
+      "errors": {
+        "storeUrlRequired": "Add at least one store URL to turn on app promotion."
+      }
+    },
+    "users": {
+      "title": "Users & Roles",
+      "intro": "Staff accounts and their permissions.",
+      "email": "Email",
+      "role": "Role",
+      "invite": "Send invitation",
+      "invited": "Invitation sent to {email}",
+      "lastActive": "Last active {date}",
+      "roles": {
+        "owner": "Owner",
+        "admin": "Admin",
+        "operations": "Operations",
+        "support": "Support",
+        "finance": "Finance"
+      },
+      "errors": {
+        "email": "Enter a valid email address."
+      }
+    },
+    "reports": {
+      "title": "Reports",
+      "intro": "Bookings and revenue over time.",
+      "bookingsPerWeek": "Bookings per week",
+      "week": "Week ending",
+      "bookings": "Bookings",
+      "revenue": "Revenue",
+      "demoNote": "Figures are calculated from the orders in the system."
+    },
+    "audit": {
+      "title": "Audit Log",
+      "intro": "Every admin action, newest first."
+    },
+    "panelTitle": "Admin Panel",
+    "panelSubtitle": "Dire Transport staff",
+    "viewSite": "View website",
+    "logout": "Log out",
+    "staffMenu": "Staff menu",
+    "search": {
+      "label": "Search orders",
+      "placeholder": "Search orders by number, customer or city"
+    }
+  },
+  "ServicesPage": {
+    "meta": {
+      "title": "Courier Services Across Europe",
+      "description": "Parcels, documents, express, pallets and business shipping: choose your service and get an instant price."
+    },
+    "eyebrow": "Services",
+    "title": "Courier Services for Every Shipment",
+    "intro": "Choose what you're sending. Every service is booked online with an instant price.",
+    "comparison": "Not sure which service fits? Enter your route and weight in the price calculator to compare standard and express before you book.",
+    "included": "Included with every booking",
+    "includedItems": {
+      "pickup": "Pickup from the address you choose",
+      "tracking": "A tracking number straight after booking",
+      "price": "Final price including VAT before you pay",
+      "support": "Help from our support team"
+    },
+    "limitsTitle": "Limits and Delivery Times",
+    "limits": "Parcels up to 31.5 kg and 120 × 60 × 60 cm; pallets up to 1,000 kg. Standard delivery takes 1–2 working days within Germany and usually 2–5 working days to other EU countries; express is faster. Delivery times are estimates, not guarantees.",
+    "packingLink": "How to pack your shipment"
+  },
+  "PricingPage": {
+    "meta": {
+      "title": "Prices",
+      "description": "Transparent courier prices across Europe, including VAT. See the price for your route instantly."
+    },
+    "eyebrow": "Prices",
+    "title": "Transparent Prices, VAT Included",
+    "intro": "Prices depend on route, weight and service. Get your exact price in seconds.",
+    "cta": "Get your price",
+    "tableTitle": "Standard Service, Prices From",
+    "weight": "Weight",
+    "domestic": "Within Germany",
+    "eu": "Germany → France",
+    "upTo": "up to {weight} kg",
+    "vatNote": "All prices include VAT. Your exact price depends on the postcodes and service.",
+    "demoNotice": "Starting prices: your exact price depends on the postcodes and is shown before you pay.",
+    "surchargesTitle": "Possible Surcharges",
+    "surcharges": "Some shipments cost extra: express delivery, remote areas and islands, additional insurance, Saturday delivery and oversized parcels. Every surcharge is shown in full before you pay."
+  },
+  "BusinessPage": {
+    "meta": {
+      "title": "Courier Shipping for Businesses",
+      "description": "Book as a company, receive e-invoices and manage shipments for your whole team."
+    },
+    "eyebrow": "Business",
+    "title": "Shipping for Businesses",
+    "intro": "Book as a company, add your VAT ID and receive invoices your accounting software can read.",
+    "imageAlt": "Packed parcels ready for business shipping",
+    "benefitsTitle": "Built for Business Customers",
+    "benefits": {
+      "invoicing": {
+        "title": "Monthly Invoices",
+        "text": "One combined invoice per month instead of one per shipment."
+      },
+      "einvoice": {
+        "title": "E-Invoices",
+        "text": "ZUGFeRD and XRechnung for your accounting software."
+      },
+      "team": {
+        "title": "Team Access",
+        "text": "Invite colleagues and see all company shipments."
+      },
+      "vat": {
+        "title": "VAT Handled Correctly",
+        "text": "Your VAT ID is checked with the EU VIES service."
+      }
+    },
+    "contactTitle": "Talk to Us",
+    "contactText": "Tell us about your shipping needs and we'll get back to you."
+  },
+  "AboutPage": {
+    "meta": {
+      "title": "About Us",
+      "description": "Who we are and how we make courier shipping across Europe simple."
+    },
+    "eyebrow": "About us",
+    "title": "Courier Shipping Made Simple",
+    "intro": "Online booking, clear prices and tracking for shipments across Europe.",
+    "storyTitle": "Our Story",
+    "story": "Dire Transport started with a simple idea: sending a parcel to another European country should be as easy as sending one down the street. No confusing price lists, no account required and no surprises at checkout. You enter the route and the weight, see the final price including VAT and book in a few steps. Once your shipment is on its way, you can follow it online from pickup to the front door. Whether it's a single envelope or a pallet, everything is booked the same simple way.",
+    "factsTitle": "Company Details",
+    "legalName": "Company",
+    "address": "Address"
+  },
+  "Contact": {
+    "meta": {
+      "title": "Contact and Support",
+      "description": "Get help with a booking, a shipment or an invoice."
+    },
+    "eyebrow": "Support",
+    "title": "How Can We Help?",
+    "intro": "Send us a message and we'll reply by email.",
+    "formTitle": "Send a Message",
+    "quickHelp": "Quick help",
+    "trackLink": "Track a shipment",
+    "faqLink": "Frequently asked questions",
+    "prohibitedLink": "What you can't send",
+    "detailsTitle": "Contact Details",
+    "hours": "Monday to Friday, 8:00–18:00 (CET)",
+    "form": {
+      "errorSummary": "Please correct the following:",
+      "name": "Full name",
+      "email": "Email",
+      "topic": "Topic",
+      "chooseTopic": "Choose a topic",
+      "topics": {
+        "booking": "A new booking",
+        "tracking": "Where is my shipment?",
+        "damage": "Damage or loss",
+        "invoice": "Invoices and payment",
+        "business": "Business shipping",
+        "other": "Something else"
+      },
+      "trackingNumber": "Tracking number",
+      "company": "Company",
+      "optional": "optional",
+      "message": "Your message",
+      "privacyNote": "We use your details only to answer your message. See our privacy policy.",
+      "submit": "Send message",
+      "successTitle": "Message Sent",
+      "successText": "Thank you. We'll reply to {email} as soon as possible.",
+      "errors": {
+        "nameRequired": "Enter your name.",
+        "emailInvalid": "Enter a valid email address, for example name@example.com.",
+        "topicRequired": "Choose a topic.",
+        "messageTooShort": "Please write at least 10 characters.",
+        "tooLong": "This is too long."
+      }
+    }
+  },
+  "FaqPage": {
+    "meta": {
+      "title": "Frequently Asked Questions",
+      "description": "Answers about booking, prices, delivery, tracking and what you can send."
+    },
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions",
+    "intro": "Quick answers about booking, prices, delivery and tracking.",
+    "categoriesLabel": "FAQ categories",
+    "categories": {
+      "booking": "Booking",
+      "prices": "Prices and payment",
+      "delivery": "Pickup and delivery",
+      "tracking": "Tracking",
+      "shipping": "Packing and insurance"
+    },
+    "items": {
+      "booking": {
+        "account": {
+          "q": "Do I need an account to book?",
+          "a": "No. You only need an email address. We create an account automatically so you can track your shipment and download your invoice."
+        },
+        "steps": {
+          "q": "How does booking work?",
+          "a": "Choose route and weight, add the addresses and pickup date, then pay. That's three steps."
+        },
+        "change": {
+          "q": "Can I change or cancel a booking?",
+          "a": "You can change or cancel a booking free of charge until the day before pickup, in your account or by contacting support. Once the parcel has been picked up, the booking can no longer be cancelled."
+        }
+      },
+      "prices": {
+        "price": {
+          "q": "How is the price calculated?",
+          "a": "By route, weight and service. You see the final price including VAT and all surcharges before you pay."
+        },
+        "payment": {
+          "q": "How can I pay?",
+          "a": "You can pay by credit or debit card, PayPal, Apple Pay, Google Pay or SEPA direct debit. Business customers can also pay by monthly invoice."
+        },
+        "vat": {
+          "q": "Do prices include VAT?",
+          "a": "Yes. Prices for private customers always include VAT."
+        }
+      },
+      "delivery": {
+        "countries": {
+          "q": "Which countries do you deliver to?",
+          "a": "We deliver within and between all 27 EU countries. See every country, with prices and delivery information, on our destinations page."
+        },
+        "pickup": {
+          "q": "When is my shipment picked up?",
+          "a": "On the date and in the time window you choose when booking."
+        },
+        "times": {
+          "q": "How long does delivery take?",
+          "a": "Within Germany, standard delivery takes 1–2 working days. To other EU countries it usually takes 2–5 working days with standard and 1–3 working days with express. Times are counted from pickup, excluding weekends and public holidays, and are estimates, not guarantees."
+        }
+      },
+      "tracking": {
+        "tracking": {
+          "q": "How do I track my shipment?",
+          "a": "Enter your tracking number on the tracking page. You can track several shipments at once."
+        },
+        "notFound": {
+          "q": "My tracking number isn't found. What now?",
+          "a": "New shipments can take a few hours to appear. If it still isn't found, contact us."
+        }
+      },
+      "shipping": {
+        "prohibited": {
+          "q": "What can't I send?",
+          "a": "Some items can't be sent by courier. See our list of prohibited items."
+        },
+        "packing": {
+          "q": "How should I pack my shipment?",
+          "a": "Use a sturdy box, fill empty space and seal all seams. Our packing guide explains the details."
+        },
+        "insurance": {
+          "q": "Is my shipment insured?",
+          "a": "Every shipment is covered up to €500 against loss and damage. When you book, you can add extra cover for the declared value up to €2,500."
+        }
+      }
+    },
+    "stillQuestions": "Still have a question?",
+    "contactLink": "Contact support"
+  },
+  "PackingGuide": {
+    "meta": {
+      "title": "Packing Guide",
+      "description": "How to pack parcels safely for courier delivery."
+    },
+    "eyebrow": "Help",
+    "title": "Packing Guide",
+    "intro": "Good packing protects your shipment and avoids delays.",
+    "tocLabel": "On this page",
+    "sections": {
+      "box": {
+        "title": "Choose the Right Box",
+        "text": "Use a sturdy, undamaged box that is slightly larger than the contents. Double-walled boxes are best for heavier items. Don't reuse boxes with old labels."
+      },
+      "padding": {
+        "title": "Fill Empty Space",
+        "text": "Wrap each item and fill all gaps with padding so nothing can move. Shake the box gently: if you hear movement, add more padding."
+      },
+      "sealing": {
+        "title": "Seal It Well",
+        "text": "Close all seams with strong packing tape, using the H method across the top and bottom. Don't use string or wrapping paper on the outside."
+      },
+      "labels": {
+        "title": "Labels and Documents",
+        "text": "Put the label on the largest flat side and remove or cover old labels and barcodes."
+      },
+      "fragile": {
+        "title": "Fragile Items",
+        "text": "Wrap fragile items individually, keep them away from the box walls and use extra padding on all sides. A 'fragile' sticker does not replace good packing."
+      },
+      "measure": {
+        "title": "Weigh and Measure",
+        "text": "Weigh the packed box and measure length, width and height in centimetres. Accurate details avoid surcharges and delays."
+      }
+    }
+  },
+  "ProhibitedPage": {
+    "meta": {
+      "title": "Prohibited Items",
+      "description": "Items that can't be sent by courier, and items with restrictions."
+    },
+    "eyebrow": "Help",
+    "title": "Prohibited and Restricted Items",
+    "intro": "Please check this list before you book.",
+    "tocLabel": "On this page",
+    "sections": {
+      "prohibited": {
+        "title": "Items We Can't Send",
+        "text": "We can't carry dangerous goods or anything that's illegal to send. This includes explosives, fireworks and ammunition; weapons and replicas; flammable, toxic or corrosive substances; drugs; cash, cheques and precious metals; live animals; and counterfeit goods. If you're not sure, ask our support team before you book."
+      },
+      "restricted": {
+        "title": "Items with Restrictions",
+        "text": "Some items can only be sent under conditions or with extra packing, for example lithium batteries, perfume and aerosols, alcohol, medicines, perishable food, and fragile or high-value items. Contact our support team before booking if your shipment contains any of these."
+      },
+      "countries": {
+        "title": "Country-Specific Rules",
+        "text": "Within the EU customs union, no customs declaration is needed. For destinations outside it, a customs declaration is required and the destination country's import rules apply, which can be stricter than the lists above."
+      },
+      "questions": {
+        "title": "Not Sure?",
+        "text": "If you're not sure whether an item is allowed, contact us before you book."
+      }
+    }
+  },
+  "InsurancePage": {
+    "meta": {
+      "title": "Insurance",
+      "description": "What is covered, extra cover and how to make a claim."
+    },
+    "eyebrow": "Help",
+    "title": "Insurance and Liability",
+    "intro": "What happens if something goes wrong.",
+    "tocLabel": "On this page",
+    "sections": {
+      "covered": {
+        "title": "What's Covered",
+        "text": "Every shipment is covered against loss and damage during transport up to €500, included in the price. Cover starts at pickup and ends at delivery."
+      },
+      "extra": {
+        "title": "Extra Cover",
+        "text": "For valuable contents, add extra cover for the declared value up to €2,500 when you book, from €4.90. The exact price is shown before you pay. Keep proof of value, such as a receipt or invoice."
+      },
+      "excluded": {
+        "title": "What Isn't Covered",
+        "text": "Cover does not include prohibited or restricted items sent without approval, damage caused by insufficient packaging, cash and precious metals, indirect losses such as lost profit, or delays."
+      },
+      "claims": {
+        "title": "How to Make a Claim",
+        "text": "If your shipment arrives damaged or doesn't arrive, contact our support team as soon as possible with your tracking number. Keep the packaging and the contents, and take photos of any damage. We'll guide you through the claim."
+      }
+    }
+  },
+  "Destinations": {
+    "meta": {
+      "title": "Destinations",
+      "description": "Send parcels to countries across Europe. See prices for each destination."
+    },
+    "eyebrow": "Destinations",
+    "title": "Where We Deliver",
+    "intro": "Choose a destination to see prices, delivery information and customs notes.",
+    "mapNote": "Illustration. The list shows the countries available for booking.",
+    "listLabel": "Countries",
+    "countryTitle": "Send a Parcel To {country}",
+    "countryDescription": "Courier prices and delivery information for parcels to {country}. Book online in minutes.",
+    "countryIntro": "Prices, delivery information and customs notes for parcels to {country}. Get your exact price in seconds.",
+    "pricesTo": "Prices {from} → {to}",
+    "weight": "Weight",
+    "standard": "Standard",
+    "express": "Express",
+    "upTo": "up to {weight} kg",
+    "vatNote": "Prices include VAT. Your exact price depends on the postcodes.",
+    "demoNotice": "Starting prices: your exact price depends on the postcodes and is shown before you pay.",
+    "timesTitle": "Delivery Times",
+    "times": "Standard: usually 2–5 working days. Express: usually 1–3 working days. Counted from pickup, excluding weekends and public holidays; estimates, not guarantees.",
+    "customsTitle": "Customs",
+    "customsEu": "No customs declaration is needed for shipments within the EU customs union.",
+    "customsNonEu": "This route leaves the EU customs area, so a customs declaration is needed. We ask for the details during booking.",
+    "faqTitle": "Questions About This Destination",
+    "faq": {
+      "priceQ": "How much does a parcel to {country} cost?",
+      "priceA": "It depends on weight and service. The table above shows prices from Germany; your exact price appears as soon as you enter both postcodes.",
+      "customsQ": "Do I need customs papers for {country}?"
+    },
+    "relatedRoutes": "Related destinations",
+    "routeEyebrow": "Route",
+    "routeTitle": "Courier {from} → {to}",
+    "routeDescription": "Courier delivery from {from} to {to}: live prices by weight, delivery information and online booking.",
+    "routeIntro": "Send parcels from {from} to {to} with an instant price and online booking.",
+    "routeCta": "Book this route"
+  },
+  "Blog": {
+    "meta": {
+      "title": "Blog and Guides",
+      "description": "Guides and news about sending parcels across Europe."
+    },
+    "eyebrow": "Blog",
+    "title": "Blog and Guides",
+    "intro": "Practical guides about shipping across Europe.",
+    "readingTime": "{minutes} min read",
+    "guidesTitle": "Help Guides"
+  },
+  "LegalNotice": {
+    "meta": {
+      "title": "Legal Notice",
+      "description": "Company information according to § 5 DDG."
+    },
+    "title": "Legal Notice",
+    "sections": {
+      "provider": {
+        "title": "Service Provider",
+        "text": "Dire Transport is operated by [CLIENT: legal company name], [CLIENT: company address]."
+      },
+      "contact": {
+        "title": "Contact",
+        "text": "Phone: [CLIENT: phone number] · Email: [CLIENT: contact email]"
+      },
+      "register": {
+        "title": "Register Entry",
+        "text": "Registered in the commercial register of the local court [CLIENT: register court] under [CLIENT: register number]. Managing director: [CLIENT: managing director]."
+      },
+      "vat": {
+        "title": "VAT ID",
+        "text": "VAT identification number under § 27a of the German VAT Act: [CLIENT: VAT ID]"
+      },
+      "responsible": {
+        "title": "Responsible for Content",
+        "text": "Responsible for content under § 18 (2) MStV: [CLIENT: name], address as above."
+      },
+      "disputes": {
+        "title": "Consumer Dispute Resolution",
+        "text": "We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board (§ 36 VSBG). If you have a complaint, please contact our support team first."
+      },
+      "images": {
+        "title": "Images",
+        "text": "Photos and illustrations on this website were created for Dire Transport. Screenshots of the customer account show our own software with demo data."
+      }
+    }
+  },
+  "Privacy": {
+    "meta": {
+      "title": "Privacy Policy",
+      "description": "How we process your personal data."
+    },
+    "title": "Privacy Policy",
+    "sections": {
+      "controller": {
+        "title": "Controller",
+        "text": "The controller responsible for processing your personal data is [CLIENT: legal company name], [CLIENT: company address], email: [CLIENT: privacy email]."
+      },
+      "data": {
+        "title": "Data We Process",
+        "text": "We process the data you give us (name, addresses, email, phone, shipment details, payment status) and technical data needed to run the website securely (IP address, browser, time of access). We don't use advertising trackers."
+      },
+      "booking": {
+        "title": "Bookings",
+        "text": "We use your booking data to carry out the shipment, issue the invoice and keep you informed about its status (Art. 6 (1) (b) GDPR). Sender and recipient data is shared with the carrier who transports the parcel."
+      },
+      "account": {
+        "title": "Automatic Account Creation",
+        "text": "If you have a customer account, we store your profile, addresses, shipments and invoices so you can see them at any time. You can download or delete your data in your account under Privacy & data."
+      },
+      "contact": {
+        "title": "Contact Form",
+        "text": "When you contact us, we use your details only to answer your request (Art. 6 (1) (b) and (f) GDPR) and delete them when they're no longer needed."
+      },
+      "storage": {
+        "title": "Storage in Your Browser",
+        "text": "We only use cookies and local storage that are needed for the website to work, such as your language, theme and login session. Optional cookies are only set with your consent, which you can change at any time under Cookie settings."
+      },
+      "processors": {
+        "title": "Processors (All Within the EU)",
+        "text": "We work with service providers who process data on our behalf under a data processing agreement: hosting, email delivery, payment processing and the carriers who transport your shipment. Data stays within the EU wherever possible."
+      },
+      "retention": {
+        "title": "Retention Periods",
+        "text": "We keep your data only as long as needed for the purposes above. Invoices and accounting records are kept for the periods required by German tax and commercial law (up to 10 years)."
+      },
+      "rights": {
+        "title": "Your Rights",
+        "text": "You have the right to access, rectify, erase and restrict the processing of your data, to data portability and to object to processing. If processing is based on consent, you can withdraw it at any time."
+      },
+      "complaints": {
+        "title": "Right to Complain",
+        "text": "You can lodge a complaint with a data protection supervisory authority, in particular in the EU country where you live or where the alleged infringement took place."
+      }
+    }
+  },
+  "Terms": {
+    "meta": {
+      "title": "Terms and Conditions",
+      "description": "General terms and conditions for courier services."
+    },
+    "title": "Terms and Conditions",
+    "sections": {
+      "scope": {
+        "title": "Scope",
+        "text": "These terms apply to all courier and transport services booked through Dire Transport with [CLIENT: legal company name], for both consumers and businesses. Different terms of the customer only apply if we agree to them in writing."
+      },
+      "contract": {
+        "title": "Conclusion of Contract",
+        "text": "The contract is concluded when you complete the booking with \"Order and pay\" and we confirm it by email. You can correct your entries at every step before booking."
+      },
+      "prices": {
+        "title": "Prices and Payment",
+        "text": "The price shown before payment applies, including VAT and all surcharges. If the parcel's actual weight or size differs from your booking, we may charge the difference based on the current price list and will tell you before doing so."
+      },
+      "pickup": {
+        "title": "Pickup and Delivery",
+        "text": "Please have the parcel packed, labelled and ready at the pickup address on the agreed date. If the parcel isn't ready or nobody is there, the courier may try again for a fee or the booking may be cancelled."
+      },
+      "liability": {
+        "title": "Liability",
+        "text": "We are liable for loss of or damage to the shipment from pickup to delivery up to €500 per shipment, or up to the insured value if you added extra insurance. Liability for intent and gross negligence and for injury to life, body or health is unlimited."
+      },
+      "law": {
+        "title": "Applicable Law",
+        "text": "German law applies, excluding the UN Convention on Contracts for the International Sale of Goods. For consumers, the mandatory consumer protection rules of their country of residence remain unaffected. For businesses, the place of jurisdiction is our registered office."
+      }
+    }
+  },
+  "AccessibilityStatement": {
+    "meta": {
+      "title": "Accessibility Statement",
+      "description": "How accessible this website is, and how to give feedback."
+    },
+    "title": "Accessibility Statement",
+    "sections": {
+      "status": {
+        "title": "Status of Compliance",
+        "text": "We designed and tested this website against WCAG 2.2 level AA, including keyboard use, screen readers, zoom up to 400% and reduced motion. An independent accessibility audit has not been done yet; we'll publish its result here."
+      },
+      "limitations": {
+        "title": "Known Limitations",
+        "text": "Some orange buttons, links and small orange text have a colour contrast below the WCAG 2.2 AA requirement for normal-size text (4.5:1). We're reviewing this together with our brand colours."
+      },
+      "feedback": {
+        "title": "Feedback and Contact",
+        "text": "If something on this website doesn't work for you, tell us through our contact form and describe the page and the problem. We'll get back to you by email."
+      },
+      "enforcement": {
+        "title": "Enforcement Procedure",
+        "text": "If you're not satisfied with our answer, you can contact the market surveillance authority of the German federal states for the accessibility of products and services (MLBF) in Magdeburg."
+      }
+    }
+  },
+  "Cancellation": {
+    "meta": {
+      "title": "Cancellation Policy",
+      "description": "Your right of withdrawal as a consumer."
+    },
+    "title": "Cancellation Policy",
+    "sections": {
+      "right": {
+        "title": "Right of Withdrawal",
+        "text": "As a consumer, you have the right to withdraw from this contract within 14 days without giving any reason. The period starts on the day the contract is concluded. To exercise it, tell us ([CLIENT: legal company name], [CLIENT: company address], email: [CLIENT: contact email]) by a clear statement, for example by email or with the withdrawal form below."
+      },
+      "consequences": {
+        "title": "Consequences of Withdrawal",
+        "text": "If you withdraw, we refund all payments received from you without delay and no later than 14 days after we receive your withdrawal, using the same payment method you used. You won't be charged any fees for this refund."
+      },
+      "earlyStart": {
+        "title": "Early Start of the Service",
+        "text": "If you asked us to start the service before the withdrawal period ends, you must pay a reasonable amount for the part already performed when you withdraw. Your right of withdrawal ends early once we have fully performed the service at your express request."
+      },
+      "modelForm": {
+        "title": "Model Withdrawal Form",
+        "text": "Model withdrawal form: To [CLIENT: legal company name], [CLIENT: company address], [CLIENT: contact email]. I hereby withdraw from the contract for the following service: … Ordered on: … Name: … Address: … Date: … (Signature only if sent on paper.)"
+      }
+    }
+  },
+  "CookieSettings": {
+    "meta": {
+      "title": "Cookie Settings",
+      "description": "Which data this website stores in your browser."
+    },
+    "title": "Cookie Settings",
+    "sections": {
+      "summary": {
+        "title": "Summary",
+        "text": "This website sets no cookies and uses no tracking or analytics. It only stores what is strictly necessary for the functions you use, directly in your browser."
+      },
+      "storage": {
+        "title": "What We Store",
+        "text": "The table above lists every item. Nothing is sent to third parties."
+      },
+      "consent": {
+        "title": "Consent",
+        "text": "Because only strictly necessary storage is used, no consent is required. If that changes, you'll be asked first and can reject as easily as accept."
+      }
+    },
+    "tableTitle": "Browser Storage Used by This Website",
+    "columns": {
+      "name": "Name",
+      "type": "Type",
+      "purpose": "Purpose"
+    },
+    "purposes": {
+      "booking": "Keeps your booking details while you book (deleted when you close the tab).",
+      "confirmation": "Shows your booking confirmation (deleted when you close the tab).",
+      "theme": "Remembers the light/dark theme you chose."
+    }
+  },
+  "Legal": {
+    "lastUpdated": "Last updated: {date}",
+    "lawyerNotice": "Draft text: this page is being reviewed by our legal adviser.",
+    "toc": "Contents",
+    "withdrawal": {
+      "title": "Withdraw Online",
+      "intro": "Use this form to withdraw from your contract. We'll confirm receipt by email.",
+      "name": "Full name",
+      "email": "Email",
+      "address": "Address",
+      "order": "Booking or tracking number",
+      "orderHint": "You'll find it in your confirmation email.",
+      "orderedOn": "Booked on",
+      "statement": "I hereby withdraw from the contract I concluded for the service named above.",
+      "submit": "Send withdrawal",
+      "successTitle": "Withdrawal Received",
+      "successText": "We've received your withdrawal and will confirm it to {email}.",
+      "errors": {
+        "nameRequired": "Enter your name.",
+        "emailInvalid": "Enter a valid email address, for example name@example.com.",
+        "addressRequired": "Enter your address.",
+        "orderRequired": "Enter the booking or tracking number.",
+        "dateRequired": "Choose the booking date."
+      }
+    }
+  },
+  "Newsletter": {
+    "home": "Back to the homepage",
+    "confirmed": {
+      "title": "Subscription Confirmed",
+      "text": "Thank you. You'll now receive our news and offers. You can unsubscribe at any time."
+    },
+    "unsubscribed": {
+      "title": "You're Unsubscribed",
+      "text": "You won't receive any more news or offers from us."
+    },
+    "expired": {
+      "title": "This Link Has Expired",
+      "text": "The link is invalid or has expired. Please request a new one."
+    }
+  },
+  "Dashboard": {
+    "tracker": {
+      "title": "Shipment Tracking",
+      "meta": "Live status of an active shipment",
+      "number": "Tracking number",
+      "details": "View shipment details",
+      "from": "From",
+      "to": "To",
+      "steps": "Shipment progress",
+      "stepDone": "completed",
+      "stepCurrent": "current step",
+      "stepUpcoming": "not reached yet"
+    }
+  },
+  "TabStats": {
+    "vsLastMonth": "vs last month",
+    "shipments": {
+      "total": "All Shipments",
+      "totalSub": "Booked with this account",
+      "active": "On the Way",
+      "activeSub": "Booked, picked up or in transit",
+      "delivered": "Delivered",
+      "deliveredSub": "{percent} of all shipments",
+      "problems": "Need Attention",
+      "problemsSub": "{count, plural, =0 {No delivery problems} one {# delivery problem} other {# delivery problems}}"
+    },
+    "invoices": {
+      "month": "Invoiced This Month",
+      "open": "Open Amount",
+      "openSub": "{count, plural, =0 {Nothing to pay} one {# invoice to pay} other {# invoices to pay}}",
+      "paid": "Paid Invoices",
+      "paidSub": "{amount} in total",
+      "average": "Average Invoice",
+      "averageSub": "{count, plural, one {Across # invoice} other {Across # invoices}}"
+    },
+    "addresses": {
+      "recipients": "Recipients",
+      "recipientsSub": "People you've sent to",
+      "countries": "Destination Countries",
+      "countriesSub": "Countries you've shipped to",
+      "top": "Top Destination",
+      "topSub": "{count, plural, one {# shipment} other {# shipments}}",
+      "origins": "Pickup Cities",
+      "originsSub": "Where your parcels start"
+    },
+    "paymentMethods": {
+      "saved": "Saved Methods",
+      "savedSub": "{count, plural, one {# ready to use} other {# ready to use}}",
+      "default": "Default Method",
+      "defaultSub": "Preselected at checkout",
+      "none": "None",
+      "attention": "Need Attention",
+      "attentionSub": "Expired or expiring within 60 days",
+      "stored": "Card Numbers We Store",
+      "storedValue": "None",
+      "storedSub": "Kept by our payment provider"
+    },
+    "profile": {
+      "shipments": "Shipments Booked",
+      "spent": "Total Spent",
+      "spentSub": "All shipments, VAT included",
+      "language": "Email Language",
+      "languageSub": "For confirmations and updates",
+      "type": "Account Type",
+      "private": "Private",
+      "business": "Business"
+    },
+    "privacy": {
+      "shipments": "Shipments Stored",
+      "invoices": "Invoices Stored",
+      "addresses": "Saved Addresses",
+      "oldest": "Oldest Record",
+      "sub": "Included in your data export"
+    },
+    "business": {
+      "month": "Shipments This Month",
+      "spent": "Spent This Month",
+      "express": "Express Share",
+      "expressSub": "Of all shipments"
+    },
+    "orders": {
+      "total": "All Orders",
+      "totalSub": "In the system",
+      "active": "Active Orders",
+      "delivered": "Delivery Rate",
+      "deliveredSub": "{count, plural, one {# order delivered} other {# orders delivered}}",
+      "problems": "Problems"
+    },
+    "customers": {
+      "total": "Customers",
+      "totalSub": "With at least one order",
+      "business": "Business customers",
+      "businessSub": "{percent} of customers",
+      "average": "Average Spend",
+      "averageSub": "Per customer, all time",
+      "blocked": "Blocked",
+      "blockedSub": "Can't place new orders"
+    },
+    "pricing": {
+      "brackets": "Weight Brackets",
+      "bracketsSub": "Up to {kg} kg",
+      "surcharges": "Active Surcharges",
+      "surchargesSub": "Of {count} configured",
+      "vat": "VAT Rate",
+      "vatSub": "Included in every price shown",
+      "base": "Lowest Base Price",
+      "baseSub": "Smallest weight bracket"
+    },
+    "content": {
+      "languages": "Languages",
+      "languagesSub": "Site, emails and app",
+      "services": "Services",
+      "servicesSub": "Service pages",
+      "destinations": "Destinations",
+      "destinationsSub": "Country pages",
+      "types": "Content Types",
+      "typesSub": "Managed in the CMS"
+    },
+    "reports": {
+      "bookings": "Bookings, 8 Weeks",
+      "revenue": "Revenue, 8 Weeks",
+      "weekly": "Bookings per Week",
+      "weeklySub": "Average over 8 weeks",
+      "aov": "Average Order Value",
+      "aovSub": "VAT included"
+    },
+    "users": {
+      "staff": "Staff Accounts",
+      "staffSub": "With access to this panel",
+      "roles": "Roles in Use",
+      "rolesSub": "Of {count} roles",
+      "active": "Active This Week",
+      "activeSub": "Signed in during the last 7 days",
+      "owners": "Owners",
+      "ownersSub": "Full access, incl. billing"
+    },
+    "settings": {
+      "features": "Features On",
+      "featuresSub": "Of {count} switches"
+    },
+    "audit": {
+      "events": "Logged Events",
+      "eventsSub": "Read-only, kept by the backend",
+      "recent": "Last 24 Hours",
+      "recentSub": "Before the newest event",
+      "actors": "People",
+      "actorsSub": "Staff who made changes",
+      "top": "Most Common Action"
+    }
+  },
+  "Placeholders": {
+    "name": "e.g. Jane Smith",
+    "company": "e.g. Example Ltd",
+    "label": "e.g. Office, Mum, Warehouse",
+    "street": "e.g. 12 High Street",
+    "postcode": "e.g. 10115",
+    "city": "e.g. Berlin",
+    "email": "name@example.com",
+    "colleagueEmail": "colleague@example.com",
+    "phone": "e.g. +49 30 1234567",
+    "password": "Enter your password",
+    "currentPassword": "Your current password",
+    "newPassword": "Create a strong password",
+    "confirmPassword": "Repeat the new password",
+    "code": "6-digit code",
+    "trackingNumber": "e.g. DT1A2B3C4D",
+    "trackingNumbers": "e.g. DT1A2B3C4D, DT77777777",
+    "weightKg": "e.g. 2.5",
+    "sizeCm": "e.g. 40",
+    "contents": "e.g. 2 books and a jumper",
+    "amount": "e.g. 50.00",
+    "tariffCode": "e.g. 4901 10 00",
+    "vatId": "e.g. DE123456789",
+    "poReference": "e.g. PO-2026-001",
+    "leitwegId": "e.g. 04011000-12345-67",
+    "message": "Tell us how we can help…",
+    "fullAddress": "Street, postcode, city, country",
+    "internalNote": "Add an internal note for the team…",
+    "appStoreUrl": "https://apps.apple.com/…",
+    "playUrl": "https://play.google.com/…",
+    "price": "0.00"
+  },
+  "Visuals": {
+    "monthlyInvoice": "Monthly invoice",
+    "month": "November",
+    "combined": "{count} shipments · 1 invoice",
+    "roles": {
+      "owner": "Owner",
+      "admin": "Admin",
+      "finance": "Finance"
+    },
+    "invite": "Invite colleague",
+    "vatId": "VAT ID",
+    "valid": "Valid · VIES",
+    "email": "Email",
+    "continueGuest": "Continue as guest",
+    "price": {
+      "base": "Base price",
+      "surcharges": "Surcharges",
+      "vat": "VAT",
+      "total": "Total"
+    },
+    "steps": {
+      "booked": "Booked",
+      "transit": "In transit",
+      "delivered": "Delivered"
+    }
+  }
+}

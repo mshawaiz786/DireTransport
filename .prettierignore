@@ -1,0 +1,8 @@
+.next
+node_modules
+package-lock.json
+next-env.d.ts
+PROJECT_BRIEF.md
+test-results
+screenshots
+src/components/map/europe-map-data.ts

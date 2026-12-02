@@ -1,0 +1,2128 @@
+{
+  "Metadata": {
+    "title": "Dire Transport",
+    "description": "Zamawiaj przesyłki kurierskie w całej Europie online. Od razu zobacz cenę końcową z VAT, zamów w kilku krokach i śledź każdą przesyłkę."
+  },
+  "Common": {
+    "skipToContent": "Przejdź do treści głównej",
+    "language": "Język",
+    "mainNavigation": "Nawigacja główna",
+    "documents": {
+      "preview": "Podgląd",
+      "previewName": "Podgląd: {name}",
+      "newTab": "(otwiera się w nowej karcie)",
+      "label": "Etykieta wysyłkowa",
+      "invoice": "Faktura"
+    }
+  },
+  "NotFound": {
+    "title": "Nie znaleziono strony",
+    "description": "Strona, której szukasz, nie istnieje lub została przeniesiona.",
+    "backHome": "Wróć na stronę główną",
+    "popular": "Popularne strony"
+  },
+  "Error": {
+    "title": "Coś poszło nie tak",
+    "description": "Wystąpił nieoczekiwany błąd. Spróbuj ponownie.",
+    "retry": "Spróbuj ponownie"
+  },
+  "Brand": {
+    "homeLabel": "Dire Transport – strona główna"
+  },
+  "Navigation": {
+    "home": "Strona główna",
+    "services": "Usługi",
+    "allServices": "Wszystkie usługi",
+    "tracking": "Śledzenie",
+    "business": "Dla firm",
+    "support": "Pomoc",
+    "about": "O nas",
+    "login": "Zaloguj się",
+    "menu": "Menu",
+    "openMenu": "Otwórz menu",
+    "closeMenu": "Zamknij menu",
+    "callUs": "Zadzwoń do nas",
+    "changeLanguage": "Zmień język",
+    "mobileNavigation": "Nawigacja mobilna",
+    "theme": "Motyw"
+  },
+  "Services": {
+    "items": {
+      "parcels": {
+        "title": "Paczki"
+      },
+      "documents": {
+        "title": "Dokumenty"
+      },
+      "express": {
+        "title": "Ekspres"
+      },
+      "pallets": {
+        "title": "Palety"
+      },
+      "businessShipping": {
+        "title": "Wysyłki firmowe"
+      }
+    }
+  },
+  "Footer": {
+    "tagline": "Przesyłki kurierskie w całej Europie, zamawiane online.",
+    "servicesHeading": "Usługi",
+    "companyHeading": "Firma",
+    "helpHeading": "Pomoc",
+    "legalHeading": "Informacje prawne",
+    "contactHeading": "Kontakt",
+    "languageHeading": "Język",
+    "pricing": "Ceny",
+    "destinations": "Kierunki",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "faq": "FAQ",
+    "packingGuide": "Poradnik pakowania",
+    "prohibitedItems": "Przedmioty zakazane",
+    "insurance": "Ubezpieczenie",
+    "legalNotice": "Nota prawna",
+    "privacy": "Polityka prywatności",
+    "terms": "Regulamin",
+    "cancellationPolicy": "Prawo odstąpienia",
+    "accessibility": "Dostępność",
+    "cookieSettings": "Ustawienia cookies",
+    "copyright": "© {year} {name}",
+    "footerNavigation": "Nawigacja w stopce",
+    "legalNavigation": "Informacje prawne"
+  },
+  "AppBadges": {
+    "appStore": "Pobierz z App Store",
+    "googlePlay": "Pobierz z Google Play",
+    "scanToDownload": "Zeskanuj, aby pobrać aplikację"
+  },
+  "Feedback": {
+    "loading": "Ładowanie…",
+    "loadingPage": "Ładowanie strony…",
+    "notifications": "Powiadomienia",
+    "close": "Zamknij",
+    "retry": "Spróbuj ponownie",
+    "genericError": "Coś poszło nie tak. Spróbuj ponownie.",
+    "offline": "Wygląda na to, że nie masz połączenia. Sprawdź je i spróbuj ponownie."
+  },
+  "Home": {
+    "meta": {
+      "title": "Przesyłki kurierskie w całej Europie: cena od ręki, rezerwacja online",
+      "description": "Sprawdź od razu cenę przesyłki kurierskiej w Europie i zarezerwuj w kilku krokach, bez zakładania konta. Śledź każdą przesyłkę online."
+    },
+    "hero": {
+      "title": "Kurier w całej Europie, <highlight>cena w kilka sekund</highlight>",
+      "description": "Podaj, dokąd i ile waży przesyłka. Od razu zobaczysz cenę końcową i zarezerwujesz w kilku krokach, bez zakładania konta.",
+      "secondaryCta": "Zobacz wszystkie ceny",
+      "imageAlt": "Samochód kurierski na ulicy europejskiego miasta",
+      "trust": {
+        "noAccount": "Bez zakładania konta",
+        "vat": "Ceny z VAT",
+        "payment": "Bezpieczna płatność online"
+      },
+      "badge": "Przesyłki kurierskie w całej Europie",
+      "trackCta": "Śledź przesyłkę",
+      "chipPrice": "Cena końcowa z VAT",
+      "chipTracking": "Śledź każdy etap online",
+      "bannerTitle": "Od odbioru aż pod drzwi",
+      "bannerText": "Zarezerwuj online, przekaż paczkę i śledź każdy etap aż do doręczenia.",
+      "preview": {
+        "label": "Przykład widoku śledzenia przesyłki",
+        "title": "Śledzenie przesyłki",
+        "example": "Przykład",
+        "idLabel": "Numer przesyłki"
+      },
+      "howLink": "Jak to działa"
+    },
+    "services": {
+      "eyebrow": "Usługi",
+      "title": "Jedna prosta rezerwacja",
+      "subtitle": "dla każdego rodzaju przesyłki",
+      "description": "Od jednej koperty po całą paletę: wybierz, co wysyłasz, i sprawdź cenę.",
+      "carouselLabel": "Nasze usługi",
+      "previous": "Poprzednie usługi",
+      "next": "Kolejne usługi",
+      "viewAll": "Wszystkie usługi",
+      "imageAlt": "Przesyłka: {service}"
+    },
+    "about": {
+      "eyebrow": "O nas",
+      "description": "Jesteśmy firmą kurierską dla osób prywatnych i firm wysyłających w całej Europie: jasna cena przed zamówieniem, proste zamawianie online i śledzenie od odbioru do doręczenia.",
+      "imageAlt": "Paczka Dire Transport gotowa do odbioru",
+      "features": {
+        "europe": "Dostawy w całej Europie",
+        "price": "Cena od ręki, bez ukrytych kosztów",
+        "tracking": "Śledzenie na żywo",
+        "payment": "Bezpieczna płatność"
+      },
+      "statement": "W Dire Transport upraszczamy <highlight>przesyłki kurierskie w całej Europie</highlight>. <muted>Cena w kilka sekund, rezerwacja bez konta i każdy etap widoczny online, od odbioru aż pod drzwi.</muted>",
+      "cardTitle": "Od koperty po paletę",
+      "cardText": "Paczki, dokumenty, przesyłki ekspresowe i palety, wszystko rezerwowane tak samo prosto."
+    },
+    "why": {
+      "eyebrow": "Dlaczego my",
+      "title": "Wysyłka bez komplikacji",
+      "subtitle": "od pierwszej wyceny do ostatniego kilometra",
+      "description": "Wszystko, czego potrzebujesz, by wysłać paczkę, bez telefonów, papierologii i niespodzianek przy płatności.",
+      "imageAlt": "Kurier ładuje paczki do samochodu",
+      "items": {
+        "guest": {
+          "title": "Rezerwuj jako gość",
+          "text": "Wystarczy adres e-mail. Założymy dla Ciebie konto, abyś mógł śledzić przesyłki i pobierać faktury.",
+          "link": "Jak działa rezerwacja"
+        },
+        "prices": {
+          "title": "Jasne ceny końcowe",
+          "text": "Przed zapłatą widzisz pełną cenę z VAT i wszystkimi dopłatami.",
+          "link": "Zobacz ceny"
+        },
+        "tracking": {
+          "title": "Śledź każdy etap",
+          "text": "Śledź przesyłkę online za pomocą numeru i otrzymuj powiadomienia e-mailem.",
+          "link": "Śledź przesyłkę"
+        },
+        "business": {
+          "title": "Gotowe dla firm",
+          "text": "Rezerwuj jako firma, dodaj numer VAT UE i otrzymuj faktury, które odczyta Twój program księgowy.",
+          "link": "Wysyłki firmowe"
+        }
+      },
+      "cta": "Sprawdź cenę"
+    },
+    "coverage": {
+      "eyebrow": "Zasięg",
+      "title": "Dostawy w całej Europie",
+      "description": "Zamawiaj przesyłki kurierskie w obrębie kraju lub między krajami Europy w kilka kliknięć, z ceną widoczną przed rezerwacją.",
+      "countriesHeading": "Kraje, do których dostarczamy",
+      "countriesPlaceholder": "Wszystkie 27 krajów UE, od Portugalii po Finlandię.",
+      "viewAll": "Wszystkie kierunki"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Pytania i odpowiedzi",
+      "viewAll": "Wszystkie pytania",
+      "items": {
+        "account": {
+          "q": "Czy do rezerwacji potrzebne jest konto?",
+          "a": "Nie. Wystarczy adres e-mail. Automatycznie zakładamy dla Ciebie konto, abyś mógł śledzić przesyłkę i pobrać fakturę, i wysyłamy link do ustawienia hasła."
+        },
+        "price": {
+          "q": "Jak obliczana jest cena?",
+          "a": "Cena zależy od trasy, wagi i wybranej usługi. Przed zapłatą widzisz cenę końcową z VAT i dopłatami."
+        },
+        "countries": {
+          "q": "Do jakich krajów dostarczacie?",
+          "a": "Doręczamy w obrębie i pomiędzy wszystkimi 27 krajami UE. Każdy kraj z cenami i informacjami o doręczeniu znajdziesz na stronie kierunków."
+        },
+        "tracking": {
+          "q": "Jak śledzić przesyłkę?",
+          "a": "Wpisz numer przesyłki na stronie śledzenia. Możesz śledzić kilka przesyłek jednocześnie."
+        },
+        "prohibited": {
+          "q": "Czy są rzeczy, których nie mogę wysłać?",
+          "a": "Tak, niektórych przedmiotów nie można wysyłać kurierem. Przed rezerwacją sprawdź listę przedmiotów zakazanych."
+        }
+      },
+      "description": "Szybkie odpowiedzi o rezerwacji, cenach i śledzeniu."
+    },
+    "cta": {
+      "title": "Gotowy do wysyłki?",
+      "text": "Sprawdź cenę w kilka sekund i zarezerwuj w kilku krokach.",
+      "button": "Sprawdź cenę",
+      "track": "Śledź przesyłkę"
+    },
+    "app": {
+      "eyebrow": "Aplikacja",
+      "title": "Twoje przesyłki w kieszeni",
+      "text": "Zamawiaj, śledź i zarządzaj przesyłkami w aplikacji Dire Transport.",
+      "imageAlt": "Aplikacja Dire Transport na telefonie"
+    },
+    "journey": {
+      "eyebrow": "Jak to działa",
+      "title": "Podróż paczki przez Europę",
+      "intro": "Od pierwszej ceny aż pod drzwi, w czterech prostych krokach.",
+      "steps": {
+        "price": {
+          "title": "Sprawdź cenę",
+          "text": "Podaj skąd, dokąd i wagę, a od razu zobaczysz cenę."
+        },
+        "pickup": {
+          "title": "Odbieramy paczkę",
+          "text": "Wybierz dogodny termin odbioru, a my odbierzemy paczkę spod podanego adresu."
+        },
+        "track": {
+          "title": "Śledź na bieżąco",
+          "text": "Śledź paczkę na każdym etapie, od odbioru do doręczenia."
+        },
+        "delivered": {
+          "title": "Doręczono",
+          "text": "Paczka trafia pod drzwi. To wszystko."
+        }
+      },
+      "cta": "Sprawdź cenę",
+      "cities": {
+        "berlin": "Berlin",
+        "brussels": "Bruksela",
+        "paris": "Paryż"
+      },
+      "graphics": {
+        "priceTitle": "Twoja cena",
+        "example": "Przykład",
+        "upTo": "Paczka do {kg} kg",
+        "vat": "z VAT",
+        "pickupTitle": "Odbiór zaplanowany",
+        "pickupText": "Odbierzemy ją spod drzwi.",
+        "deliveredTitle": "Doręczono",
+        "deliveredText": "Przekazano pod drzwiami."
+      }
+    },
+    "portal": {
+      "eyebrow": "Konto klienta",
+      "title": "Wszystkie przesyłki, faktury i adresy <highlight>w jednym miejscu</highlight>",
+      "description": "Możesz zamawiać bez konta. Z kontem wszystko jest w jednym miejscu, a kolejne zamówienie zajmuje chwilę.",
+      "benefits": {
+        "tracking": {
+          "title": "Status każdej przesyłki na żywo",
+          "text": "Sprawdzaj, gdzie jest każda paczka – od zamówienia do doręczenia – bez wpisywania numerów."
+        },
+        "invoices": {
+          "title": "Faktury gotowe do pobrania",
+          "text": "Każda faktura w PDF, a dla kont firmowych także jako e-faktura (XML)."
+        },
+        "addresses": {
+          "title": "Szybsze zamówienia dzięki książce adresowej",
+          "text": "Zapisz nadawców i odbiorców raz, a potem wypełniaj zamówienie kilkoma kliknięciami lub powtórz wcześniejszą przesyłkę."
+        },
+        "spend": {
+          "title": "Twoje wydatki w skrócie",
+          "text": "Wydatki tygodniowe, faktury do zapłaty i doręczone przesyłki – liczone z Twoich zamówień."
+        }
+      },
+      "create": "Załóż konto",
+      "login": "Zaloguj się",
+      "optional": "Konto jest opcjonalne: zawsze możesz zamówić jako gość.",
+      "imageAlt": "Konto klienta Dire Transport: przegląd z aktywnymi przesyłkami, doręczeniami w miesiącu, wydatkami, fakturami do zapłaty, wykresem wydatków i śledzeniem przesyłki na żywo.",
+      "caption": "Zrzut ekranu konta klienta z danymi demonstracyjnymi."
+    }
+  },
+  "BookingWidget": {
+    "label": "Sprawdź cenę lub śledź przesyłkę",
+    "tabs": {
+      "send": "Wyślij paczkę",
+      "track": "Śledź"
+    },
+    "from": "Skąd",
+    "to": "Dokąd",
+    "country": "Kraj",
+    "postcode": "Kod pocztowy",
+    "weight": "Waga",
+    "weightUpTo": "do {weight} kg",
+    "exactWeightNote": "Dokładną wagę i wymiary podasz w następnym kroku.",
+    "service": "Usługa",
+    "services": {
+      "standard": "Standard",
+      "express": "Ekspres"
+    },
+    "price": "Twoja cena",
+    "priceHint": "Wybierz trasę i wagę, aby zobaczyć cenę.",
+    "calculating": "Obliczanie ceny…",
+    "vatIncluded": "z VAT",
+    "priceError": "Nie udało się teraz obliczyć ceny.",
+    "routeUnavailable": "Tej trasy nie można zarezerwować.",
+    "demoNotice": "Cena przykładowa: ostateczne ceny potwierdzimy przy starcie.",
+    "continue": "Dalej",
+    "trackLabel": "Numery przesyłek",
+    "trackHint": "Wpisz jeden lub kilka numerów, oddzielając je przecinkami lub nowymi wierszami.",
+    "trackButton": "Śledź",
+    "needHelp": "Potrzebujesz pomocy?",
+    "errors": {
+      "countryRequired": "Wybierz kraj.",
+      "postcodeRequired": "Wpisz kod pocztowy.",
+      "weightRequired": "Wybierz wagę.",
+      "trackRequired": "Wpisz co najmniej jeden numer przesyłki."
+    },
+    "scope": {
+      "legend": "Doręczenie",
+      "domestic": "W obrębie kraju",
+      "international": "Do innego kraju"
+    }
+  },
+  "ServiceDescriptions": {
+    "parcels": "Kartony i paczki, odbierane i dostarczane od drzwi do drzwi.",
+    "documents": "Umowy, zaświadczenia i inne ważne dokumenty.",
+    "express": "Dla przesyłek, które nie mogą czekać.",
+    "pallets": "Większe i cięższe towary na palecie.",
+    "businessShipping": "Regularne wysyłki dla firm, z fakturą miesięczną."
+  },
+  "BookingFlow": {
+    "meta": {
+      "quoteTitle": "Sprawdź cenę",
+      "detailsTitle": "Szczegóły przesyłki",
+      "paymentTitle": "Sprawdź i zapłać",
+      "confirmationTitle": "Rezerwacja potwierdzona"
+    },
+    "header": {
+      "help": "Pomoc",
+      "secure": "Bezpieczna płatność"
+    },
+    "progress": {
+      "label": "Postęp rezerwacji",
+      "step": "Krok {current} z {total}",
+      "steps": {
+        "quote": "Cena",
+        "details": "Szczegóły",
+        "payment": "Płatność"
+      },
+      "completed": "ukończony"
+    },
+    "common": {
+      "continue": "Dalej",
+      "back": "Wstecz",
+      "edit": "Zmień",
+      "optional": "opcjonalnie",
+      "errorSummary": "Popraw następujące pola:",
+      "sessionExpiredTitle": "Sesja rezerwacji wygasła",
+      "sessionExpiredText": "Nie znaleźliśmy danych Twojej rezerwacji. Zacznij od nowa, to zajmie tylko minutę.",
+      "startAgain": "Zacznij od nowa",
+      "loading": "Wczytywanie rezerwacji…"
+    },
+    "quote": {
+      "title": "Dokąd wysyłasz?",
+      "intro": "Wybierz trasę, wagę i usługę. Od razu zobaczysz cenę końcową.",
+      "from": "Skąd",
+      "to": "Dokąd",
+      "country": "Kraj",
+      "postcode": "Kod pocztowy",
+      "postcodeHint": "Na przykład {example}",
+      "weight": "Waga",
+      "byCategory": "Kategoria wagowa",
+      "exact": "Dokładna waga i wymiary",
+      "weightUpTo": "do {weight} kg",
+      "exactWeight": "Waga (kg)",
+      "length": "Długość (cm)",
+      "width": "Szerokość (cm)",
+      "height": "Wysokość (cm)",
+      "service": "Usługa",
+      "services": {
+        "standard": {
+          "title": "Standard",
+          "description": "Nasza zwykła dostawa."
+        },
+        "express": {
+          "title": "Ekspres",
+          "description": "Szybsza dostawa pilnych przesyłek."
+        }
+      },
+      "scope": {
+        "legend": "Doręczenie",
+        "domestic": "W obrębie kraju",
+        "international": "Do innego kraju"
+      },
+      "fromPostcode": "Kod pocztowy odbioru",
+      "toPostcode": "Kod pocztowy doręczenia"
+    },
+    "summary": {
+      "title": "Twoja przesyłka",
+      "route": "Trasa",
+      "weight": "Waga",
+      "service": "Usługa",
+      "total": "Razem",
+      "vatIncluded": "w tym {rate}% VAT ({amount})",
+      "lines": {
+        "base": "Wysyłka",
+        "express": "Dopłata za ekspres",
+        "insurance": "Dodatkowe ubezpieczenie"
+      },
+      "calculating": "Obliczanie ceny…",
+      "unavailable": "Dla tej trasy i wagi cena nie jest dostępna.",
+      "demoNotice": "Cena przykładowa: ostateczne ceny potwierdzimy przy starcie.",
+      "withinCountry": "Na terenie kraju: {country}"
+    },
+    "details": {
+      "title": "Szczegóły przesyłki",
+      "intro": "Podaj, kto wysyła, kto odbiera i kiedy mamy odebrać przesyłkę.",
+      "sender": "Nadawca",
+      "recipient": "Odbiorca",
+      "name": "Imię i nazwisko",
+      "company": "Firma",
+      "street": "Ulica i numer",
+      "postcode": "Kod pocztowy",
+      "city": "Miejscowość",
+      "country": "Kraj",
+      "pickup": "Odbiór",
+      "pickupDate": "Data odbioru",
+      "pickupDateHint": "Tylko w dni robocze, z wyjątkiem świąt. Zamów do 12:00, aby odbiór był tego samego dnia.",
+      "pickupSlot": "Przedział czasowy",
+      "slot": "{from}–{to}",
+      "contentsHeading": "Zawartość",
+      "contents": "Co wysyłasz?",
+      "contentsHint": "Na przykład: książki, odzież, części zamienne.",
+      "declaredValue": "Wartość zawartości (€)",
+      "declaredValueHint": "Do ubezpieczenia i odprawy celnej.",
+      "extraInsurance": "Dodaj dodatkowe ubezpieczenie",
+      "extraInsuranceHint": "Obejmuje zadeklarowaną wartość do 2500 € od utraty i uszkodzenia, od 4,90 €. Dokładną cenę zobaczysz przed płatnością.",
+      "customs": "Cło",
+      "customsIntro": "Ta przesyłka opuszcza obszar celny UE, więc potrzebujemy kilku dodatkowych danych.",
+      "customsReason": "Powód wywozu",
+      "customsReasons": {
+        "gift": "Prezent",
+        "sale": "Sprzedaż towarów",
+        "documents": "Dokumenty",
+        "return": "Zwrot towarów",
+        "other": "Inny"
+      },
+      "tariffCode": "Kod taryfy celnej HS",
+      "contact": "Twoje dane kontaktowe",
+      "email": "E-mail",
+      "emailHint": "Tu wyślemy potwierdzenie i informacje o przesyłce.",
+      "contactPhone": "Telefon",
+      "phoneHint": "Aby kurier mógł się z Tobą skontaktować.",
+      "business": "Rezerwuj jako firma",
+      "businessHint": "Dodaj dane firmy do faktury.",
+      "companyName": "Nazwa firmy",
+      "vatId": "Numer VAT UE",
+      "vatIdHint": "Na przykład DE123456789. Sprawdzamy go w unijnym systemie VIES.",
+      "poReference": "Numer zamówienia lub referencyjny",
+      "leitwegId": "Leitweg-ID",
+      "leitwegIdHint": "Tylko dla niemieckich klientów z sektora publicznego.",
+      "billing": "Adres do faktury",
+      "billingSame": "Adres do faktury jest taki sam jak adres nadawcy"
+    },
+    "payment": {
+      "title": "Sprawdź i zapłać",
+      "intro": "Sprawdź rezerwację i wybierz sposób płatności.",
+      "review": "Twoja rezerwacja",
+      "route": "Trasa i usługa",
+      "addresses": "Adresy",
+      "pickup": "Odbiór",
+      "contact": "Kontakt",
+      "account": "Twoje konto",
+      "accountText": "Założymy konto dla {email}, abyś mógł śledzić przesyłkę i pobrać fakturę. Wyślemy e-mailem link do ustawienia hasła.",
+      "paymentMethod": "Płatność",
+      "expressPay": "Szybka płatność",
+      "otherMethods": "Inne metody płatności",
+      "methods": {
+        "apple_pay": "Apple Pay",
+        "google_pay": "Google Pay",
+        "paypal": "PayPal",
+        "card": "Karta kredytowa lub debetowa",
+        "sepa": "Polecenie zapłaty SEPA"
+      },
+      "providerNote": "Płatności są bezpiecznie obsługiwane przez naszego operatora płatności. Możesz zapłacić kartą, PayPal, Apple Pay, Google Pay lub poleceniem zapłaty SEPA.",
+      "legal": "Zanim zamówisz",
+      "termsNotice": "Składając zamówienie, akceptujesz nasz <terms>regulamin</terms>. Jak przetwarzamy Twoje dane, dowiesz się z <privacy>polityki prywatności</privacy>.",
+      "cancellationNotice": "Jako konsument masz 14-dniowe prawo odstąpienia od umowy. <link>Zasady odstąpienia</link>",
+      "earlyStart": "Wyraźnie żądam rozpoczęcia usługi przed upływem terminu odstąpienia. Wiem, że po pełnym wykonaniu usługi tracę prawo odstąpienia od umowy.",
+      "newsletter": "Wysyłajcie mi nowości i oferty e-mailem. Mogę zrezygnować w każdej chwili.",
+      "submit": "Zamawiam z obowiązkiem zapłaty",
+      "submitting": "Składanie zamówienia…",
+      "paymentFailedTitle": "Płatność nie powiodła się",
+      "paymentFailedText": "Płatność nie została zrealizowana i nic nie zostało pobrane. Spróbuj ponownie lub wybierz inną metodę płatności.",
+      "errorTitle": "Nie udało się złożyć zamówienia",
+      "errorText": "Wystąpił błąd po naszej stronie i nie pobrano żadnej płatności. Spróbuj ponownie.",
+      "signedIn": "Rezerwacja z Twoim kontem",
+      "signedInText": "Jesteś zalogowany jako {email}. Przesyłka i faktura pojawią się na Twoim koncie.",
+      "savedMethods": "Twoje zapisane metody płatności",
+      "savedDefault": "Domyślna",
+      "savedExpiredHidden": "{count, plural, one {# wygasła karta jest ukryta.} few {# wygasłe karty są ukryte.} many {# wygasłych kart jest ukrytych.} other {# wygasłej karty jest ukrytych.}}",
+      "manageSaved": "Zarządzaj metodami płatności",
+      "saveMethod": "Zapisz tę metodę płatności na przyszłe rezerwacje",
+      "saveMethodHint": "Bezpiecznie przechowywana przez naszego operatora płatności. Możesz ją usunąć na swoim koncie w każdej chwili.",
+      "provider": {
+        "cardTitle": "Dane karty",
+        "sepaTitle": "Konto bankowe do polecenia zapłaty SEPA",
+        "demoBadge": "Demo",
+        "cardNumber": "Numer karty",
+        "expiry": "Data ważności",
+        "expiryPlaceholder": "MM/RR",
+        "cvc": "Kod bezpieczeństwa (CVC)",
+        "cvcHint": "3 lub 4 cyfry na odwrocie karty.",
+        "cardName": "Imię i nazwisko na karcie",
+        "accountHolder": "Właściciel konta",
+        "iban": "IBAN",
+        "sepaMandate": "[TBD: treść upoważnienia SEPA od dostawcy płatności (otwarte pytanie 26)]",
+        "cardDemoHint": "Demo: nic, co tu wpiszesz, nie jest wysyłane ani zapisywane. Karta testowa {ok} zostanie obciążona, {declined} zostanie odrzucona. Użyj dowolnej przyszłej daty ważności i dowolnego CVC.",
+        "sepaDemoHint": "Demo: nic, co tu wpiszesz, nie jest wysyłane ani zapisywane. Zadziała każdy poprawny IBAN, na przykład DE89 3704 0044 0532 0130 00.",
+        "walletNote": "Po wybraniu „Zamawiam z obowiązkiem zapłaty” otworzy się {method}, aby potwierdzić płatność.",
+        "walletTitle": "Potwierdź w {method}",
+        "walletText": "Demo: na stronie produkcyjnej otworzy się tutaj {method}, aby potwierdzić płatność. Potwierdź, aby złożyć zamówienie demonstracyjne.",
+        "walletConfirm": "Potwierdź płatność",
+        "walletCancel": "Anuluj"
+      }
+    },
+    "confirmation": {
+      "title": "Rezerwacja potwierdzona",
+      "intro": "Dziękujemy! Potwierdzenie wysłaliśmy na adres {email}.",
+      "trackingNumber": "Twój numer przesyłki",
+      "total": "Zapłacono: {amount}",
+      "copy": "Kopiuj numer",
+      "copied": "Numer przesyłki skopiowany",
+      "copyFailed": "Nie udało się skopiować. Zaznacz numer i skopiuj go ręcznie.",
+      "trackButton": "Śledź przesyłkę",
+      "nextSteps": "Co dalej",
+      "steps": {
+        "label": {
+          "title": "Przygotuj etykietę",
+          "text": "Pobierz i wydrukuj etykietę wysyłkową poniżej (jest też w e-mailu z potwierdzeniem) i przyklej ją na największą ścianę paczki."
+        },
+        "pickup": {
+          "title": "Przygotuj paczkę",
+          "text": "Zapakuj ją starannie i miej gotową pod adresem odbioru w wybranym przedziale czasowym."
+        },
+        "track": {
+          "title": "Śledź przesyłkę",
+          "text": "Numer przesyłki pokaże Ci każdy etap."
+        }
+      },
+      "downloadLabel": "Pobierz etykietę",
+      "downloadInvoice": "Pobierz fakturę",
+      "documentsNote": "Etykieta i faktura są też w załączniku e-maila potwierdzającego.",
+      "account": {
+        "title": "Ustaw hasło",
+        "text": "Założyliśmy konto dla {email}. Użyj linku z e-maila, aby ustawić hasło i zobaczyć wszystkie przesyłki.",
+        "button": "Przejdź do logowania"
+      },
+      "bookAnother": "Zarezerwuj kolejną przesyłkę",
+      "noBooking": "Brak rezerwacji do wyświetlenia. Mogła zostać zakończona w innej karcie."
+    },
+    "errors": {
+      "countryRequired": "Wybierz kraj.",
+      "postcodeRequired": "Wpisz kod pocztowy.",
+      "postcodeInvalid": "Wpisz poprawny kod pocztowy, na przykład {example}.",
+      "weightRequired": "Wybierz wagę.",
+      "positiveNumber": "Wpisz liczbę większą od 0.",
+      "tooHeavy": "Ta przesyłka jest za ciężka do rezerwacji online. Skontaktuj się z nami po wycenę.",
+      "nameRequired": "Wpisz imię i nazwisko.",
+      "streetRequired": "Wpisz ulicę i numer.",
+      "cityRequired": "Wpisz miejscowość.",
+      "tooLong": "Tekst jest za długi. Skróć go.",
+      "dateRequired": "Wybierz datę odbioru.",
+      "slotRequired": "Wybierz przedział czasowy.",
+      "contentsRequired": "Opisz, co wysyłasz.",
+      "valueRequired": "Wpisz wartość zawartości.",
+      "valueTooHigh": "Przy wartości powyżej 100 000 € skontaktuj się z nami.",
+      "emailInvalid": "Wpisz poprawny adres e-mail, na przykład imie@przyklad.pl.",
+      "phoneRequired": "Wpisz numer telefonu.",
+      "companyRequired": "Wpisz nazwę firmy.",
+      "vatIdInvalid": "Wpisz numer VAT UE z kodem kraju, na przykład DE123456789.",
+      "customsReasonRequired": "Wybierz powód wywozu.",
+      "paymentMethodRequired": "Wybierz metodę płatności.",
+      "earlyStartRequired": "Potwierdź, aby złożyć zamówienie.",
+      "cardNumberRequired": "Wpisz numer karty.",
+      "cardNumberInvalid": "Sprawdź numer karty: jest nieprawidłowy.",
+      "expiryRequired": "Wpisz datę ważności.",
+      "expiryInvalid": "Wpisz datę ważności jako MM/RR, na przykład 08/29.",
+      "expiryPast": "Ta karta straciła ważność. Użyj innej karty.",
+      "cvcRequired": "Wpisz kod bezpieczeństwa.",
+      "cvcInvalid": "Wpisz 3- lub 4-cyfrowy kod bezpieczeństwa.",
+      "ibanRequired": "Wpisz swój IBAN.",
+      "ibanInvalid": "Sprawdź swój IBAN: jest nieprawidłowy."
+    }
+  },
+  "Theme": {
+    "label": "Motyw",
+    "light": "Jasny",
+    "dark": "Ciemny",
+    "system": "Systemowy"
+  },
+  "Tracking": {
+    "meta": {
+      "title": "Śledź przesyłkę",
+      "description": "Wpisz jeden lub kilka numerów przesyłek, aby zobaczyć ich status i historię."
+    },
+    "title": "Śledź przesyłkę",
+    "intro": "Wpisz jeden lub kilka numerów przesyłek, aby sprawdzić, gdzie się znajdują.",
+    "label": "Numery przesyłek",
+    "hint": "Oddziel kilka numerów przecinkami lub nowymi wierszami (maksymalnie 10).",
+    "button": "Śledź",
+    "errors": {
+      "required": "Wpisz co najmniej jeden numer przesyłki."
+    },
+    "tooMany": "Pokazujemy pierwsze 10 numerów. Pozostałe śledź osobno.",
+    "loading": "Wczytywanie informacji o przesyłce…",
+    "resultsTitle": "{count, plural, one {# przesyłka} few {# przesyłki} many {# przesyłek} other {# przesyłki}}",
+    "number": "Numer przesyłki",
+    "from": "Skąd",
+    "to": "Dokąd",
+    "estimated": "Przewidywana dostawa",
+    "deliveredOn": "Dostarczono",
+    "progress": "Postęp dostawy",
+    "done": "zakończono",
+    "pending": "oczekuje",
+    "history": "Historia przesyłki",
+    "states": {
+      "booked": "Zarezerwowana",
+      "picked_up": "Odebrana",
+      "in_transit": "W drodze",
+      "out_for_delivery": "W doręczeniu",
+      "delivered": "Doręczona",
+      "exception": "Problem z doręczeniem"
+    },
+    "exceptionTitle": "Wystąpił problem z tą dostawą",
+    "exceptionText": "Coś opóźniło to doręczenie. Szczegóły znajdziesz w najnowszej aktualizacji powyżej. Jeśli potrzebujesz pomocy, skontaktuj się z naszym wsparciem, podając numer przesyłki – rozwiążemy to razem.",
+    "contactSupport": "Skontaktuj się z pomocą",
+    "notFound": {
+      "title": "Nie znaleźliśmy {number}",
+      "text": "Sprawdź, czy numer nie zawiera literówek. Nowe przesyłki mogą pojawić się po kilku godzinach."
+    },
+    "invalid": {
+      "title": "{number} nie jest prawidłowym numerem przesyłki",
+      "text": "Numery przesyłek zaczynają się od dwóch liter, po których następuje 6–20 liter lub cyfr, na przykład DT1A2B3C4D."
+    },
+    "empty": {
+      "title": "Znajdź przesyłkę",
+      "text": "Wpisz powyżej numer przesyłki, aby zobaczyć jej status."
+    },
+    "error": {
+      "title": "Śledzenie jest chwilowo niedostępne",
+      "text": "Spróbuj ponownie za kilka minut."
+    },
+    "help": {
+      "title": "Gdzie znajdę numer przesyłki?",
+      "text": "Znajdziesz go w e-mailu z potwierdzeniem rezerwacji i na swoim koncie.",
+      "link": "Skontaktuj się z pomocą"
+    },
+    "demoNotice": "Przykładowe dane śledzenia: śledzenie na żywo ruszy przy starcie."
+  },
+  "Auth": {
+    "meta": {
+      "loginTitle": "Logowanie",
+      "checkEmailTitle": "Sprawdź e-mail",
+      "verifyTitle": "Weryfikacja dwuetapowa",
+      "registerTitle": "Załóż konto",
+      "setPasswordTitle": "Ustaw hasło",
+      "resetTitle": "Zresetuj hasło"
+    },
+    "showPassword": "Pokaż hasło",
+    "fields": {
+      "email": "E-mail",
+      "password": "Hasło",
+      "name": "Imię i nazwisko",
+      "newPassword": "Nowe hasło",
+      "confirmPassword": "Powtórz nowe hasło",
+      "passwordHint": "Co najmniej 12 znaków. Dobrze sprawdzi się menedżer haseł lub krótkie zdanie."
+    },
+    "login": {
+      "title": "Logowanie",
+      "intro": "Śledź przesyłki, pobieraj faktury i rezerwuj szybciej.",
+      "forgot": "Nie pamiętasz hasła?",
+      "submit": "Zaloguj się",
+      "or": "lub",
+      "magicIntro": "Nie masz hasła? Wyślemy Ci link do logowania e-mailem.",
+      "magicSubmit": "Wyślij mi link do logowania",
+      "passkey": "Zaloguj się kluczem dostępu",
+      "passkeyNotice": "Zaloguj się kluczem dostępu: odcisk palca, twarz lub PIN urządzenia zamiast hasła.",
+      "noAccount": "Nie masz jeszcze konta?",
+      "register": "Załóż je"
+    },
+    "checkEmail": {
+      "title": "Sprawdź e-mail",
+      "text": "Wysłaliśmy link do logowania na adres {email}. Link jest ważny przez ograniczony czas.",
+      "verifyText": "Wysłaliśmy link na adres {email}. Otwórz go, aby potwierdzić adres e-mail.",
+      "yourEmail": "Twój adres e-mail",
+      "spam": "Nie widzisz wiadomości? Sprawdź folder spam.",
+      "resend": "Wyślij link ponownie",
+      "resendIn": "Wyślij ponownie za {seconds} s",
+      "resent": "Wysłaliśmy nowy link.",
+      "otherEmail": "Użyj innego adresu e-mail"
+    },
+    "verify": {
+      "title": "Weryfikacja dwuetapowa",
+      "intro": "Wpisz 6-cyfrowy kod z aplikacji uwierzytelniającej.",
+      "code": "Kod weryfikacyjny",
+      "submit": "Potwierdź",
+      "lostDevice": "Zgubiłeś urządzenie? Użyj jednego z kodów odzyskiwania zapisanych przy konfiguracji lub skontaktuj się z naszym wsparciem."
+    },
+    "register": {
+      "title": "Załóż konto",
+      "intro": "Zapisuj adresy i miej wszystkie przesyłki i faktury w jednym miejscu.",
+      "newsletter": "Wysyłajcie mi nowości i oferty e-mailem. Mogę zrezygnować w każdej chwili.",
+      "terms": "Zakładając konto, akceptujesz nasz <terms>regulamin</terms> i potwierdzasz, że zapoznałeś się z naszą <privacy>polityką prywatności</privacy>.",
+      "submit": "Załóż konto",
+      "haveAccount": "Masz już konto?",
+      "login": "Zaloguj się"
+    },
+    "reset": {
+      "title": "Zresetuj hasło",
+      "intro": "Wpisz swój e-mail, a wyślemy Ci link do ustawienia nowego hasła.",
+      "submit": "Wyślij link",
+      "sent": "Jeśli istnieje konto dla {email}, wkrótce otrzymasz link do zresetowania hasła.",
+      "backToLogin": "Wróć do logowania"
+    },
+    "setPassword": {
+      "title": "Ustaw hasło",
+      "intro": "Wybierz hasło do konta. Możesz też nadal logować się linkami e-mail.",
+      "resetTitle": "Wybierz nowe hasło",
+      "resetIntro": "Nowe hasło zastąpi poprzednie.",
+      "submit": "Zapisz hasło",
+      "done": "Hasło zapisane",
+      "doneText": "Możesz teraz zalogować się nowym hasłem.",
+      "toLogin": "Przejdź do logowania",
+      "newLink": "Poproś o nowy link"
+    },
+    "errors": {
+      "emailInvalid": "Wpisz poprawny adres e-mail, na przykład imie@przyklad.pl.",
+      "passwordRequired": "Wpisz hasło.",
+      "passwordTooShort": "Użyj co najmniej 12 znaków.",
+      "passwordsDontMatch": "Hasła nie są takie same.",
+      "nameRequired": "Wpisz imię i nazwisko.",
+      "tooLong": "Tekst jest za długi.",
+      "invalidCredentials": "Nieprawidłowy e-mail lub hasło. Spróbuj ponownie lub użyj linku do logowania.",
+      "tokenInvalid": "Ten link jest nieprawidłowy lub wygasł.",
+      "tokenExpired": "Ten link jest nieprawidłowy lub wygasł.",
+      "codeFormat": "Wpisz 6 cyfr z aplikacji.",
+      "codeInvalid": "Kod jest nieprawidłowy. Sprawdź aplikację i spróbuj ponownie."
+    },
+    "panel": {
+      "title": "Zacznij z nami",
+      "intro": "Załóż konto, aby rezerwować szybciej i mieć wszystkie przesyłki w jednym miejscu.",
+      "welcomeTitle": "Witamy ponownie",
+      "welcomeIntro": "Zaloguj się, aby rezerwować, śledzić przesyłki i pobierać faktury.",
+      "steps": {
+        "account": "Załóż konto",
+        "book": "Zarezerwuj przesyłkę",
+        "track": "Śledź ją aż pod drzwi"
+      }
+    }
+  },
+  "Portal": {
+    "bookNew": "Zamów kuriera",
+    "accountMenu": "Menu konta",
+    "logout": "Wyloguj się",
+    "demoBanner": "Konto demonstracyjne: przesyłki i faktury to dane przykładowe.",
+    "nav": {
+      "label": "Nawigacja konta",
+      "dashboard": "Przegląd",
+      "shipments": "Przesyłki",
+      "invoices": "Faktury",
+      "addresses": "Książka adresowa",
+      "profile": "Profil",
+      "privacy": "Prywatność i dane",
+      "business": "Konto firmowe",
+      "groupMain": "Menu",
+      "groupAccount": "Konto",
+      "badgeActive": "{count} aktywne",
+      "badgeOpen": "{count} otwarte",
+      "paymentMethods": "Metody płatności"
+    },
+    "dashboard": {
+      "title": "Przegląd",
+      "greeting": "Cześć, {name}",
+      "intro": "Twoje przesyłki, faktury i ustawienia w jednym miejscu.",
+      "bookNew": "Zamów nowego kuriera",
+      "active": "{count, plural, =0 {Brak aktywnych przesyłek} one {# aktywna przesyłka} few {# aktywne przesyłki} many {# aktywnych przesyłek} other {# aktywnej przesyłki}}",
+      "details": "Zobacz szczegóły",
+      "noActive": "Nie masz przesyłek w drodze.",
+      "openInvoices": "{count, plural, one {# otwarta faktura} few {# otwarte faktury} many {# otwartych faktur} other {# otwartej faktury}} ({total})",
+      "viewInvoices": "Zobacz faktury",
+      "recent": "Ostatnie przesyłki",
+      "allShipments": "Wszystkie przesyłki",
+      "track": "Śledź paczkę",
+      "activeMeta": "W drodze do odbiorców",
+      "stats": {
+        "active": {
+          "label": "Aktywne przesyłki",
+          "sub": "Teraz w drodze"
+        },
+        "delivered": {
+          "label": "Doręczone",
+          "sub": "{count, plural, one {Z # przesyłki} other {Z # przesyłek}}",
+          "labelMonth": "Doręczone w tym miesiącu"
+        },
+        "invoices": {
+          "label": "Otwarte faktury",
+          "subOpen": "{count, plural, one {# faktura do zapłaty} few {# faktury do zapłaty} other {# faktur do zapłaty}}",
+          "subNone": "Nic do zapłaty"
+        },
+        "addresses": {
+          "label": "Zapisane adresy",
+          "sub": "Nadawcy i odbiorcy"
+        },
+        "spent": {
+          "label": "Wydano w tym miesiącu"
+        }
+      },
+      "attention": {
+        "title": "Wymaga uwagi",
+        "count": "{count, plural, =0 {Brak otwartych spraw} one {# otwarta sprawa} few {# otwarte sprawy} other {# otwartych spraw}}",
+        "problem": "Problem z doręczeniem: {number}",
+        "pay": "Zapłać fakturę {number}",
+        "payText": "{amount} · wystawiona {date}",
+        "empty": "Wszystko załatwione."
+      },
+      "vsLastMonth": "vs poprzedni miesiąc",
+      "chart": {
+        "title": "Wydatki na wysyłki",
+        "meta": "Tygodniowo, ostatnie 8 tygodni",
+        "series": "Wydatki",
+        "shipments": "{count, plural, =0 {Brak przesyłek} one {# przesyłka} few {# przesyłki} many {# przesyłek} other {# przesyłki}}"
+      }
+    },
+    "shipments": {
+      "title": "Przesyłki",
+      "intro": "Wszystkie Twoje przesyłki. Szukaj, filtruj lub zamów tę samą przesyłkę ponownie.",
+      "tableCaption": "Twoje przesyłki",
+      "columns": {
+        "number": "Numer przesyłki",
+        "route": "Trasa",
+        "date": "Zarezerwowano",
+        "status": "Status",
+        "total": "Kwota",
+        "actions": "Akcje",
+        "customer": "Klient",
+        "service": "Usługa"
+      },
+      "bookAgain": "Zamów ponownie",
+      "search": "Szukaj",
+      "searchPlaceholder": "Numer, nazwisko lub miasto",
+      "status": "Status",
+      "allStatuses": "Wszystkie statusy",
+      "apply": "Zastosuj",
+      "count": "{count, plural, =0 {Brak przesyłek} one {# przesyłka} few {# przesyłki} many {# przesyłek} other {# przesyłki}}",
+      "emptyTitle": "Nie znaleziono przesyłek",
+      "emptyText": "Spróbuj innego wyszukiwania lub wyczyść filtry.",
+      "clearFilters": "Wyczyść filtry",
+      "pagination": "Strony",
+      "previous": "Poprzednia",
+      "next": "Następna",
+      "pageOf": "Strona {current} z {total}"
+    },
+    "detail": {
+      "back": "Wszystkie przesyłki",
+      "overview": "Przegląd",
+      "route": "Trasa",
+      "recipient": "Odbiorca",
+      "booked": "Zarezerwowano",
+      "service": "Usługa",
+      "total": "Kwota",
+      "fullTracking": "Pełna historia przesyłki",
+      "documents": "Dokumenty",
+      "label": "Pobierz etykietę",
+      "invoice": "Pobierz fakturę",
+      "documentsNote": "Etykieta i faktura tej przesyłki są też w e-mailu potwierdzającym.",
+      "actions": "Akcje",
+      "bookAgain": "Zamów ponownie",
+      "reportProblem": "Zgłoś problem"
+    },
+    "invoices": {
+      "title": "Faktury",
+      "intro": "Pobieraj faktury. Konta firmowe otrzymują też e-faktury (XML).",
+      "downloadsNote": "Każda faktura jest dostępna tutaj zaraz po zamówieniu przesyłki.",
+      "status": {
+        "paid": "Opłacona",
+        "open": "Otwarta"
+      },
+      "emptyTitle": "Brak faktur",
+      "emptyText": "Faktury pojawią się tutaj po pierwszej rezerwacji."
+    },
+    "addresses": {
+      "title": "Książka adresowa",
+      "intro": "Zapisuj nadawców i odbiorców, aby rezerwować szybciej.",
+      "add": "Dodaj adres",
+      "edit": "Edytuj",
+      "delete": "Usuń",
+      "save": "Zapisz adres",
+      "cancel": "Anuluj",
+      "saved": "Adres zapisany",
+      "deleted": "Adres usunięty",
+      "default": "Domyślny",
+      "deleteTitle": "Usunąć ten adres?",
+      "deleteText": "„{name}” zostanie usunięty z książki adresowej. Istniejące przesyłki się nie zmienią.",
+      "emptyTitle": "Brak zapisanych adresów",
+      "emptyText": "Dodaj adres, aby szybciej wypełniać rezerwacje.",
+      "fields": {
+        "label": "Nazwa (na przykład: Biuro)",
+        "default": "Używaj jako domyślnego adresu nadawcy"
+      }
+    },
+    "paymentMethods": {
+      "title": "Metody płatności",
+      "intro": "Zapisz kartę lub konto bankowe, aby płacić za rezerwacje jednym kliknięciem.",
+      "add": "Dodaj metodę płatności",
+      "save": "Zapisz metodę płatności",
+      "saving": "Zapisywanie…",
+      "cancel": "Anuluj",
+      "typeLegend": "Co chcesz dodać?",
+      "providerFormTitle": "Bezpieczny formularz naszego operatora płatności",
+      "providerFormText": "Demo: w wersji produkcyjnej tutaj otwiera się bezpieczny formularz naszego operatora płatności. Tam wpisujesz dane karty lub konta, które nigdy nie trafiają do Dire Transport. Wybierz Zapisz, aby dodać metodę demonstracyjną.",
+      "makeDefault": "Ustaw jako domyślną metodę płatności",
+      "consentNote": "Zapisując, zgadzasz się, abyśmy obciążali tę metodę za składane rezerwacje. Możesz ją usunąć w każdej chwili.",
+      "addErrorTitle": "Nie udało się zapisać metody płatności",
+      "addErrorText": "Nic nie zostało pobrane. Spróbuj ponownie lub użyj innej metody.",
+      "added": "Zapisano: {name}",
+      "defaultSet": "{name} jest teraz Twoją domyślną metodą",
+      "removed": "Usunięto metodę płatności",
+      "promoted": "{name} jest teraz Twoją domyślną metodą.",
+      "errorTitle": "Nie udało się",
+      "errorText": "Nic nie zostało zmienione. Spróbuj ponownie.",
+      "setDefault": "Ustaw jako domyślną",
+      "remove": "Usuń",
+      "removeTitle": "Usunąć tę metodę płatności?",
+      "removeText": "{name} zostanie usunięta z konta. Już opłacone rezerwacje się nie zmienią.",
+      "removeTextDefault": "{name} to Twoja domyślna metoda płatności. Jeśli ją usuniesz, domyślną stanie się kolejna zapisana metoda. Już opłacone rezerwacje się nie zmienią.",
+      "expiredHint": "Ta karta wygasła i nie można jej użyć. Usuń ją lub dodaj nową kartę.",
+      "soonHint": "Ta karta wkrótce wygaśnie. Dodaj nową kartę, gdy ją otrzymasz.",
+      "emptyTitle": "Brak zapisanych metod płatności",
+      "emptyText": "Zapisz kartę lub konto bankowe tutaj albo przy płatności i opłać kolejną rezerwację jednym kliknięciem.",
+      "securityTitle": "Jak chronimy Twoje dane płatnicze",
+      "securityText": "Dane karty i konta przechowuje nasz operator płatności, nie Dire Transport. Widzimy tylko rodzaj, cztery ostatnie cyfry i datę ważności. Twój bank nadal może prosić o potwierdzenie niektórych płatności.",
+      "plainCard": "{brand} z końcówką {last4}",
+      "plainSepa": "Konto bankowe z końcówką {last4}",
+      "plainPaypal": "Konto PayPal",
+      "types": {
+        "card": "Karta kredytowa lub debetowa",
+        "cardHint": "Płać kartą jednym kliknięciem",
+        "sepa": "Polecenie zapłaty SEPA",
+        "sepaHint": "Płać z konta bankowego (IBAN)"
+      }
+    },
+    "profile": {
+      "title": "Profil",
+      "intro": "Dane kontaktowe, preferencje komunikacji i bezpieczeństwo logowania.",
+      "contact": "Dane kontaktowe",
+      "name": "Imię i nazwisko",
+      "phone": "Telefon",
+      "email": "E-mail",
+      "emailNote": "Aby zmienić adres e-mail, skontaktuj się z pomocą.",
+      "save": "Zapisz zmiany",
+      "communication": "Komunikacja",
+      "communicationIntro": "Wybierz, jakie e-maile chcesz otrzymywać.",
+      "updates": "Powiadomienia o przesyłkach",
+      "updatesHint": "Potwierdzenia rezerwacji i informacje o doręczeniu wysyłamy zawsze.",
+      "marketing": "Nowości i oferty",
+      "password": "Hasło",
+      "currentPassword": "Obecne hasło",
+      "newPassword": "Nowe hasło",
+      "changePassword": "Zmień hasło",
+      "security": "Bezpieczeństwo logowania",
+      "securityNote": "Klucze dostępu i weryfikacja dwuetapowa zwiększają bezpieczeństwo konta.",
+      "addPasskey": "Dodaj klucz dostępu",
+      "enable2fa": "Włącz weryfikację dwuetapową",
+      "messages": {
+        "profileSaved": "Profil zapisany",
+        "passwordChanged": "Hasło zmienione",
+        "currentWrong": "Obecne hasło jest nieprawidłowe.",
+        "subscribed": "Będziesz otrzymywać nowości i oferty.",
+        "unsubscribed": "Nie będziesz już otrzymywać nowości i ofert.",
+        "backend": "Konto demonstracyjne: zmiany nie są zapisywane."
+      }
+    },
+    "privacy": {
+      "title": "Prywatność i dane",
+      "intro": "Pobierz kopię swoich danych lub usuń konto.",
+      "exportTitle": "Pobierz swoje dane",
+      "exportText": "Przygotujemy plik z danymi konta i przesyłkami i wyślemy e-mailem link do pobrania.",
+      "exportButton": "Poproś o eksport danych",
+      "exportRequested": "Eksport zlecony. Powiadomimy Cię e-mailem.",
+      "deleteTitle": "Usuń konto",
+      "deleteText": "Twoje konto i zapisane dane zostaną usunięte. Faktury przechowujemy osobno przez okres wymagany prawem (8 lat w Niemczech).",
+      "deleteButton": "Usuń konto",
+      "confirmTitle": "Usunąć konto?",
+      "confirmText": "Tej operacji nie można cofnąć. Zostaniesz wylogowany i stracisz dostęp do przesyłek i zapisanych adresów.",
+      "confirmButton": "Tak, usuń moje konto",
+      "cancel": "Anuluj",
+      "deleteRequested": "Zlecono usunięcie Twojego konta."
+    },
+    "business": {
+      "title": "Konto firmowe",
+      "intro": "Dane firmy, numer VAT UE, członkowie zespołu i fakturowanie miesięczne.",
+      "comingWithBackend": "Ustawienia firmy",
+      "scope": "Tutaj zarządzasz danymi firmy i numerem VAT UE, zapraszasz współpracowników i wybierasz adres e-mail do faktur."
+    },
+    "help": "Pomoc",
+    "search": {
+      "label": "Szukaj przesyłek",
+      "placeholder": "Szukaj po numerze, nazwisku lub mieście"
+    },
+    "accountType": {
+      "private": "Konto prywatne",
+      "business": "Konto firmowe"
+    }
+  },
+  "Payments": {
+    "paypal": "PayPal ({email})",
+    "sepa": "Polecenie zapłaty SEPA",
+    "endingIn": "z końcówką",
+    "expires": "Ważna do {date}",
+    "expired": "Wygasła {date}",
+    "default": "Domyślna",
+    "expiresSoon": "Wkrótce wygasa",
+    "expiredBadge": "Wygasła"
+  },
+  "Admin": {
+    "badge": "Admin",
+    "demoBanner": "Dane demonstracyjne panelu: zmiany nie są zapisywane.",
+    "nav": {
+      "label": "Admin navigation",
+      "dashboard": "Dashboard",
+      "orders": "Orders",
+      "customers": "Customers",
+      "pricing": "Pricing",
+      "invoices": "Invoices",
+      "content": "Content",
+      "reports": "Reports",
+      "users": "Users & roles",
+      "settings": "Settings",
+      "audit": "Audit log",
+      "groupOps": "Operacje",
+      "groupBusiness": "Biznes",
+      "groupSystem": "System",
+      "badgeIssues": "{count} z problemem z doręczeniem"
+    },
+    "common": {
+      "saved": "Changes saved",
+      "cancel": "Cancel",
+      "exportLabel": "pobierz eksport demonstracyjny"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "intro": "Today's operations at a glance.",
+      "orders": "Orders",
+      "revenue": "Revenue",
+      "demoHint": "Demo data",
+      "inTransit": "In transit",
+      "issues": "Delivery problems",
+      "recent": "Latest orders",
+      "allOrders": "All orders",
+      "topRoutes": "Top routes",
+      "reports": "Raporty",
+      "pricing": "Edytuj ceny",
+      "attention": "Wymaga uwagi",
+      "attentionCount": "{count, plural, =0 {Brak problemów z doręczeniem} one {# problem z doręczeniem} few {# problemy z doręczeniem} other {# problemów z doręczeniem}}",
+      "noIssues": "Obecnie brak problemów z doręczeniem.",
+      "vsLastMonth": "vs poprzedni miesiąc",
+      "period": "Okres",
+      "ordersMonth": "Zamówienia w tym miesiącu",
+      "revenueMonth": "Przychód w tym miesiącu",
+      "activeOrders": "{count, plural, one {Z # aktywnego zamówienia} few {Z # aktywnych zamówień} many {Z # aktywnych zamówień} other {Z # aktywnych zamówień}}",
+      "issuesHint": "Wymagają działania",
+      "chartTitle": "Przychód tygodniowo",
+      "chartMeta": "Ostatnie 8 tygodni, wszystkie zamówienia",
+      "seriesRevenue": "Przychód",
+      "ordersCount": "{count, plural, one {# zamówienie} few {# zamówienia} many {# zamówień} other {# zamówienia}}",
+      "recentMeta": "Najnowsze rezerwacje",
+      "splitTitle": "Przychód wg usługi",
+      "splitMeta": "Wszystkie zamówienia",
+      "total": "Razem",
+      "service": {
+        "standard": "Standard",
+        "express": "Ekspres"
+      }
+    },
+    "orders": {
+      "title": "Orders",
+      "intro": "Search, filter and manage all bookings.",
+      "searchPlaceholder": "Number, customer, recipient or city"
+    },
+    "order": {
+      "back": "All orders",
+      "overview": "Overview",
+      "customer": "Customer",
+      "route": "Route",
+      "recipient": "Recipient",
+      "booked": "Booked on",
+      "total": "Total",
+      "updateStatus": "Update status",
+      "status": "Status",
+      "note": "Internal note",
+      "noteHint": "Visible to staff only. Saved in the audit log.",
+      "saveStatus": "Save status",
+      "statusSaved": "Status updated",
+      "actions": "Order actions",
+      "cancel": "Cancel order",
+      "cancelTitle": "Cancel this order?",
+      "cancelText": "Klient zostanie powiadomiony, a odbiór anulowany. Anulowanie jest bezpłatne do dnia przed odbiorem; później obowiązuje pełna cena.",
+      "cancelled": "Order cancelled",
+      "refund": "Refund",
+      "refundTitle": "Refund this order?",
+      "refundText": "The full amount is refunded via the payment provider and a credit note is issued.",
+      "refunded": "Refund started"
+    },
+    "customers": {
+      "title": "Customers",
+      "intro": "Private and business customers.",
+      "type": {
+        "private": "Private",
+        "business": "Business"
+      },
+      "orders": "{count, plural, =0 {No orders} one {# order} other {# orders}}",
+      "blocked": "Blocked",
+      "back": "All customers",
+      "since": "Customer since {date}",
+      "actions": "Customer actions",
+      "block": "Block customer",
+      "unblock": "Unblock customer",
+      "blockTitle": "Change block status?",
+      "blockText": "Blocked customers can't log in or place new bookings.",
+      "blockDone": "Block status updated",
+      "export": "Export data (GDPR)",
+      "exportTitle": "Export this customer's data?",
+      "exportText": "A file with all personal data is prepared for the customer's data request.",
+      "exportDone": "Export started",
+      "delete": "Delete customer",
+      "deleteTitle": "Delete this customer?",
+      "deleteText": "Personal data is deleted. Invoices are kept for the legal retention period.",
+      "deleteDone": "Deletion started"
+    },
+    "pricing": {
+      "title": "Pricing",
+      "intro": "Weight brackets, surcharges, VAT and promo codes. Prices on the site always come from these tables.",
+      "liveNote": "Changes go live on the website immediately once the backend is connected.",
+      "tabsLabel": "Pricing sections",
+      "tabs": {
+        "weights": "Weight brackets",
+        "surcharges": "Surcharges",
+        "vat": "VAT",
+        "promo": "Promo codes"
+      },
+      "weightsIntro": "Base price (incl. VAT) for each weight bracket. Brackets must increase in weight.",
+      "maxKg": "Up to (kg)",
+      "basePrice": "Base price (€)",
+      "addBracket": "Add bracket",
+      "save": "Save",
+      "bracketsSaved": "Weight brackets saved",
+      "surchargesSaved": "Surcharges saved",
+      "percentOfBase": "Percentage of the base price",
+      "fixedAmount": "Fixed amount in €",
+      "surcharges": {
+        "express": "Express",
+        "remote": "Remote area",
+        "fuel": "Fuel",
+        "insurance": "Extra insurance",
+        "saturday": "Saturday delivery",
+        "oversize": "Oversize"
+      },
+      "vatCurrent": "Current standard rate: {rate}%",
+      "vatNote": "Ceny zawierają 19% niemiecki VAT. Dla klientów biznesowych z innych krajów UE z ważnym numerem VAT stosuje się odwrotne obciążenie.",
+      "promoEmpty": "No promo codes",
+      "promoText": "Twórz kody z rabatem procentowym lub kwotowym, okresem ważności i limitem użyć.",
+      "errors": {
+        "positive": "Enter a number greater than 0.",
+        "ascending": "Must be higher than the previous bracket."
+      }
+    },
+    "invoices": {
+      "title": "Invoices",
+      "intro": "Issued invoices can't be edited. Corrections are made with credit notes.",
+      "creditNote": "Credit note",
+      "creditTitle": "Create a credit note?",
+      "creditText": "A credit note cancels this invoice in full and gets the next number in the sequence.",
+      "creditDone": "Credit note created"
+    },
+    "content": {
+      "title": "Content",
+      "intro": "Pages, FAQ, blog, route pages, translations and SEO metadata.",
+      "types": {
+        "pages": {
+          "title": "Pages",
+          "text": "Marketing and legal pages."
+        },
+        "faq": {
+          "title": "FAQ",
+          "text": "Questions and answers by category."
+        },
+        "blog": {
+          "title": "Blog & guides",
+          "text": "Articles for long-tail search."
+        },
+        "services": {
+          "title": "Service pages",
+          "text": "One page per service."
+        },
+        "routes": {
+          "title": "Route & country pages",
+          "text": "Generated pages with live prices."
+        },
+        "translations": {
+          "title": "Translations",
+          "text": "Interface texts in every language."
+        },
+        "seo": {
+          "title": "SEO metadata",
+          "text": "Titles, descriptions and share images."
+        }
+      },
+      "cmsNote": "Strony, FAQ i wpisy edytujesz w CMS, osobno dla każdego języka."
+    },
+    "settings": {
+      "title": "Settings",
+      "intro": "Feature switches, app store links and company data.",
+      "switches": "Feature switches",
+      "flags": {
+        "appPromotion": {
+          "label": "App promotion",
+          "description": "Show App Store / Google Play badges. Needs at least one store URL."
+        },
+        "reviews": {
+          "label": "Customer reviews",
+          "description": "Only with a verified review provider."
+        },
+        "stats": {
+          "label": "Statistics",
+          "description": "Only numbers computed from real platform data."
+        },
+        "business": {
+          "label": "Business customers",
+          "description": "Business page, B2B booking fields and business accounts."
+        }
+      },
+      "apps": "App store links",
+      "appStoreUrl": "App Store URL",
+      "playUrl": "Google Play URL",
+      "appsNote": "Badges are hidden while the switch is off or no URL is set.",
+      "save": "Save settings",
+      "errors": {
+        "storeUrlRequired": "Add at least one store URL to turn on app promotion."
+      }
+    },
+    "users": {
+      "title": "Users & roles",
+      "intro": "Staff accounts and their permissions.",
+      "email": "Email",
+      "role": "Role",
+      "invite": "Send invitation",
+      "invited": "Invitation sent to {email}",
+      "lastActive": "Last active {date}",
+      "roles": {
+        "owner": "Owner",
+        "admin": "Admin",
+        "operations": "Operations",
+        "support": "Support",
+        "finance": "Finance"
+      },
+      "errors": {
+        "email": "Enter a valid email address."
+      }
+    },
+    "reports": {
+      "title": "Reports",
+      "intro": "Bookings and revenue over time.",
+      "bookingsPerWeek": "Bookings per week",
+      "week": "Week ending",
+      "bookings": "Bookings",
+      "revenue": "Revenue",
+      "demoNote": "Dane są liczone na podstawie zamówień w systemie."
+    },
+    "audit": {
+      "title": "Audit log",
+      "intro": "Every admin action, newest first."
+    },
+    "panelTitle": "Panel administracyjny",
+    "panelSubtitle": "Zespół Dire Transport",
+    "viewSite": "Zobacz stronę",
+    "logout": "Wyloguj się",
+    "staffMenu": "Menu pracownika",
+    "search": {
+      "label": "Szukaj zamówień",
+      "placeholder": "Szukaj zamówień po numerze, kliencie lub mieście"
+    }
+  },
+  "ServicesPage": {
+    "meta": {
+      "title": "Usługi kurierskie w całej Europie",
+      "description": "Paczki, dokumenty, ekspres, palety i wysyłki firmowe: wybierz usługę i od razu poznaj cenę."
+    },
+    "eyebrow": "Usługi",
+    "title": "Usługi kurierskie dla każdej przesyłki",
+    "intro": "Wybierz, co wysyłasz. Każdą usługę rezerwujesz online z ceną od ręki.",
+    "comparison": "Nie wiesz, którą usługę wybrać? Wpisz trasę i wagę w kalkulatorze, aby porównać standard i ekspres przed zamówieniem.",
+    "included": "W każdej rezerwacji",
+    "includedItems": {
+      "pickup": "Odbiór spod wybranego adresu",
+      "tracking": "Numer przesyłki zaraz po rezerwacji",
+      "price": "Cena końcowa z VAT przed zapłatą",
+      "support": "Pomoc naszego zespołu obsługi"
+    },
+    "limitsTitle": "Limity i czasy dostawy",
+    "limits": "Paczki do 31,5 kg i 120 × 60 × 60 cm; palety do 1000 kg. Standard: 1–2 dni robocze w Niemczech i zwykle 2–5 dni do innych krajów UE; ekspres jest szybszy. Czasy dostawy są orientacyjne, nie gwarantowane.",
+    "packingLink": "Jak zapakować przesyłkę"
+  },
+  "PricingPage": {
+    "meta": {
+      "title": "Ceny",
+      "description": "Przejrzyste ceny przesyłek kurierskich w całej Europie, z VAT. Sprawdź cenę swojej trasy od ręki."
+    },
+    "eyebrow": "Ceny",
+    "title": "Przejrzyste ceny z VAT",
+    "intro": "Cena zależy od trasy, wagi i usługi. Dokładną cenę poznasz w kilka sekund.",
+    "cta": "Sprawdź cenę",
+    "tableTitle": "Usługa standardowa, ceny od",
+    "weight": "Waga",
+    "domestic": "Na terenie Niemiec",
+    "eu": "Niemcy → Francja",
+    "upTo": "do {weight} kg",
+    "vatNote": "Wszystkie ceny zawierają VAT. Dokładna cena zależy od kodów pocztowych i usługi.",
+    "demoNotice": "Ceny od: dokładna cena zależy od kodów pocztowych i pokażemy ją przed płatnością.",
+    "surchargesTitle": "Możliwe dopłaty",
+    "surcharges": "Niektóre przesyłki kosztują więcej: ekspres, odległe rejony i wyspy, dodatkowe ubezpieczenie, doręczenie w sobotę i paczki ponadgabarytowe. Każdą dopłatę pokażemy przed płatnością."
+  },
+  "BusinessPage": {
+    "meta": {
+      "title": "Wysyłki kurierskie dla firm",
+      "description": "Rezerwuj jako firma, otrzymuj e-faktury i zarządzaj przesyłkami całego zespołu."
+    },
+    "eyebrow": "Dla firm",
+    "title": "Wysyłki dla firm",
+    "intro": "Rezerwuj jako firma, dodaj numer VAT UE i otrzymuj faktury, które odczyta Twój program księgowy.",
+    "imageAlt": "Zapakowane paczki gotowe do wysyłki firmowej",
+    "benefitsTitle": "Dla klientów biznesowych",
+    "benefits": {
+      "invoicing": {
+        "title": "Faktura miesięczna",
+        "text": "Jedna zbiorcza faktura miesięcznie zamiast osobnej za każdą przesyłkę."
+      },
+      "einvoice": {
+        "title": "E-faktury",
+        "text": "ZUGFeRD i XRechnung dla Twojego programu księgowego."
+      },
+      "team": {
+        "title": "Dostęp dla zespołu",
+        "text": "Zaproś współpracowników i zobacz wszystkie przesyłki firmy."
+      },
+      "vat": {
+        "title": "Prawidłowy VAT",
+        "text": "Twój numer VAT UE sprawdzamy w unijnym systemie VIES."
+      }
+    },
+    "contactTitle": "Porozmawiajmy",
+    "contactText": "Opowiedz nam o swoich potrzebach wysyłkowych, a odezwiemy się."
+  },
+  "AboutPage": {
+    "meta": {
+      "title": "O nas",
+      "description": "Kim jesteśmy i jak upraszczamy wysyłki kurierskie w Europie."
+    },
+    "eyebrow": "O nas",
+    "title": "Wysyłka kurierska bez komplikacji",
+    "intro": "Rezerwacja online, jasne ceny i śledzenie przesyłek w całej Europie.",
+    "storyTitle": "Nasza historia",
+    "story": "Dire Transport powstało z prostego pomysłu: wysłanie paczki do innego kraju europejskiego powinno być tak proste jak na sąsiednią ulicę. Bez zawiłych cenników, bez obowiązkowego konta i bez niespodzianek przy płatności. Podajesz trasę i wagę, widzisz cenę końcową z VAT i zamawiasz w kilku krokach. Gdy przesyłka jest w drodze, śledzisz ją online od odbioru aż pod drzwi. Czy to koperta, czy paleta – wszystko zamawiasz w ten sam prosty sposób.",
+    "factsTitle": "Dane firmy",
+    "legalName": "Firma",
+    "address": "Adres"
+  },
+  "Contact": {
+    "meta": {
+      "title": "Kontakt i pomoc",
+      "description": "Pomoc w sprawie rezerwacji, przesyłki lub faktury."
+    },
+    "eyebrow": "Pomoc",
+    "title": "Jak możemy pomóc?",
+    "intro": "Napisz do nas, odpowiemy e-mailem.",
+    "formTitle": "Wyślij wiadomość",
+    "quickHelp": "Szybka pomoc",
+    "trackLink": "Śledź przesyłkę",
+    "faqLink": "Najczęstsze pytania",
+    "prohibitedLink": "Czego nie możesz wysłać",
+    "detailsTitle": "Dane kontaktowe",
+    "hours": "Od poniedziałku do piątku, 8:00–18:00 (CET)",
+    "form": {
+      "errorSummary": "Popraw następujące pola:",
+      "name": "Imię i nazwisko",
+      "email": "E-mail",
+      "topic": "Temat",
+      "chooseTopic": "Wybierz temat",
+      "topics": {
+        "booking": "Nowa rezerwacja",
+        "tracking": "Gdzie jest moja przesyłka?",
+        "damage": "Uszkodzenie lub zaginięcie",
+        "invoice": "Faktury i płatności",
+        "business": "Wysyłki firmowe",
+        "other": "Coś innego"
+      },
+      "trackingNumber": "Numer przesyłki",
+      "company": "Firma",
+      "optional": "opcjonalnie",
+      "message": "Twoja wiadomość",
+      "privacyNote": "Twoje dane wykorzystamy wyłącznie do odpowiedzi. Zobacz politykę prywatności.",
+      "submit": "Wyślij wiadomość",
+      "successTitle": "Wiadomość wysłana",
+      "successText": "Dziękujemy. Odpowiemy na adres {email} najszybciej, jak to możliwe.",
+      "errors": {
+        "nameRequired": "Wpisz imię i nazwisko.",
+        "emailInvalid": "Wpisz poprawny adres e-mail, na przykład imie@przyklad.pl.",
+        "topicRequired": "Wybierz temat.",
+        "messageTooShort": "Napisz co najmniej 10 znaków.",
+        "tooLong": "Tekst jest za długi."
+      }
+    }
+  },
+  "FaqPage": {
+    "meta": {
+      "title": "Najczęstsze pytania",
+      "description": "Odpowiedzi dotyczące rezerwacji, cen, dostawy, śledzenia i tego, co możesz wysłać."
+    },
+    "eyebrow": "FAQ",
+    "title": "Najczęstsze pytania",
+    "intro": "Szybkie odpowiedzi o rezerwacji, cenach, dostawie i śledzeniu.",
+    "categoriesLabel": "Kategorie pytań",
+    "categories": {
+      "booking": "Rezerwacja",
+      "prices": "Ceny i płatność",
+      "delivery": "Odbiór i dostawa",
+      "tracking": "Śledzenie",
+      "shipping": "Pakowanie i ubezpieczenie"
+    },
+    "items": {
+      "booking": {
+        "account": {
+          "q": "Czy do rezerwacji potrzebne jest konto?",
+          "a": "Nie. Wystarczy adres e-mail. Automatycznie zakładamy konto, abyś mógł śledzić przesyłkę i pobrać fakturę."
+        },
+        "steps": {
+          "q": "Jak działa rezerwacja?",
+          "a": "Wybierz trasę i wagę, podaj adresy i datę odbioru, a potem zapłać. Trzy kroki."
+        },
+        "change": {
+          "q": "Czy mogę zmienić lub anulować rezerwację?",
+          "a": "Zamówienie możesz bezpłatnie zmienić lub anulować do dnia przed odbiorem, na koncie lub przez wsparcie. Po odbiorze paczki anulowanie nie jest już możliwe."
+        }
+      },
+      "prices": {
+        "price": {
+          "q": "Jak obliczana jest cena?",
+          "a": "Na podstawie trasy, wagi i usługi. Przed zapłatą widzisz cenę końcową z VAT i wszystkimi dopłatami."
+        },
+        "payment": {
+          "q": "Jak mogę zapłacić?",
+          "a": "Możesz zapłacić kartą kredytową lub debetową, PayPal, Apple Pay, Google Pay lub poleceniem zapłaty SEPA. Klienci biznesowi mogą też płacić fakturą miesięczną."
+        },
+        "vat": {
+          "q": "Czy ceny zawierają VAT?",
+          "a": "Tak. Ceny dla klientów prywatnych zawsze zawierają VAT."
+        }
+      },
+      "delivery": {
+        "countries": {
+          "q": "Do jakich krajów dostarczacie?",
+          "a": "Doręczamy w obrębie i pomiędzy wszystkimi 27 krajami UE. Każdy kraj z cenami i informacjami znajdziesz na stronie kierunków."
+        },
+        "pickup": {
+          "q": "Kiedy przesyłka zostanie odebrana?",
+          "a": "W dniu i przedziale czasowym wybranym podczas zamawiania."
+        },
+        "times": {
+          "q": "Ile trwa dostawa?",
+          "a": "W Niemczech standardowa dostawa trwa 1–2 dni robocze. Do innych krajów UE zwykle 2–5 dni w standardzie i 1–3 dni w ekspresie. Liczone od odbioru, bez weekendów i świąt; czasy orientacyjne, nie gwarantowane."
+        }
+      },
+      "tracking": {
+        "tracking": {
+          "q": "Jak śledzić przesyłkę?",
+          "a": "Wpisz numer przesyłki na stronie śledzenia. Możesz śledzić kilka przesyłek naraz."
+        },
+        "notFound": {
+          "q": "Nie mogę znaleźć numeru przesyłki. Co robić?",
+          "a": "Nowe przesyłki pojawiają się po kilku godzinach. Jeśli nadal nie możesz jej znaleźć, skontaktuj się z nami."
+        }
+      },
+      "shipping": {
+        "prohibited": {
+          "q": "Czego nie mogę wysłać?",
+          "a": "Niektórych przedmiotów nie można wysyłać kurierem. Zobacz listę przedmiotów zakazanych."
+        },
+        "packing": {
+          "q": "Jak zapakować przesyłkę?",
+          "a": "Użyj mocnego kartonu, wypełnij puste miejsca i zaklej wszystkie łączenia. Szczegóły w poradniku pakowania."
+        },
+        "insurance": {
+          "q": "Czy moja przesyłka jest ubezpieczona?",
+          "a": "Każda przesyłka jest ubezpieczona do 500 € od utraty i uszkodzenia. Przy zamówieniu możesz dodać ochronę zadeklarowanej wartości do 2500 €."
+        }
+      }
+    },
+    "stillQuestions": "Masz jeszcze pytania?",
+    "contactLink": "Skontaktuj się z pomocą"
+  },
+  "PackingGuide": {
+    "meta": {
+      "title": "Poradnik pakowania",
+      "description": "Jak bezpiecznie pakować paczki do wysyłki kurierskiej."
+    },
+    "eyebrow": "Pomoc",
+    "title": "Poradnik pakowania",
+    "intro": "Dobre opakowanie chroni przesyłkę i zapobiega opóźnieniom.",
+    "tocLabel": "Na tej stronie",
+    "sections": {
+      "box": {
+        "title": "Wybierz odpowiedni karton",
+        "text": "Użyj mocnego, nieuszkodzonego kartonu, nieco większego niż zawartość. Do cięższych rzeczy najlepsze są kartony pięciowarstwowe. Usuń stare etykiety."
+      },
+      "padding": {
+        "title": "Wypełnij puste miejsca",
+        "text": "Owiń każdy przedmiot i wypełnij wszystkie luki, aby nic się nie przesuwało. Delikatnie potrząśnij kartonem: jeśli coś się rusza, dodaj wypełnienia."
+      },
+      "sealing": {
+        "title": "Dobrze zamknij",
+        "text": "Zaklej wszystkie łączenia mocną taśmą, w kształcie litery H na górze i na dole. Nie używaj sznurka ani papieru pakowego na zewnątrz."
+      },
+      "labels": {
+        "title": "Etykiety i dokumenty",
+        "text": "Naklej etykietę na największą płaską ścianę, a stare etykiety i kody kreskowe usuń lub zaklej."
+      },
+      "fragile": {
+        "title": "Przedmioty delikatne",
+        "text": "Owiń każdy delikatny przedmiot osobno, trzymaj go z dala od ścianek i dodaj wypełnienie ze wszystkich stron. Naklejka „ostrożnie” nie zastąpi dobrego opakowania."
+      },
+      "measure": {
+        "title": "Zważ i zmierz",
+        "text": "Zważ zapakowany karton i zmierz długość, szerokość i wysokość w centymetrach. Dokładne dane pozwalają uniknąć dopłat i opóźnień."
+      }
+    }
+  },
+  "ProhibitedPage": {
+    "meta": {
+      "title": "Przedmioty zakazane",
+      "description": "Przedmioty, których nie można wysyłać kurierem, i przedmioty z ograniczeniami."
+    },
+    "eyebrow": "Pomoc",
+    "title": "Przedmioty zakazane i ograniczone",
+    "intro": "Sprawdź tę listę przed rezerwacją.",
+    "tocLabel": "Na tej stronie",
+    "sections": {
+      "prohibited": {
+        "title": "Przedmioty, których nie wysyłamy",
+        "text": "Nie przewozimy towarów niebezpiecznych ani rzeczy, których wysyłka jest zabroniona: materiałów wybuchowych, fajerwerków i amunicji; broni i replik; substancji łatwopalnych, toksycznych lub żrących; narkotyków; gotówki, czeków i metali szlachetnych; żywych zwierząt; podróbek. W razie wątpliwości zapytaj nasze wsparcie przed zamówieniem."
+      },
+      "restricted": {
+        "title": "Przedmioty z ograniczeniami",
+        "text": "Niektóre przedmioty można wysłać tylko pod warunkami lub w specjalnym opakowaniu, np. baterie litowe, perfumy i aerozole, alkohol, leki, żywność łatwo psującą się oraz rzeczy kruche lub cenne. Jeśli Twoja przesyłka je zawiera, skontaktuj się z naszym wsparciem przed zamówieniem."
+      },
+      "countries": {
+        "title": "Zasady dla poszczególnych krajów",
+        "text": "W unii celnej UE zgłoszenie celne nie jest potrzebne. Dla miejsc docelowych poza nią jest wymagane, a obowiązują przepisy importowe kraju docelowego, które mogą być surowsze niż powyższe listy."
+      },
+      "questions": {
+        "title": "Masz wątpliwości?",
+        "text": "Jeśli nie masz pewności, czy przedmiot jest dozwolony, skontaktuj się z nami przed rezerwacją."
+      }
+    }
+  },
+  "InsurancePage": {
+    "meta": {
+      "title": "Ubezpieczenie",
+      "description": "Co jest objęte ochroną, dodatkowe ubezpieczenie i jak zgłosić szkodę."
+    },
+    "eyebrow": "Pomoc",
+    "title": "Ubezpieczenie i odpowiedzialność",
+    "intro": "Co się dzieje, gdy coś pójdzie nie tak.",
+    "tocLabel": "Na tej stronie",
+    "sections": {
+      "covered": {
+        "title": "Co obejmuje ochrona",
+        "text": "Każda przesyłka jest ubezpieczona od utraty i uszkodzenia w transporcie do 500 €, w cenie. Ochrona zaczyna się przy odbiorze i kończy przy doręczeniu."
+      },
+      "extra": {
+        "title": "Dodatkowa ochrona",
+        "text": "Dla cennej zawartości dodaj przy zamówieniu ochronę zadeklarowanej wartości do 2500 €, od 4,90 €. Dokładną cenę zobaczysz przed płatnością. Zachowaj dowód wartości, np. paragon lub fakturę."
+      },
+      "excluded": {
+        "title": "Czego nie obejmuje ochrona",
+        "text": "Ochrona nie obejmuje przedmiotów zakazanych lub ograniczonych wysłanych bez zgody, szkód z powodu niewystarczającego opakowania, gotówki i metali szlachetnych, szkód pośrednich, np. utraconych zysków, ani opóźnień."
+      },
+      "claims": {
+        "title": "Jak zgłosić szkodę",
+        "text": "Jeśli przesyłka dotrze uszkodzona lub nie dotrze, jak najszybciej skontaktuj się z naszym wsparciem, podając numer przesyłki. Zachowaj opakowanie i zawartość oraz zrób zdjęcia uszkodzeń. Przeprowadzimy Cię przez reklamację."
+      }
+    }
+  },
+  "Destinations": {
+    "meta": {
+      "title": "Kierunki",
+      "description": "Wysyłaj paczki do krajów w całej Europie. Sprawdź ceny dla każdego kierunku."
+    },
+    "eyebrow": "Kierunki",
+    "title": "Dokąd dostarczamy",
+    "intro": "Wybierz kierunek, aby zobaczyć ceny, informacje o dostawie i uwagi celne.",
+    "mapNote": "Ilustracja. Lista pokazuje kraje dostępne do rezerwacji.",
+    "listLabel": "Kraje",
+    "countryTitle": "Wyślij paczkę: {country}",
+    "countryDescription": "Ceny kuriera i informacje o dostawie paczek do kraju: {country}. Zarezerwuj online w kilka minut.",
+    "countryIntro": "Ceny, informacje o dostawie i uwagi celne dla paczek do kraju: {country}. Dokładną cenę poznasz w kilka sekund.",
+    "pricesTo": "Ceny {from} → {to}",
+    "weight": "Waga",
+    "standard": "Standard",
+    "express": "Ekspres",
+    "upTo": "do {weight} kg",
+    "vatNote": "Ceny z VAT. Dokładna cena zależy od kodów pocztowych.",
+    "demoNotice": "Ceny od: dokładna cena zależy od kodów pocztowych i pokażemy ją przed płatnością.",
+    "timesTitle": "Czas dostawy",
+    "times": "Standard: zwykle 2–5 dni roboczych. Ekspres: zwykle 1–3 dni robocze. Od odbioru, bez weekendów i świąt; czasy orientacyjne.",
+    "customsTitle": "Cło",
+    "customsEu": "Przesyłki w ramach unii celnej UE nie wymagają zgłoszenia celnego.",
+    "customsNonEu": "Ta trasa opuszcza obszar celny UE, więc potrzebne jest zgłoszenie celne. Dane podasz podczas rezerwacji.",
+    "faqTitle": "Pytania o ten kierunek",
+    "faq": {
+      "priceQ": "Ile kosztuje paczka do kraju: {country}?",
+      "priceA": "To zależy od wagi i usługi. Tabela pokazuje ceny z Niemiec; dokładna cena pojawi się po wpisaniu obu kodów pocztowych.",
+      "customsQ": "Czy potrzebuję dokumentów celnych (kraj: {country})?"
+    },
+    "relatedRoutes": "Inne kierunki",
+    "routeEyebrow": "Trasa",
+    "routeTitle": "Kurier {from} → {to}",
+    "routeDescription": "Przesyłki kurierskie z {from} do {to}: ceny na żywo według wagi, informacje o dostawie i rezerwacja online.",
+    "routeIntro": "Wysyłaj paczki z {from} do {to} z ceną od ręki i rezerwacją online.",
+    "routeCta": "Zarezerwuj tę trasę"
+  },
+  "Blog": {
+    "meta": {
+      "title": "Blog i poradniki",
+      "description": "Poradniki i aktualności o wysyłce paczek w Europie."
+    },
+    "eyebrow": "Blog",
+    "title": "Blog i poradniki",
+    "intro": "Praktyczne poradniki o wysyłce w całej Europie.",
+    "readingTime": "{minutes} min czytania",
+    "guidesTitle": "Poradniki"
+  },
+  "LegalNotice": {
+    "meta": {
+      "title": "Nota prawna",
+      "description": "Informacje o firmie zgodnie z § 5 DDG."
+    },
+    "title": "Nota prawna",
+    "sections": {
+      "provider": {
+        "title": "Usługodawca",
+        "text": "Operatorem Dire Transport jest [CLIENT: legal company name], [CLIENT: company address]."
+      },
+      "contact": {
+        "title": "Kontakt",
+        "text": "Telefon: [CLIENT: phone number] · E-mail: [CLIENT: contact email]"
+      },
+      "register": {
+        "title": "Wpis do rejestru",
+        "text": "Wpisana do rejestru handlowego sądu [CLIENT: register court] pod numerem [CLIENT: register number]. Zarząd: [CLIENT: managing director]."
+      },
+      "vat": {
+        "title": "Numer VAT UE",
+        "text": "Numer VAT UE zgodnie z § 27a UStG: [CLIENT: VAT ID]"
+      },
+      "responsible": {
+        "title": "Odpowiedzialny za treść",
+        "text": "Odpowiedzialny za treść (§ 18 ust. 2 MStV): [CLIENT: name], adres jak wyżej."
+      },
+      "disputes": {
+        "title": "Rozstrzyganie sporów konsumenckich",
+        "text": "Nie jesteśmy gotowi ani zobowiązani do udziału w postępowaniu przed konsumenckim sądem polubownym (§ 36 VSBG). W razie reklamacji skontaktuj się najpierw z naszym wsparciem."
+      },
+      "images": {
+        "title": "Źródła zdjęć",
+        "text": "Zdjęcia i ilustracje na tej stronie powstały dla Dire Transport. Zrzuty ekranu konta klienta pokazują nasze oprogramowanie z danymi demonstracyjnymi."
+      }
+    }
+  },
+  "Privacy": {
+    "meta": {
+      "title": "Polityka prywatności",
+      "description": "Jak przetwarzamy Twoje dane osobowe."
+    },
+    "title": "Polityka prywatności",
+    "sections": {
+      "controller": {
+        "title": "Administrator danych",
+        "text": "Administratorem Twoich danych osobowych jest [CLIENT: legal company name], [CLIENT: company address], e-mail: [CLIENT: privacy email]."
+      },
+      "data": {
+        "title": "Jakie dane przetwarzamy",
+        "text": "Przetwarzamy dane, które nam podajesz (imię i nazwisko, adresy, e-mail, telefon, dane przesyłki, status płatności), oraz dane techniczne potrzebne do bezpiecznego działania strony (adres IP, przeglądarka, czas dostępu). Nie używamy trackerów reklamowych."
+      },
+      "booking": {
+        "title": "Rezerwacje",
+        "text": "Dane zamówienia wykorzystujemy do realizacji przesyłki, wystawienia faktury i informowania o statusie (art. 6 ust. 1 lit. b RODO). Dane nadawcy i odbiorcy przekazujemy przewoźnikowi."
+      },
+      "account": {
+        "title": "Automatyczne zakładanie konta",
+        "text": "Jeśli masz konto klienta, przechowujemy profil, adresy, przesyłki i faktury, abyś miał do nich stały dostęp. W sekcji „Prywatność i dane” możesz pobrać lub usunąć swoje dane."
+      },
+      "contact": {
+        "title": "Formularz kontaktowy",
+        "text": "Gdy się z nami kontaktujesz, używamy Twoich danych wyłącznie do odpowiedzi (art. 6 ust. 1 lit. b i f RODO) i usuwamy je, gdy nie są już potrzebne."
+      },
+      "storage": {
+        "title": "Przechowywanie w przeglądarce",
+        "text": "Używamy tylko plików cookie i pamięci lokalnej niezbędnych do działania strony, np. języka, motywu i sesji logowania. Opcjonalne cookie ustawiamy wyłącznie za zgodą, którą możesz zmienić w „Ustawieniach cookie”."
+      },
+      "processors": {
+        "title": "Podmioty przetwarzające (wszystkie w UE)",
+        "text": "Współpracujemy z podmiotami przetwarzającymi dane w naszym imieniu na podstawie umowy powierzenia: hosting, wysyłka e-maili, płatności i przewoźnicy. Dane pozostają w UE, gdy to możliwe."
+      },
+      "retention": {
+        "title": "Okresy przechowywania",
+        "text": "Przechowujemy dane tylko tak długo, jak to konieczne do powyższych celów. Faktury i dokumenty księgowe przechowujemy przez okresy wymagane przez niemieckie prawo podatkowe i handlowe (do 10 lat)."
+      },
+      "rights": {
+        "title": "Twoje prawa",
+        "text": "Masz prawo dostępu, sprostowania, usunięcia i ograniczenia przetwarzania, przenoszenia danych oraz sprzeciwu. Jeśli przetwarzanie opiera się na zgodzie, możesz ją w każdej chwili wycofać."
+      },
+      "complaints": {
+        "title": "Prawo do skargi",
+        "text": "Możesz złożyć skargę do organu nadzorczego, w szczególności w kraju UE swojego zamieszkania lub miejsca domniemanego naruszenia."
+      }
+    }
+  },
+  "Terms": {
+    "meta": {
+      "title": "Regulamin",
+      "description": "Ogólne warunki usług kurierskich."
+    },
+    "title": "Regulamin",
+    "sections": {
+      "scope": {
+        "title": "Zakres",
+        "text": "Niniejszy regulamin dotyczy wszystkich usług kurierskich i transportowych zamawianych przez Dire Transport u [CLIENT: legal company name], zarówno przez konsumentów, jak i firmy. Odmienne warunki klienta obowiązują tylko za naszą pisemną zgodą."
+      },
+      "contract": {
+        "title": "Zawarcie umowy",
+        "text": "Umowa zostaje zawarta, gdy zakończysz zamówienie przyciskiem „Zamawiam z obowiązkiem zapłaty”, a my potwierdzimy je e-mailem. Przed zamówieniem możesz poprawić dane na każdym etapie."
+      },
+      "prices": {
+        "title": "Ceny i płatność",
+        "text": "Obowiązuje cena pokazana przed płatnością, z VAT i wszystkimi dopłatami. Jeśli rzeczywista waga lub wymiary różnią się od zamówienia, możemy doliczyć różnicę według aktualnego cennika i wcześniej Cię o tym poinformujemy."
+      },
+      "pickup": {
+        "title": "Odbiór i doręczenie",
+        "text": "Przygotuj paczkę zapakowaną, oznaczoną i gotową pod adresem odbioru w ustalonym dniu. Jeśli nie będzie gotowa lub nikogo nie będzie, ponowna próba może być płatna albo zamówienie zostanie anulowane."
+      },
+      "liability": {
+        "title": "Odpowiedzialność",
+        "text": "Odpowiadamy za utratę lub uszkodzenie przesyłki od odbioru do doręczenia do 500 € za przesyłkę lub do wartości ubezpieczonej przy dodatkowym ubezpieczeniu. Odpowiedzialność za winę umyślną, rażące niedbalstwo oraz szkody na życiu i zdrowiu jest nieograniczona."
+      },
+      "law": {
+        "title": "Prawo właściwe",
+        "text": "Obowiązuje prawo niemieckie z wyłączeniem konwencji wiedeńskiej. Dla konsumentów zachowują moc bezwzględnie obowiązujące przepisy kraju zamieszkania. Dla firm sądem właściwym jest sąd naszej siedziby."
+      }
+    }
+  },
+  "AccessibilityStatement": {
+    "meta": {
+      "title": "Deklaracja dostępności",
+      "description": "Jak dostępna jest ta strona i jak przekazać nam uwagi."
+    },
+    "title": "Deklaracja dostępności",
+    "sections": {
+      "status": {
+        "title": "Stan zgodności",
+        "text": "Zaprojektowaliśmy i przetestowaliśmy tę stronę zgodnie z WCAG 2.2 na poziomie AA, w tym obsługę klawiaturą, czytniki ekranu, powiększenie do 400% i ograniczenie ruchu. Niezależny audyt jeszcze się nie odbył; jego wynik opublikujemy tutaj."
+      },
+      "limitations": {
+        "title": "Znane ograniczenia",
+        "text": "Niektóre pomarańczowe przyciski, linki i drobny pomarańczowy tekst mają kontrast poniżej wymogu WCAG 2.2 AA dla tekstu normalnej wielkości (4,5:1). Analizujemy to razem z kolorami marki."
+      },
+      "feedback": {
+        "title": "Uwagi i kontakt",
+        "text": "Jeśli coś na tej stronie nie działa, napisz do nas przez formularz kontaktowy, opisując stronę i problem. Odpowiemy e-mailem."
+      },
+      "enforcement": {
+        "title": "Procedura egzekwowania",
+        "text": "Jeśli nie jesteś zadowolony z naszej odpowiedzi, możesz zwrócić się do organu nadzoru rynku krajów związkowych ds. dostępności produktów i usług (MLBF) w Magdeburgu."
+      }
+    }
+  },
+  "Cancellation": {
+    "meta": {
+      "title": "Prawo odstąpienia",
+      "description": "Twoje prawo odstąpienia od umowy jako konsumenta."
+    },
+    "title": "Prawo odstąpienia",
+    "sections": {
+      "right": {
+        "title": "Prawo odstąpienia",
+        "text": "Jako konsument możesz odstąpić od umowy w ciągu 14 dni bez podania przyczyny. Termin biegnie od dnia zawarcia umowy. Aby skorzystać z prawa, poinformuj nas ([CLIENT: legal company name], [CLIENT: company address], e-mail: [CLIENT: contact email]) jednoznacznym oświadczeniem, np. e-mailem lub formularzem poniżej."
+      },
+      "consequences": {
+        "title": "Skutki odstąpienia",
+        "text": "W razie odstąpienia zwrócimy wszystkie otrzymane płatności niezwłocznie, najpóźniej w ciągu 14 dni od otrzymania oświadczenia, tą samą metodą płatności. Nie pobieramy za to opłat."
+      },
+      "earlyStart": {
+        "title": "Wcześniejsze rozpoczęcie usługi",
+        "text": "Jeśli zażądałeś rozpoczęcia usługi przed upływem terminu, przy odstąpieniu zapłacisz proporcjonalnie za część już wykonaną. Prawo odstąpienia wygasa, gdy na Twoje wyraźne żądanie w pełni wykonamy usługę."
+      },
+      "modelForm": {
+        "title": "Wzór formularza odstąpienia",
+        "text": "Wzór formularza odstąpienia: Do [CLIENT: legal company name], [CLIENT: company address], [CLIENT: contact email]. Niniejszym odstępuję od umowy o świadczenie następującej usługi: … Data zamówienia: … Imię i nazwisko: … Adres: … Data: … (Podpis tylko w wersji papierowej.)"
+      }
+    }
+  },
+  "CookieSettings": {
+    "meta": {
+      "title": "Ustawienia cookies",
+      "description": "Jakie dane ta strona zapisuje w Twojej przeglądarce."
+    },
+    "title": "Ustawienia cookies",
+    "sections": {
+      "summary": {
+        "title": "Podsumowanie",
+        "text": "This website sets no cookies and uses no tracking or analytics. It only stores what is strictly necessary for the functions you use, directly in your browser."
+      },
+      "storage": {
+        "title": "Co zapisujemy",
+        "text": "The table above lists every item. Nothing is sent to third parties."
+      },
+      "consent": {
+        "title": "Zgoda",
+        "text": "Because only strictly necessary storage is used, no consent is required. If that changes, you'll be asked first and can reject as easily as accept."
+      }
+    },
+    "tableTitle": "Browser storage used by this website",
+    "columns": {
+      "name": "Name",
+      "type": "Type",
+      "purpose": "Purpose"
+    },
+    "purposes": {
+      "booking": "Keeps your booking details while you book (deleted when you close the tab).",
+      "confirmation": "Shows your booking confirmation (deleted when you close the tab).",
+      "theme": "Remembers the light/dark theme you chose."
+    }
+  },
+  "Legal": {
+    "lastUpdated": "Ostatnia aktualizacja: {date}",
+    "lawyerNotice": "Wersja robocza: ta strona jest weryfikowana przez naszego doradcę prawnego.",
+    "toc": "Spis treści",
+    "withdrawal": {
+      "title": "Withdraw online",
+      "intro": "Use this form to withdraw from your contract. We'll confirm receipt by email.",
+      "name": "Full name",
+      "email": "Email",
+      "address": "Address",
+      "order": "Booking or tracking number",
+      "orderHint": "You'll find it in your confirmation email.",
+      "orderedOn": "Booked on",
+      "statement": "I hereby withdraw from the contract I concluded for the service named above.",
+      "submit": "Send withdrawal",
+      "successTitle": "Withdrawal received",
+      "successText": "We've received your withdrawal and will confirm it to {email}.",
+      "errors": {
+        "nameRequired": "Enter your name.",
+        "emailInvalid": "Enter a valid email address, for example name@example.com.",
+        "addressRequired": "Enter your address.",
+        "orderRequired": "Enter the booking or tracking number.",
+        "dateRequired": "Choose the booking date."
+      }
+    }
+  },
+  "Newsletter": {
+    "home": "Back to the homepage",
+    "confirmed": {
+      "title": "Subscription confirmed",
+      "text": "Thank you. You'll now receive our news and offers. You can unsubscribe at any time."
+    },
+    "unsubscribed": {
+      "title": "You're unsubscribed",
+      "text": "You won't receive any more news or offers from us."
+    },
+    "expired": {
+      "title": "This link has expired",
+      "text": "The link is invalid or has expired. Please request a new one."
+    }
+  },
+  "Dashboard": {
+    "tracker": {
+      "title": "Śledzenie przesyłki",
+      "meta": "Aktualny status aktywnej przesyłki",
+      "number": "Numer przesyłki",
+      "details": "Zobacz szczegóły przesyłki",
+      "from": "Skąd",
+      "to": "Dokąd",
+      "steps": "Postęp przesyłki",
+      "stepDone": "zakończono",
+      "stepCurrent": "bieżący etap",
+      "stepUpcoming": "jeszcze nie osiągnięto"
+    }
+  },
+  "TabStats": {
+    "vsLastMonth": "vs poprzedni miesiąc",
+    "shipments": {
+      "total": "Wszystkie przesyłki",
+      "totalSub": "Zamówione na tym koncie",
+      "active": "W drodze",
+      "activeSub": "Zamówione, odebrane lub w transporcie",
+      "delivered": "Doręczone",
+      "deliveredSub": "{percent} wszystkich przesyłek",
+      "problems": "Wymagają uwagi",
+      "problemsSub": "{count, plural, =0 {Brak problemów z doręczeniem} one {# problem z doręczeniem} few {# problemy z doręczeniem} many {# problemów z doręczeniem} other {# problemu z doręczeniem}}"
+    },
+    "invoices": {
+      "month": "Zafakturowano w tym miesiącu",
+      "open": "Kwota do zapłaty",
+      "openSub": "{count, plural, =0 {Nic do zapłaty} one {# faktura do zapłaty} few {# faktury do zapłaty} many {# faktur do zapłaty} other {# faktury do zapłaty}}",
+      "paid": "Opłacone faktury",
+      "paidSub": "{amount} łącznie",
+      "average": "Średnia faktura",
+      "averageSub": "{count, plural, one {Z # faktury} other {Z # faktur}}"
+    },
+    "addresses": {
+      "recipients": "Odbiorcy",
+      "recipientsSub": "Osoby, do których wysyłałeś",
+      "countries": "Kraje docelowe",
+      "countriesSub": "Kraje, do których wysyłałeś",
+      "top": "Najczęstszy cel",
+      "topSub": "{count, plural, one {# przesyłka} few {# przesyłki} many {# przesyłek} other {# przesyłki}}",
+      "origins": "Miasta odbioru",
+      "originsSub": "Skąd wyruszają Twoje paczki"
+    },
+    "paymentMethods": {
+      "saved": "Zapisane metody",
+      "savedSub": "{count, plural, one {# gotowa do użycia} few {# gotowe do użycia} many {# gotowych do użycia} other {# gotowej do użycia}}",
+      "default": "Domyślna metoda",
+      "defaultSub": "Wybrana od razu przy płatności",
+      "none": "Brak",
+      "attention": "Wymagają uwagi",
+      "attentionSub": "Wygasłe lub wygasające w ciągu 60 dni",
+      "stored": "Numery kart, które przechowujemy",
+      "storedValue": "Żadne",
+      "storedSub": "Przechowuje je nasz operator płatności"
+    },
+    "profile": {
+      "shipments": "Zamówione przesyłki",
+      "spent": "Łącznie wydano",
+      "spentSub": "Wszystkie przesyłki, z VAT",
+      "language": "Język e-maili",
+      "languageSub": "Do potwierdzeń i aktualizacji",
+      "type": "Typ konta",
+      "private": "Prywatne",
+      "business": "Firmowe"
+    },
+    "privacy": {
+      "shipments": "Zapisane przesyłki",
+      "invoices": "Zapisane faktury",
+      "addresses": "Zapisane adresy",
+      "oldest": "Najstarszy wpis",
+      "sub": "Ujęte w eksporcie danych"
+    },
+    "business": {
+      "month": "Przesyłki w tym miesiącu",
+      "spent": "Wydano w tym miesiącu",
+      "express": "Udział ekspresu",
+      "expressSub": "Wszystkich przesyłek"
+    },
+    "orders": {
+      "total": "Wszystkie zamówienia",
+      "totalSub": "W systemie",
+      "active": "Aktywne zamówienia",
+      "delivered": "Wskaźnik doręczeń",
+      "deliveredSub": "{count, plural, one {# zamówienie doręczone} few {# zamówienia doręczone} many {# zamówień doręczonych} other {# zamówienia doręczone}}",
+      "problems": "Problemy"
+    },
+    "customers": {
+      "total": "Klienci",
+      "totalSub": "Z co najmniej jednym zamówieniem",
+      "business": "Klienci biznesowi",
+      "businessSub": "{percent} klientów",
+      "average": "Średnie wydatki",
+      "averageSub": "Na klienta, łącznie",
+      "blocked": "Zablokowani",
+      "blockedSub": "Nie mogą zamawiać"
+    },
+    "pricing": {
+      "brackets": "Przedziały wagowe",
+      "bracketsSub": "Do {kg} kg",
+      "surcharges": "Aktywne dopłaty",
+      "surchargesSub": "Z {count} skonfigurowanych",
+      "vat": "Stawka VAT",
+      "vatSub": "Wliczony w każdą cenę",
+      "base": "Najniższa cena bazowa",
+      "baseSub": "Najmniejszy przedział wagowy"
+    },
+    "content": {
+      "languages": "Języki",
+      "languagesSub": "Strona, e-maile i aplikacja",
+      "services": "Usługi",
+      "servicesSub": "Strony usług",
+      "destinations": "Kierunki",
+      "destinationsSub": "Strony krajów",
+      "types": "Typy treści",
+      "typesSub": "Zarządzane w CMS"
+    },
+    "reports": {
+      "bookings": "Rezerwacje, 8 tygodni",
+      "revenue": "Przychód, 8 tygodni",
+      "weekly": "Rezerwacje tygodniowo",
+      "weeklySub": "Średnia z 8 tygodni",
+      "aov": "Średnia wartość zamówienia",
+      "aovSub": "Z VAT"
+    },
+    "users": {
+      "staff": "Konta pracowników",
+      "staffSub": "Z dostępem do panelu",
+      "roles": "Używane role",
+      "rolesSub": "Z {count} ról",
+      "active": "Aktywni w tym tygodniu",
+      "activeSub": "Zalogowani w ciągu 7 dni",
+      "owners": "Właściciele",
+      "ownersSub": "Pełny dostęp, w tym rozliczenia"
+    },
+    "settings": {
+      "features": "Włączone funkcje",
+      "featuresSub": "Z {count} przełączników"
+    },
+    "audit": {
+      "events": "Zarejestrowane zdarzenia",
+      "eventsSub": "Tylko do odczytu, przechowywane przez backend",
+      "recent": "Ostatnie 24 godziny",
+      "recentSub": "Przed najnowszym zdarzeniem",
+      "actors": "Osoby",
+      "actorsSub": "Pracownicy, którzy wprowadzili zmiany",
+      "top": "Najczęstsza akcja"
+    }
+  },
+  "Placeholders": {
+    "name": "np. Jan Kowalski",
+    "company": "np. Przykład Sp. z o.o.",
+    "label": "np. Biuro, Mama, Magazyn",
+    "street": "np. ul. Prosta 12",
+    "postcode": "np. 00-850",
+    "city": "np. Warszawa",
+    "email": "imie@przyklad.pl",
+    "colleagueEmail": "wspolpracownik@przyklad.pl",
+    "phone": "np. +48 22 123 45 67",
+    "password": "Wpisz hasło",
+    "currentPassword": "Obecne hasło",
+    "newPassword": "Utwórz silne hasło",
+    "confirmPassword": "Powtórz nowe hasło",
+    "code": "6-cyfrowy kod",
+    "trackingNumber": "np. DT1A2B3C4D",
+    "trackingNumbers": "np. DT1A2B3C4D, DT77777777",
+    "weightKg": "np. 2,5",
+    "sizeCm": "np. 40",
+    "contents": "np. 2 książki i sweter",
+    "amount": "np. 50,00",
+    "tariffCode": "np. 4901 10 00",
+    "vatId": "np. PL1234567890",
+    "poReference": "np. ZAM-2026-001",
+    "leitwegId": "np. 04011000-12345-67",
+    "message": "Napisz, jak możemy pomóc…",
+    "fullAddress": "Ulica, kod pocztowy, miasto, kraj",
+    "internalNote": "Dodaj notatkę wewnętrzną dla zespołu…",
+    "appStoreUrl": "https://apps.apple.com/…",
+    "playUrl": "https://play.google.com/…",
+    "price": "0,00"
+  },
+  "Visuals": {
+    "monthlyInvoice": "Faktura miesięczna",
+    "month": "Listopad",
+    "combined": "{count} przesyłki · 1 faktura",
+    "roles": {
+      "owner": "Właściciel",
+      "admin": "Admin",
+      "finance": "Finanse"
+    },
+    "invite": "Zaproś współpracownika",
+    "vatId": "NIP UE",
+    "valid": "Ważny · VIES",
+    "email": "E-mail",
+    "continueGuest": "Kontynuuj jako gość",
+    "price": {
+      "base": "Cena bazowa",
+      "surcharges": "Dopłaty",
+      "vat": "VAT",
+      "total": "Razem"
+    },
+    "steps": {
+      "booked": "Zamówiono",
+      "transit": "W transporcie",
+      "delivered": "Doręczono"
+    }
+  }
+}

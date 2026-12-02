@@ -1,0 +1,2128 @@
+{
+  "Metadata": {
+    "title": "Dire Transport",
+    "description": "Boek koeriersleveringen door heel Europa online. Zie direct de eindprijs incl. btw, boek in een paar stappen en volg elke zending."
+  },
+  "Common": {
+    "skipToContent": "Naar de hoofdinhoud",
+    "language": "Taal",
+    "mainNavigation": "Hoofdnavigatie",
+    "documents": {
+      "preview": "Voorbeeld",
+      "previewName": "Voorbeeld: {name}",
+      "newTab": "(opent in een nieuw tabblad)",
+      "label": "Verzendlabel",
+      "invoice": "Factuur"
+    }
+  },
+  "NotFound": {
+    "title": "Pagina niet gevonden",
+    "description": "De pagina die je zoekt bestaat niet of is verplaatst.",
+    "backHome": "Terug naar de homepage",
+    "popular": "Populaire pagina’s"
+  },
+  "Error": {
+    "title": "Er is iets misgegaan",
+    "description": "Er is een onverwachte fout opgetreden. Probeer het opnieuw.",
+    "retry": "Opnieuw proberen"
+  },
+  "Brand": {
+    "homeLabel": "Dire Transport – home"
+  },
+  "Navigation": {
+    "home": "Home",
+    "services": "Diensten",
+    "allServices": "Alle diensten",
+    "tracking": "Track & trace",
+    "business": "Zakelijk",
+    "support": "Hulp",
+    "about": "Over ons",
+    "login": "Inloggen",
+    "menu": "Menu",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "callUs": "Bel ons",
+    "changeLanguage": "Taal wijzigen",
+    "mobileNavigation": "Mobiele navigatie",
+    "theme": "Thema"
+  },
+  "Services": {
+    "items": {
+      "parcels": {
+        "title": "Pakketten"
+      },
+      "documents": {
+        "title": "Documenten"
+      },
+      "express": {
+        "title": "Express"
+      },
+      "pallets": {
+        "title": "Pallets"
+      },
+      "businessShipping": {
+        "title": "Zakelijke verzending"
+      }
+    }
+  },
+  "Footer": {
+    "tagline": "Koeriersleveringen door heel Europa, online geboekt.",
+    "servicesHeading": "Diensten",
+    "companyHeading": "Bedrijf",
+    "helpHeading": "Hulp",
+    "legalHeading": "Juridisch",
+    "contactHeading": "Contact",
+    "languageHeading": "Taal",
+    "pricing": "Prijzen",
+    "destinations": "Bestemmingen",
+    "blog": "Blog",
+    "contact": "Contact",
+    "faq": "Veelgestelde vragen",
+    "packingGuide": "Verpakkingsgids",
+    "prohibitedItems": "Verboden artikelen",
+    "insurance": "Verzekering",
+    "legalNotice": "Colofon",
+    "privacy": "Privacybeleid",
+    "terms": "Algemene voorwaarden",
+    "cancellationPolicy": "Herroepingsrecht",
+    "accessibility": "Toegankelijkheid",
+    "cookieSettings": "Cookie-instellingen",
+    "copyright": "© {year} {name}",
+    "footerNavigation": "Footernavigatie",
+    "legalNavigation": "Juridische informatie"
+  },
+  "AppBadges": {
+    "appStore": "Download in de App Store",
+    "googlePlay": "Ontdek het op Google Play",
+    "scanToDownload": "Scan om de app te downloaden"
+  },
+  "Feedback": {
+    "loading": "Laden…",
+    "loadingPage": "Pagina wordt geladen…",
+    "notifications": "Meldingen",
+    "close": "Sluiten",
+    "retry": "Opnieuw proberen",
+    "genericError": "Er is iets misgegaan. Probeer het opnieuw.",
+    "offline": "Je lijkt offline te zijn. Controleer je verbinding en probeer het opnieuw."
+  },
+  "Home": {
+    "meta": {
+      "title": "Koeriersdienst door heel Europa: direct een prijs, online boeken",
+      "description": "Krijg direct een prijs voor koerierszendingen door heel Europa en boek in een paar stappen, zonder account. Volg elke zending online."
+    },
+    "hero": {
+      "title": "Koerier door heel Europa, <highlight>prijs in seconden</highlight>",
+      "description": "Vertel ons waar het heen gaat en hoe zwaar het is. Je ziet meteen de eindprijs en boekt in een paar stappen, zonder account.",
+      "secondaryCta": "Bekijk alle prijzen",
+      "imageAlt": "Koeriersbus in een Europese stadsstraat",
+      "trust": {
+        "noAccount": "Geen account nodig",
+        "vat": "Prijzen incl. btw",
+        "payment": "Veilig online betalen"
+      },
+      "badge": "Koeriersbezorging in heel Europa",
+      "trackCta": "Pakket volgen",
+      "chipPrice": "Eindprijs incl. btw",
+      "chipTracking": "Volg elke stap online",
+      "bannerTitle": "Van ophalen tot aan de voordeur",
+      "bannerText": "Boek online, geef je pakket mee en volg elke stap tot het aankomt.",
+      "preview": {
+        "label": "Voorbeeld van de track & trace-weergave",
+        "title": "Track & trace",
+        "example": "Voorbeeld",
+        "idLabel": "Trackingnummer"
+      },
+      "howLink": "Zo werkt het"
+    },
+    "services": {
+      "eyebrow": "Diensten",
+      "title": "Eén eenvoudige boeking",
+      "subtitle": "voor elk soort zending",
+      "description": "Van één envelop tot een hele pallet: kies wat je verstuurt en krijg je prijs.",
+      "carouselLabel": "Onze diensten",
+      "previous": "Vorige diensten",
+      "next": "Volgende diensten",
+      "viewAll": "Alle diensten",
+      "imageAlt": "Zending: {service}"
+    },
+    "about": {
+      "eyebrow": "Over ons",
+      "description": "Wij zijn een koeriersdienst voor particulieren en bedrijven die door heel Europa versturen: een duidelijke prijs vóór u boekt, eenvoudig online boeken en tracking van ophalen tot bezorging.",
+      "imageAlt": "Dire Transport-pakket klaar om op te halen",
+      "features": {
+        "europe": "Bezorging in heel Europa",
+        "price": "Direct een prijs, geen verborgen kosten",
+        "tracking": "Live tracking",
+        "payment": "Veilig betalen"
+      },
+      "statement": "Bij Dire Transport maken we <highlight>koeriersbezorging in heel Europa</highlight> eenvoudig. <muted>Een prijs in seconden, boeken zonder account en elke stap online volgen, van ophalen tot de voordeur.</muted>",
+      "cardTitle": "Van envelop tot pallet",
+      "cardText": "Pakketten, documenten, expreszendingen en pallets, allemaal op dezelfde eenvoudige manier geboekt."
+    },
+    "why": {
+      "eyebrow": "Waarom wij",
+      "title": "Verzenden zonder gedoe",
+      "subtitle": "van de eerste prijs tot de laatste kilometer",
+      "description": "Alles wat je nodig hebt om een pakket te versturen, zonder telefoontjes, papierwerk of verrassingen bij het afrekenen.",
+      "imageAlt": "Koerier laadt pakketten in een bus",
+      "items": {
+        "guest": {
+          "title": "Boek als gast",
+          "text": "Alleen je e-mailadres is nodig. We maken een account voor je aan, zodat je zendingen kunt volgen en facturen kunt downloaden.",
+          "link": "Zo werkt boeken"
+        },
+        "prices": {
+          "title": "Duidelijke eindprijzen",
+          "text": "Je ziet de volledige prijs inclusief btw en alle toeslagen voordat je betaalt.",
+          "link": "Bekijk prijzen"
+        },
+        "tracking": {
+          "title": "Volg elke stap",
+          "text": "Volg je zending online met je trackingnummer en ontvang updates per e-mail.",
+          "link": "Zending volgen"
+        },
+        "business": {
+          "title": "Klaar voor bedrijven",
+          "text": "Boek als bedrijf, voeg je btw-nummer toe en ontvang facturen die je boekhoudsoftware kan lezen.",
+          "link": "Zakelijke verzending"
+        }
+      },
+      "cta": "Prijs berekenen"
+    },
+    "coverage": {
+      "eyebrow": "Dekking",
+      "title": "Bezorging door heel Europa",
+      "description": "Boek koerierszendingen binnen één land of tussen Europese landen in een paar klikken, met de prijs vooraf in beeld.",
+      "countriesHeading": "Landen waar we bezorgen",
+      "countriesPlaceholder": "Alle 27 EU-landen, van Portugal tot Finland.",
+      "viewAll": "Alle bestemmingen"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Vragen en antwoorden",
+      "viewAll": "Alle vragen",
+      "items": {
+        "account": {
+          "q": "Heb ik een account nodig om te boeken?",
+          "a": "Nee. Je hebt alleen een e-mailadres nodig. We maken automatisch een account voor je aan, zodat je je zending kunt volgen en je factuur kunt downloaden, en sturen je een link om een wachtwoord in te stellen."
+        },
+        "price": {
+          "q": "Hoe wordt de prijs berekend?",
+          "a": "De prijs hangt af van de route, het gewicht en de gekozen dienst. Je ziet de eindprijs inclusief btw en toeslagen voordat je betaalt."
+        },
+        "countries": {
+          "q": "Naar welke landen bezorgen jullie?",
+          "a": "We bezorgen binnen en tussen alle 27 EU-landen. Elk land, met prijzen en bezorginformatie, vindt u op onze bestemmingenpagina."
+        },
+        "tracking": {
+          "q": "Hoe volg ik mijn zending?",
+          "a": "Vul je trackingnummer in op de trackingpagina. Je kunt meerdere zendingen tegelijk volgen."
+        },
+        "prohibited": {
+          "q": "Is er iets wat ik niet mag versturen?",
+          "a": "Ja, sommige artikelen mogen niet per koerier worden verstuurd. Bekijk de lijst met verboden artikelen voordat je boekt."
+        }
+      },
+      "description": "Snelle antwoorden over boeken, prijzen en volgen."
+    },
+    "cta": {
+      "title": "Klaar om te verzenden?",
+      "text": "Bekijk je prijs in seconden en boek in een paar stappen.",
+      "button": "Bereken je prijs",
+      "track": "Pakket volgen"
+    },
+    "app": {
+      "eyebrow": "App",
+      "title": "Je zendingen op zak",
+      "text": "Boek, volg en beheer je zendingen met de Dire Transport-app.",
+      "imageAlt": "Dire Transport-app op een telefoon"
+    },
+    "journey": {
+      "eyebrow": "Zo werkt het",
+      "title": "De reis van een pakket door Europa",
+      "intro": "Van de eerste prijs tot aan de voordeur, in vier eenvoudige stappen.",
+      "steps": {
+        "price": {
+          "title": "Bereken je prijs",
+          "text": "Vul vertrekpunt, bestemming en gewicht in en zie meteen je prijs."
+        },
+        "pickup": {
+          "title": "Wij halen het op",
+          "text": "Kies een ophaaldatum die je uitkomt, en wij halen je pakket op bij het adres dat je opgeeft."
+        },
+        "track": {
+          "title": "Volg het live",
+          "text": "Volg je pakket bij elke stap, van ophalen tot bezorgen."
+        },
+        "delivered": {
+          "title": "Bezorgd",
+          "text": "Je pakket komt aan de deur. Zo simpel is het."
+        }
+      },
+      "cta": "Bereken je prijs",
+      "cities": {
+        "berlin": "Berlijn",
+        "brussels": "Brussel",
+        "paris": "Parijs"
+      },
+      "graphics": {
+        "priceTitle": "Uw prijs",
+        "example": "Voorbeeld",
+        "upTo": "Pakket tot {kg} kg",
+        "vat": "incl. btw",
+        "pickupTitle": "Ophalen gepland",
+        "pickupText": "We halen het op aan uw deur.",
+        "deliveredTitle": "Bezorgd",
+        "deliveredText": "Afgegeven aan de voordeur."
+      }
+    },
+    "portal": {
+      "eyebrow": "Klantaccount",
+      "title": "Al uw zendingen, facturen en adressen <highlight>op één plek</highlight>",
+      "description": "Boeken kan zonder account. Met een account blijft alles bij elkaar en is uw volgende boeking zo gedaan.",
+      "benefits": {
+        "tracking": {
+          "title": "Live status van elke zending",
+          "text": "Zie waar elk pakket is, van boeking tot bezorging, zonder trackingnummers in te typen."
+        },
+        "invoices": {
+          "title": "Facturen klaar om te downloaden",
+          "text": "Elke factuur als pdf, en voor zakelijke accounts ook als e-factuur (XML)."
+        },
+        "addresses": {
+          "title": "Sneller boeken met uw adresboek",
+          "text": "Sla afzenders en ontvangers één keer op en vul een boeking in met een paar klikken, of boek een eerdere zending opnieuw."
+        },
+        "spend": {
+          "title": "Uw uitgaven in één oogopslag",
+          "text": "Uitgaven per week, openstaande facturen en bezorgde zendingen, berekend uit uw eigen boekingen."
+        }
+      },
+      "create": "Account aanmaken",
+      "login": "Inloggen",
+      "optional": "Een account is optioneel: u kunt altijd als gast boeken.",
+      "imageAlt": "Het Dire Transport-klantaccount: overzicht met actieve zendingen, bezorgd deze maand, uitgaven per maand, openstaande facturen, een uitgavengrafiek en live tracking van een zending.",
+      "caption": "Screenshot van het klantaccount met demogegevens."
+    }
+  },
+  "BookingWidget": {
+    "label": "Prijs berekenen of zending volgen",
+    "tabs": {
+      "send": "Pakket versturen",
+      "track": "Volgen"
+    },
+    "from": "Van",
+    "to": "Naar",
+    "country": "Land",
+    "postcode": "Postcode",
+    "weight": "Gewicht",
+    "weightUpTo": "tot {weight} kg",
+    "exactWeightNote": "Het exacte gewicht en de afmetingen vul je in de volgende stap in.",
+    "service": "Dienst",
+    "services": {
+      "standard": "Standaard",
+      "express": "Express"
+    },
+    "price": "Jouw prijs",
+    "priceHint": "Kies route en gewicht om je prijs te zien.",
+    "calculating": "Prijs wordt berekend…",
+    "vatIncluded": "incl. btw",
+    "priceError": "We konden op dit moment geen prijs berekenen.",
+    "routeUnavailable": "Deze route is niet te boeken.",
+    "demoNotice": "Voorbeeldprijs: definitieve prijzen worden bij de lancering bevestigd.",
+    "continue": "Verder",
+    "trackLabel": "Trackingnummers",
+    "trackHint": "Vul een of meer nummers in, gescheiden door komma’s of nieuwe regels.",
+    "trackButton": "Volgen",
+    "needHelp": "Hulp nodig?",
+    "errors": {
+      "countryRequired": "Kies een land.",
+      "postcodeRequired": "Vul een postcode in.",
+      "weightRequired": "Kies een gewicht.",
+      "trackRequired": "Vul minstens één trackingnummer in."
+    },
+    "scope": {
+      "legend": "Bezorging",
+      "domestic": "Binnen één land",
+      "international": "Naar een ander land"
+    }
+  },
+  "ServiceDescriptions": {
+    "parcels": "Dozen en pakketten, van deur tot deur opgehaald en bezorgd.",
+    "documents": "Contracten, certificaten en andere belangrijke documenten.",
+    "express": "Voor zendingen die niet kunnen wachten.",
+    "pallets": "Grotere en zwaardere goederen op een pallet.",
+    "businessShipping": "Regelmatig verzenden voor bedrijven, met maandfactuur."
+  },
+  "BookingFlow": {
+    "meta": {
+      "quoteTitle": "Prijs berekenen",
+      "detailsTitle": "Zendinggegevens",
+      "paymentTitle": "Controleren en betalen",
+      "confirmationTitle": "Boeking bevestigd"
+    },
+    "header": {
+      "help": "Hulp",
+      "secure": "Veilig afrekenen"
+    },
+    "progress": {
+      "label": "Voortgang van de boeking",
+      "step": "Stap {current} van {total}",
+      "steps": {
+        "quote": "Prijs",
+        "details": "Gegevens",
+        "payment": "Betalen"
+      },
+      "completed": "voltooid"
+    },
+    "common": {
+      "continue": "Verder",
+      "back": "Terug",
+      "edit": "Wijzigen",
+      "optional": "optioneel",
+      "errorSummary": "Corrigeer het volgende:",
+      "sessionExpiredTitle": "Je boekingssessie is verlopen",
+      "sessionExpiredText": "We konden de gegevens van je boeking niet vinden. Begin opnieuw, het duurt maar een minuut.",
+      "startAgain": "Opnieuw beginnen",
+      "loading": "Je boeking wordt geladen…"
+    },
+    "quote": {
+      "title": "Waar gaat het heen?",
+      "intro": "Kies de route, het gewicht en de dienst. Je ziet meteen je eindprijs.",
+      "from": "Van",
+      "to": "Naar",
+      "country": "Land",
+      "postcode": "Postcode",
+      "postcodeHint": "Bijvoorbeeld {example}",
+      "weight": "Gewicht",
+      "byCategory": "Gewichtsklasse",
+      "exact": "Exact gewicht en afmetingen",
+      "weightUpTo": "tot {weight} kg",
+      "exactWeight": "Gewicht (kg)",
+      "length": "Lengte (cm)",
+      "width": "Breedte (cm)",
+      "height": "Hoogte (cm)",
+      "service": "Dienst",
+      "services": {
+        "standard": {
+          "title": "Standaard",
+          "description": "Onze gewone bezorging."
+        },
+        "express": {
+          "title": "Express",
+          "description": "Snellere bezorging voor spoedzendingen."
+        }
+      },
+      "scope": {
+        "legend": "Bezorging",
+        "domestic": "Binnen één land",
+        "international": "Naar een ander land"
+      },
+      "fromPostcode": "Postcode ophalen",
+      "toPostcode": "Postcode bezorgen"
+    },
+    "summary": {
+      "title": "Je zending",
+      "route": "Route",
+      "weight": "Gewicht",
+      "service": "Dienst",
+      "total": "Totaal",
+      "vatIncluded": "incl. {rate}% btw ({amount})",
+      "lines": {
+        "base": "Verzending",
+        "express": "Express-toeslag",
+        "insurance": "Extra verzekering"
+      },
+      "calculating": "Prijs wordt berekend…",
+      "unavailable": "Voor deze route en dit gewicht is geen prijs beschikbaar.",
+      "demoNotice": "Voorbeeldprijs: definitieve prijzen worden bij de lancering bevestigd.",
+      "withinCountry": "Binnen {country}"
+    },
+    "details": {
+      "title": "Zendinggegevens",
+      "intro": "Vertel ons wie verstuurt, wie ontvangt en wanneer we moeten ophalen.",
+      "sender": "Afzender",
+      "recipient": "Ontvanger",
+      "name": "Volledige naam",
+      "company": "Bedrijf",
+      "street": "Straat en huisnummer",
+      "postcode": "Postcode",
+      "city": "Plaats",
+      "country": "Land",
+      "pickup": "Ophalen",
+      "pickupDate": "Ophaaldatum",
+      "pickupDateHint": "Alleen op werkdagen, behalve feestdagen. Boek vóór 12:00 voor ophalen op dezelfde dag.",
+      "pickupSlot": "Tijdvak",
+      "slot": "{from}–{to}",
+      "contentsHeading": "Inhoud",
+      "contents": "Wat verstuur je?",
+      "contentsHint": "Bijvoorbeeld: boeken, kleding, onderdelen.",
+      "declaredValue": "Waarde van de inhoud (€)",
+      "declaredValueHint": "Voor verzekering en douane.",
+      "extraInsurance": "Extra verzekering toevoegen",
+      "extraInsuranceHint": "Dekt de opgegeven waarde tot € 2.500 tegen verlies en schade, vanaf € 4,90. De exacte prijs ziet u vóór het betalen.",
+      "customs": "Douane",
+      "customsIntro": "Deze zending verlaat het EU-douanegebied, dus we hebben nog een paar gegevens nodig.",
+      "customsReason": "Reden van uitvoer",
+      "customsReasons": {
+        "gift": "Cadeau",
+        "sale": "Verkoop van goederen",
+        "documents": "Documenten",
+        "return": "Retourzending",
+        "other": "Anders"
+      },
+      "tariffCode": "HS-goederencode",
+      "contact": "Je contactgegevens",
+      "email": "E-mail",
+      "emailHint": "Hierheen sturen we je bevestiging en tracking-updates.",
+      "contactPhone": "Telefoon",
+      "phoneHint": "Zodat de koerier je kan bereiken als dat nodig is.",
+      "business": "Zakelijk boeken",
+      "businessHint": "Voeg je bedrijfsgegevens toe aan de factuur.",
+      "companyName": "Bedrijfsnaam",
+      "vatId": "Btw-nummer",
+      "vatIdHint": "Bijvoorbeeld DE123456789. We controleren het via de EU-dienst VIES.",
+      "poReference": "Order- of referentienummer",
+      "leitwegId": "Leitweg-ID",
+      "leitwegIdHint": "Alleen voor Duitse overheidsklanten.",
+      "billing": "Factuuradres",
+      "billingSame": "Factuuradres is hetzelfde als het adres van de afzender"
+    },
+    "payment": {
+      "title": "Controleren en betalen",
+      "intro": "Controleer je boeking en kies daarna hoe je wilt betalen.",
+      "review": "Je boeking",
+      "route": "Route en dienst",
+      "addresses": "Adressen",
+      "pickup": "Ophalen",
+      "contact": "Contact",
+      "account": "Je account",
+      "accountText": "We maken een account aan voor {email}, zodat je je zending kunt volgen en je factuur kunt downloaden. Je ontvangt per e-mail een link om een wachtwoord in te stellen.",
+      "paymentMethod": "Betaling",
+      "expressPay": "Snel betalen",
+      "otherMethods": "Andere betaalmethoden",
+      "methods": {
+        "apple_pay": "Apple Pay",
+        "google_pay": "Google Pay",
+        "paypal": "PayPal",
+        "card": "Creditcard of betaalpas",
+        "sepa": "SEPA-incasso"
+      },
+      "providerNote": "Betalingen worden veilig verwerkt door onze betaalprovider. U kunt betalen met kaart, PayPal, Apple Pay, Google Pay of SEPA-incasso.",
+      "legal": "Voordat je bestelt",
+      "termsNotice": "Door te bestellen ga je akkoord met onze <terms>algemene voorwaarden</terms>. Lees hoe we met je gegevens omgaan in ons <privacy>privacybeleid</privacy>.",
+      "cancellationNotice": "Als consument heeft u een herroepingsrecht van 14 dagen. <link>Herroepingsbeleid</link>",
+      "earlyStart": "Ik verzoek uitdrukkelijk om de dienst vóór het einde van de herroepingstermijn te starten. Ik weet dat ik mijn herroepingsrecht verlies zodra de dienst volledig is uitgevoerd.",
+      "newsletter": "Stuur me nieuws en aanbiedingen per e-mail. Ik kan me altijd afmelden.",
+      "submit": "Bestellen met betalingsverplichting",
+      "submitting": "Je bestelling wordt geplaatst…",
+      "paymentFailedTitle": "Betaling mislukt",
+      "paymentFailedText": "Je betaling is niet gelukt en er is niets afgeschreven. Probeer het opnieuw of kies een andere betaalmethode.",
+      "errorTitle": "We konden je bestelling niet plaatsen",
+      "errorText": "Er ging bij ons iets mis en er is geen betaling afgeschreven. Probeer het opnieuw.",
+      "signedIn": "Boeken met je account",
+      "signedInText": "Je bent ingelogd als {email}. De zending en de factuur verschijnen in je account.",
+      "savedMethods": "Je opgeslagen betaalmethoden",
+      "savedDefault": "Standaard",
+      "savedExpiredHidden": "{count, plural, one {# verlopen kaart is verborgen.} other {# verlopen kaarten zijn verborgen.}}",
+      "manageSaved": "Betaalmethoden beheren",
+      "saveMethod": "Deze betaalmethode opslaan voor volgende boekingen",
+      "saveMethodHint": "Veilig bewaard door onze betaalprovider. Je kunt haar altijd verwijderen in je account.",
+      "provider": {
+        "cardTitle": "Kaartgegevens",
+        "sepaTitle": "Bankrekening voor SEPA-incasso",
+        "demoBadge": "Demo",
+        "cardNumber": "Kaartnummer",
+        "expiry": "Vervaldatum",
+        "expiryPlaceholder": "MM/JJ",
+        "cvc": "Beveiligingscode (CVC)",
+        "cvcHint": "3 of 4 cijfers op de achterkant van je kaart.",
+        "cardName": "Naam op de kaart",
+        "accountHolder": "Rekeninghouder",
+        "iban": "IBAN",
+        "sepaMandate": "[TBD: SEPA-machtigingstekst van de betaalprovider (open vraag 26)]",
+        "cardDemoHint": "Demo: wat je hier invult wordt niet verstuurd of opgeslagen. Testkaart {ok} wordt betaald, {declined} wordt geweigerd. Gebruik een willekeurige toekomstige vervaldatum en CVC.",
+        "sepaDemoHint": "Demo: wat je hier invult wordt niet verstuurd of opgeslagen. Elke geldige IBAN werkt, bijvoorbeeld DE89 3704 0044 0532 0130 00.",
+        "walletNote": "Nadat je ‘Bestellen met betalingsverplichting’ kiest, opent {method} zodat je de betaling kunt bevestigen.",
+        "walletTitle": "Bevestigen met {method}",
+        "walletText": "Demo: op de live site opent hier {method} om de betaling te bevestigen. Bevestig om je demobestelling te plaatsen.",
+        "walletConfirm": "Betaling bevestigen",
+        "walletCancel": "Annuleren"
+      }
+    },
+    "confirmation": {
+      "title": "Boeking bevestigd",
+      "intro": "Bedankt! We hebben je bevestiging naar {email} gestuurd.",
+      "trackingNumber": "Je trackingnummer",
+      "total": "Totaal betaald: {amount}",
+      "copy": "Nummer kopiëren",
+      "copied": "Trackingnummer gekopieerd",
+      "copyFailed": "Kopiëren lukt niet. Selecteer het nummer en kopieer het handmatig.",
+      "trackButton": "Zending volgen",
+      "nextSteps": "Wat gebeurt er nu",
+      "steps": {
+        "label": {
+          "title": "Label voorbereiden",
+          "text": "Download en print het verzendlabel hieronder (het staat ook in je bevestigingsmail) en plak het op de grootste kant van je pakket."
+        },
+        "pickup": {
+          "title": "Houd je pakket klaar",
+          "text": "Verpak het goed en houd het klaar op het ophaaladres binnen je tijdvak."
+        },
+        "track": {
+          "title": "Volg je zending",
+          "text": "Met je trackingnummer zie je elke stap."
+        }
+      },
+      "downloadLabel": "Label downloaden",
+      "downloadInvoice": "Factuur downloaden",
+      "documentsNote": "Uw label en factuur zijn ook als bijlage bij de bevestigingsmail gevoegd.",
+      "account": {
+        "title": "Stel je wachtwoord in",
+        "text": "We hebben een account aangemaakt voor {email}. Gebruik de link in je e-mail om een wachtwoord in te stellen en al je zendingen te zien.",
+        "button": "Naar inloggen"
+      },
+      "bookAnother": "Nog een zending boeken",
+      "noBooking": "Er is geen boeking om te tonen. Misschien is die in een ander tabblad afgerond."
+    },
+    "errors": {
+      "countryRequired": "Kies een land.",
+      "postcodeRequired": "Vul een postcode in.",
+      "postcodeInvalid": "Vul een geldige postcode in, bijvoorbeeld {example}.",
+      "weightRequired": "Kies een gewicht.",
+      "positiveNumber": "Vul een getal groter dan 0 in.",
+      "tooHeavy": "Deze zending is te zwaar om online te boeken. Neem contact met ons op voor een offerte.",
+      "nameRequired": "Vul de volledige naam in.",
+      "streetRequired": "Vul straat en huisnummer in.",
+      "cityRequired": "Vul de plaats in.",
+      "tooLong": "Dit is te lang. Maak het korter.",
+      "dateRequired": "Kies een ophaaldatum.",
+      "slotRequired": "Kies een tijdvak.",
+      "contentsRequired": "Beschrijf wat je verstuurt.",
+      "valueRequired": "Vul de waarde van de inhoud in.",
+      "valueTooHigh": "Neem bij een waarde boven € 100.000 contact met ons op.",
+      "emailInvalid": "Vul een geldig e-mailadres in, bijvoorbeeld naam@voorbeeld.nl.",
+      "phoneRequired": "Vul een telefoonnummer in.",
+      "companyRequired": "Vul de bedrijfsnaam in.",
+      "vatIdInvalid": "Vul het btw-nummer in met landcode, bijvoorbeeld DE123456789.",
+      "customsReasonRequired": "Kies een reden van uitvoer.",
+      "paymentMethodRequired": "Kies een betaalmethode.",
+      "earlyStartRequired": "Bevestig dit om je bestelling te plaatsen.",
+      "cardNumberRequired": "Vul je kaartnummer in.",
+      "cardNumberInvalid": "Controleer je kaartnummer: het is ongeldig.",
+      "expiryRequired": "Vul de vervaldatum in.",
+      "expiryInvalid": "Vul de vervaldatum in als MM/JJ, bijvoorbeeld 08/29.",
+      "expiryPast": "Deze kaart is verlopen. Gebruik een andere kaart.",
+      "cvcRequired": "Vul de beveiligingscode in.",
+      "cvcInvalid": "Vul de beveiligingscode van 3 of 4 cijfers in.",
+      "ibanRequired": "Vul je IBAN in.",
+      "ibanInvalid": "Controleer je IBAN: het is ongeldig."
+    }
+  },
+  "Theme": {
+    "label": "Thema",
+    "light": "Licht",
+    "dark": "Donker",
+    "system": "Systeem"
+  },
+  "Tracking": {
+    "meta": {
+      "title": "Volg je zending",
+      "description": "Vul een of meer trackingnummers in om de status en geschiedenis van je zendingen te zien."
+    },
+    "title": "Volg je zending",
+    "intro": "Vul een of meer trackingnummers in om te zien waar je zendingen zijn.",
+    "label": "Trackingnummers",
+    "hint": "Scheid meerdere nummers met komma’s of nieuwe regels (maximaal 10).",
+    "button": "Volgen",
+    "errors": {
+      "required": "Vul minstens één trackingnummer in."
+    },
+    "tooMany": "We tonen de eerste 10 nummers. Volg de andere apart.",
+    "loading": "Trackinggegevens worden geladen…",
+    "resultsTitle": "{count, plural, one {# zending} other {# zendingen}}",
+    "number": "Trackingnummer",
+    "from": "Van",
+    "to": "Naar",
+    "estimated": "Verwachte bezorging",
+    "deliveredOn": "Bezorgd op",
+    "progress": "Voortgang van de bezorging",
+    "done": "klaar",
+    "pending": "nog niet",
+    "history": "Zendinggeschiedenis",
+    "states": {
+      "booked": "Geboekt",
+      "picked_up": "Opgehaald",
+      "in_transit": "Onderweg",
+      "out_for_delivery": "Wordt bezorgd",
+      "delivered": "Bezorgd",
+      "exception": "Probleem met bezorging"
+    },
+    "exceptionTitle": "Er is een probleem met deze bezorging",
+    "exceptionText": "Er is iets misgegaan met deze bezorging. Bekijk de laatste update hierboven voor details. Hulp nodig? Neem contact op met onze klantenservice met uw trackingnummer, dan lossen we het samen op.",
+    "contactSupport": "Contact opnemen",
+    "notFound": {
+      "title": "We konden {number} niet vinden",
+      "text": "Controleer het nummer op typefouten. Nieuwe zendingen kunnen een paar uur nodig hebben om te verschijnen."
+    },
+    "invalid": {
+      "title": "{number} is geen geldig trackingnummer",
+      "text": "Trackingnummers beginnen met twee letters gevolgd door 6 tot 20 letters of cijfers, bijvoorbeeld DT1A2B3C4D."
+    },
+    "empty": {
+      "title": "Vind je zending",
+      "text": "Vul hierboven een trackingnummer in om de status te zien."
+    },
+    "error": {
+      "title": "Tracking is tijdelijk niet beschikbaar",
+      "text": "Probeer het over een paar minuten opnieuw."
+    },
+    "help": {
+      "title": "Waar vind ik mijn trackingnummer?",
+      "text": "Je vindt het in de bevestigingsmail van je boeking en in je account.",
+      "link": "Contact opnemen"
+    },
+    "demoNotice": "Voorbeeldgegevens: live tracking start bij de lancering."
+  },
+  "Auth": {
+    "meta": {
+      "loginTitle": "Inloggen",
+      "checkEmailTitle": "Controleer je e-mail",
+      "verifyTitle": "Verificatie in twee stappen",
+      "registerTitle": "Account aanmaken",
+      "setPasswordTitle": "Stel je wachtwoord in",
+      "resetTitle": "Wachtwoord opnieuw instellen"
+    },
+    "showPassword": "Wachtwoord tonen",
+    "fields": {
+      "email": "E-mail",
+      "password": "Wachtwoord",
+      "name": "Volledige naam",
+      "newPassword": "Nieuw wachtwoord",
+      "confirmPassword": "Herhaal nieuw wachtwoord",
+      "passwordHint": "Minstens 12 tekens. Een wachtwoordmanager of een korte zin werkt goed."
+    },
+    "login": {
+      "title": "Inloggen",
+      "intro": "Volg je zendingen, download facturen en boek sneller.",
+      "forgot": "Wachtwoord vergeten?",
+      "submit": "Inloggen",
+      "or": "of",
+      "magicIntro": "Geen wachtwoord? We mailen je een inloglink.",
+      "magicSubmit": "Mail me een inloglink",
+      "passkey": "Inloggen met een passkey",
+      "passkeyNotice": "Log in met een passkey: vingerafdruk, gezicht of apparaatpincode in plaats van een wachtwoord.",
+      "noAccount": "Nog geen account?",
+      "register": "Maak er een aan"
+    },
+    "checkEmail": {
+      "title": "Controleer je e-mail",
+      "text": "We hebben een inloglink naar {email} gestuurd. De link is beperkt geldig.",
+      "verifyText": "We hebben een link naar {email} gestuurd. Open hem om je e-mailadres te bevestigen.",
+      "yourEmail": "je e-mailadres",
+      "spam": "Niet gevonden? Kijk in je spammap.",
+      "resend": "Link opnieuw sturen",
+      "resendIn": "Opnieuw sturen over {seconds} s",
+      "resent": "We hebben een nieuwe link gestuurd.",
+      "otherEmail": "Ander e-mailadres gebruiken"
+    },
+    "verify": {
+      "title": "Verificatie in twee stappen",
+      "intro": "Vul de 6-cijferige code uit je authenticator-app in.",
+      "code": "Verificatiecode",
+      "submit": "Bevestigen",
+      "lostDevice": "Apparaat kwijt? Gebruik een van de herstelcodes die u bij het instellen hebt bewaard, of neem contact op met onze klantenservice."
+    },
+    "register": {
+      "title": "Account aanmaken",
+      "intro": "Sla adressen op en zie al je zendingen en facturen op één plek.",
+      "newsletter": "Stuur me nieuws en aanbiedingen per e-mail. Ik kan me altijd afmelden.",
+      "terms": "Door een account aan te maken ga je akkoord met onze <terms>algemene voorwaarden</terms> en bevestig je dat je ons <privacy>privacybeleid</privacy> hebt gelezen.",
+      "submit": "Account aanmaken",
+      "haveAccount": "Heb je al een account?",
+      "login": "Inloggen"
+    },
+    "reset": {
+      "title": "Wachtwoord opnieuw instellen",
+      "intro": "Vul je e-mailadres in en we sturen je een link om een nieuw wachtwoord te kiezen.",
+      "submit": "Link versturen",
+      "sent": "Als er een account bestaat voor {email}, ontvang je binnenkort een link om je wachtwoord opnieuw in te stellen.",
+      "backToLogin": "Terug naar inloggen"
+    },
+    "setPassword": {
+      "title": "Stel je wachtwoord in",
+      "intro": "Kies een wachtwoord voor je account. Je kunt ook blijven inloggen met e-maillinks.",
+      "resetTitle": "Kies een nieuw wachtwoord",
+      "resetIntro": "Je nieuwe wachtwoord vervangt het oude.",
+      "submit": "Wachtwoord opslaan",
+      "done": "Wachtwoord opgeslagen",
+      "doneText": "Je kunt nu inloggen met je nieuwe wachtwoord.",
+      "toLogin": "Naar inloggen",
+      "newLink": "Nieuwe link aanvragen"
+    },
+    "errors": {
+      "emailInvalid": "Vul een geldig e-mailadres in, bijvoorbeeld naam@voorbeeld.nl.",
+      "passwordRequired": "Vul je wachtwoord in.",
+      "passwordTooShort": "Gebruik minstens 12 tekens.",
+      "passwordsDontMatch": "De wachtwoorden komen niet overeen.",
+      "nameRequired": "Vul je naam in.",
+      "tooLong": "Dit is te lang.",
+      "invalidCredentials": "E-mail of wachtwoord is onjuist. Probeer het opnieuw of gebruik een inloglink.",
+      "tokenInvalid": "Deze link is ongeldig of verlopen.",
+      "tokenExpired": "Deze link is ongeldig of verlopen.",
+      "codeFormat": "Vul de 6 cijfers uit je app in.",
+      "codeInvalid": "Die code klopt niet. Controleer je app en probeer het opnieuw."
+    },
+    "panel": {
+      "title": "Aan de slag",
+      "intro": "Maak een account aan om sneller te boeken en al je zendingen op één plek te zien.",
+      "welcomeTitle": "Welkom terug",
+      "welcomeIntro": "Log in om te boeken, je zendingen te volgen en facturen te downloaden.",
+      "steps": {
+        "account": "Maak je account aan",
+        "book": "Boek je zending",
+        "track": "Volg hem tot aan de deur"
+      }
+    }
+  },
+  "Portal": {
+    "bookNew": "Koerier boeken",
+    "accountMenu": "Accountmenu",
+    "logout": "Uitloggen",
+    "demoBanner": "Demo-account: de getoonde zendingen en facturen zijn voorbeeldgegevens.",
+    "nav": {
+      "label": "Accountnavigatie",
+      "dashboard": "Overzicht",
+      "shipments": "Zendingen",
+      "invoices": "Facturen",
+      "addresses": "Adresboek",
+      "profile": "Profiel",
+      "privacy": "Privacy & gegevens",
+      "business": "Zakelijk account",
+      "groupMain": "Menu",
+      "groupAccount": "Account",
+      "badgeActive": "{count} actief",
+      "badgeOpen": "{count} open",
+      "paymentMethods": "Betaalmethoden"
+    },
+    "dashboard": {
+      "title": "Overzicht",
+      "greeting": "Hallo {name}",
+      "intro": "Je zendingen, facturen en instellingen op één plek.",
+      "bookNew": "Nieuwe koerier boeken",
+      "active": "{count, plural, =0 {Geen actieve zendingen} one {# actieve zending} other {# actieve zendingen}}",
+      "details": "Details bekijken",
+      "noActive": "Je hebt geen zendingen onderweg.",
+      "openInvoices": "{count, plural, one {# openstaande factuur} other {# openstaande facturen}} ({total})",
+      "viewInvoices": "Facturen bekijken",
+      "recent": "Recente zendingen",
+      "allShipments": "Alle zendingen",
+      "track": "Pakket volgen",
+      "activeMeta": "Onderweg naar de ontvangers",
+      "stats": {
+        "active": {
+          "label": "Actieve zendingen",
+          "sub": "Nu onderweg"
+        },
+        "delivered": {
+          "label": "Bezorgd",
+          "sub": "{count, plural, one {Van # zending} other {Van # zendingen}}",
+          "labelMonth": "Deze maand bezorgd"
+        },
+        "invoices": {
+          "label": "Openstaande facturen",
+          "subOpen": "{count, plural, one {# factuur te betalen} other {# facturen te betalen}}",
+          "subNone": "Niets te betalen"
+        },
+        "addresses": {
+          "label": "Opgeslagen adressen",
+          "sub": "Afzenders en ontvangers"
+        },
+        "spent": {
+          "label": "Uitgegeven deze maand"
+        }
+      },
+      "attention": {
+        "title": "Vraagt je aandacht",
+        "count": "{count, plural, =0 {Geen open punten} one {# open punt} other {# open punten}}",
+        "problem": "Bezorgprobleem: {number}",
+        "pay": "Factuur {number} betalen",
+        "payText": "{amount} · uitgegeven op {date}",
+        "empty": "Alles is bijgewerkt."
+      },
+      "vsLastMonth": "t.o.v. vorige maand",
+      "chart": {
+        "title": "Verzendkosten",
+        "meta": "Per week, laatste 8 weken",
+        "series": "Uitgaven",
+        "shipments": "{count, plural, =0 {Geen zendingen} one {# zending} other {# zendingen}}"
+      }
+    },
+    "shipments": {
+      "title": "Zendingen",
+      "intro": "Al je zendingen. Zoek, filter of boek dezelfde zending opnieuw.",
+      "tableCaption": "Je zendingen",
+      "columns": {
+        "number": "Trackingnummer",
+        "route": "Route",
+        "date": "Geboekt",
+        "status": "Status",
+        "total": "Totaal",
+        "actions": "Acties",
+        "customer": "Klant",
+        "service": "Service"
+      },
+      "bookAgain": "Opnieuw boeken",
+      "search": "Zoeken",
+      "searchPlaceholder": "Nummer, naam of plaats",
+      "status": "Status",
+      "allStatuses": "Alle statussen",
+      "apply": "Toepassen",
+      "count": "{count, plural, =0 {Geen zendingen} one {# zending} other {# zendingen}}",
+      "emptyTitle": "Geen zendingen gevonden",
+      "emptyText": "Probeer een andere zoekopdracht of wis de filters.",
+      "clearFilters": "Filters wissen",
+      "pagination": "Pagina’s",
+      "previous": "Vorige",
+      "next": "Volgende",
+      "pageOf": "Pagina {current} van {total}"
+    },
+    "detail": {
+      "back": "Alle zendingen",
+      "overview": "Overzicht",
+      "route": "Route",
+      "recipient": "Ontvanger",
+      "booked": "Geboekt op",
+      "service": "Dienst",
+      "total": "Totaal",
+      "fullTracking": "Volledige trackinggeschiedenis",
+      "documents": "Documenten",
+      "label": "Label downloaden",
+      "invoice": "Factuur downloaden",
+      "documentsNote": "Label en factuur van deze zending staan ook in uw bevestigingsmail.",
+      "actions": "Acties",
+      "bookAgain": "Opnieuw boeken",
+      "reportProblem": "Probleem melden"
+    },
+    "invoices": {
+      "title": "Facturen",
+      "intro": "Download je facturen. Zakelijke accounts krijgen ook e-facturen (XML).",
+      "downloadsNote": "Elke factuur staat hier klaar zodra de zending is geboekt.",
+      "status": {
+        "paid": "Betaald",
+        "open": "Open"
+      },
+      "emptyTitle": "Nog geen facturen",
+      "emptyText": "Facturen verschijnen hier na je eerste boeking."
+    },
+    "addresses": {
+      "title": "Adresboek",
+      "intro": "Sla afzenders en ontvangers op om sneller te boeken.",
+      "add": "Adres toevoegen",
+      "edit": "Bewerken",
+      "delete": "Verwijderen",
+      "save": "Adres opslaan",
+      "cancel": "Annuleren",
+      "saved": "Adres opgeslagen",
+      "deleted": "Adres verwijderd",
+      "default": "Standaard",
+      "deleteTitle": "Dit adres verwijderen?",
+      "deleteText": "‘{name}’ wordt uit je adresboek verwijderd. Bestaande zendingen veranderen niet.",
+      "emptyTitle": "Geen opgeslagen adressen",
+      "emptyText": "Voeg een adres toe om boekingen sneller in te vullen.",
+      "fields": {
+        "label": "Naam (bijvoorbeeld: Kantoor)",
+        "default": "Gebruiken als standaard afzenderadres"
+      }
+    },
+    "paymentMethods": {
+      "title": "Betaalmethoden",
+      "intro": "Sla een kaart of bankrekening op om boekingen met één klik te betalen.",
+      "add": "Betaalmethode toevoegen",
+      "save": "Betaalmethode opslaan",
+      "saving": "Opslaan…",
+      "cancel": "Annuleren",
+      "typeLegend": "Wat wil je toevoegen?",
+      "providerFormTitle": "Beveiligd formulier van onze betaalprovider",
+      "providerFormText": "Demo: op de live site opent hier het beveiligde formulier van onze betaalprovider. Daar vul je je kaart- of bankgegevens in, die Dire Transport nooit bereiken. Kies Opslaan om een demomethode toe te voegen.",
+      "makeDefault": "Gebruiken als mijn standaardbetaalmethode",
+      "consentNote": "Door op te slaan geef je ons toestemming deze methode te belasten voor boekingen die je plaatst. Je kunt haar altijd verwijderen.",
+      "addErrorTitle": "Deze betaalmethode kon niet worden opgeslagen",
+      "addErrorText": "Er is niets afgeschreven. Probeer het opnieuw of gebruik een andere methode.",
+      "added": "{name} opgeslagen",
+      "defaultSet": "{name} is nu je standaardmethode",
+      "removed": "Betaalmethode verwijderd",
+      "promoted": "{name} is nu je standaardmethode.",
+      "errorTitle": "Dat lukte niet",
+      "errorText": "Er is niets gewijzigd. Probeer het opnieuw.",
+      "setDefault": "Als standaard instellen",
+      "remove": "Verwijderen",
+      "removeTitle": "Deze betaalmethode verwijderen?",
+      "removeText": "{name} wordt uit je account verwijderd. Boekingen die je al hebt betaald veranderen niet.",
+      "removeTextDefault": "{name} is je standaardbetaalmethode. Als je haar verwijdert, wordt je volgende opgeslagen methode de standaard. Boekingen die je al hebt betaald veranderen niet.",
+      "expiredHint": "Deze kaart is verlopen en kan niet worden gebruikt. Verwijder haar of voeg je nieuwe kaart toe.",
+      "soonHint": "Deze kaart verloopt binnenkort. Voeg je nieuwe kaart toe zodra je die hebt.",
+      "emptyTitle": "Geen opgeslagen betaalmethoden",
+      "emptyText": "Sla hier of bij het afrekenen een kaart of bankrekening op en betaal je volgende boeking met één klik.",
+      "securityTitle": "Zo beschermen we je betaalgegevens",
+      "securityText": "Je kaart- en bankgegevens worden bewaard door onze betaalprovider, niet door Dire Transport. Wij zien alleen het type, de laatste vier cijfers en de vervaldatum. Je bank kan je toch vragen sommige betalingen te bevestigen.",
+      "plainCard": "{brand} eindigend op {last4}",
+      "plainSepa": "Bankrekening eindigend op {last4}",
+      "plainPaypal": "PayPal-account",
+      "types": {
+        "card": "Creditcard of betaalpas",
+        "cardHint": "Betaal met je kaart in één klik",
+        "sepa": "SEPA-incasso",
+        "sepaHint": "Betaal vanaf je bankrekening (IBAN)"
+      }
+    },
+    "profile": {
+      "title": "Profiel",
+      "intro": "Je contactgegevens, communicatievoorkeuren en inlogbeveiliging.",
+      "contact": "Contactgegevens",
+      "name": "Volledige naam",
+      "phone": "Telefoon",
+      "email": "E-mail",
+      "emailNote": "Neem contact op met support om je e-mailadres te wijzigen.",
+      "save": "Wijzigingen opslaan",
+      "communication": "Communicatie",
+      "communicationIntro": "Kies welke e-mails je ontvangt.",
+      "updates": "Zendingupdates",
+      "updatesHint": "Boekingsbevestigingen en bezorginformatie worden altijd verstuurd.",
+      "marketing": "Nieuws en aanbiedingen",
+      "password": "Wachtwoord",
+      "currentPassword": "Huidig wachtwoord",
+      "newPassword": "Nieuw wachtwoord",
+      "changePassword": "Wachtwoord wijzigen",
+      "security": "Inlogbeveiliging",
+      "securityNote": "Passkeys en verificatie in twee stappen maken je account veiliger.",
+      "addPasskey": "Passkey toevoegen",
+      "enable2fa": "Verificatie in twee stappen inschakelen",
+      "messages": {
+        "profileSaved": "Profiel opgeslagen",
+        "passwordChanged": "Wachtwoord gewijzigd",
+        "currentWrong": "Je huidige wachtwoord is onjuist.",
+        "subscribed": "Je ontvangt nieuws en aanbiedingen.",
+        "unsubscribed": "Je ontvangt geen nieuws en aanbiedingen meer.",
+        "backend": "Demo-account: wijzigingen worden niet opgeslagen."
+      }
+    },
+    "privacy": {
+      "title": "Privacy & gegevens",
+      "intro": "Download een kopie van je gegevens of verwijder je account.",
+      "exportTitle": "Je gegevens downloaden",
+      "exportText": "We maken een bestand met je accountgegevens en zendingen en mailen je een downloadlink.",
+      "exportButton": "Gegevensexport aanvragen",
+      "exportRequested": "Export aangevraagd. We mailen je zodra die klaar is.",
+      "deleteTitle": "Je account verwijderen",
+      "deleteText": "Je account en opgeslagen gegevens worden verwijderd. Facturen worden apart bewaard gedurende de wettelijke termijn (8 jaar in Duitsland).",
+      "deleteButton": "Account verwijderen",
+      "confirmTitle": "Je account verwijderen?",
+      "confirmText": "Dit kan niet ongedaan worden gemaakt. Je wordt uitgelogd en verliest toegang tot je zendingen en opgeslagen adressen.",
+      "confirmButton": "Ja, verwijder mijn account",
+      "cancel": "Annuleren",
+      "deleteRequested": "De verwijdering van je account is aangevraagd."
+    },
+    "business": {
+      "title": "Zakelijk account",
+      "intro": "Bedrijfsgegevens, btw-nummer, teamleden en maandfacturatie.",
+      "comingWithBackend": "Bedrijfsinstellingen",
+      "scope": "Hier beheert u uw bedrijfsgegevens en btw-nummer, nodigt u collega's uit en kiest u het e-mailadres dat uw facturen ontvangt."
+    },
+    "help": "Hulp",
+    "search": {
+      "label": "Zendingen zoeken",
+      "placeholder": "Zoek op nummer, naam of plaats"
+    },
+    "accountType": {
+      "private": "Privéaccount",
+      "business": "Zakelijk account"
+    }
+  },
+  "Payments": {
+    "paypal": "PayPal ({email})",
+    "sepa": "SEPA-incasso",
+    "endingIn": "eindigend op",
+    "expires": "Geldig t/m {date}",
+    "expired": "Verlopen {date}",
+    "default": "Standaard",
+    "expiresSoon": "Verloopt binnenkort",
+    "expiredBadge": "Verlopen"
+  },
+  "Admin": {
+    "badge": "Admin",
+    "demoBanner": "Demo-beheergegevens: wijzigingen worden niet opgeslagen.",
+    "nav": {
+      "label": "Admin navigation",
+      "dashboard": "Dashboard",
+      "orders": "Orders",
+      "customers": "Customers",
+      "pricing": "Pricing",
+      "invoices": "Invoices",
+      "content": "Content",
+      "reports": "Reports",
+      "users": "Users & roles",
+      "settings": "Settings",
+      "audit": "Audit log",
+      "groupOps": "Operatie",
+      "groupBusiness": "Zakelijk",
+      "groupSystem": "Systeem",
+      "badgeIssues": "{count} met een bezorgprobleem"
+    },
+    "common": {
+      "saved": "Changes saved",
+      "cancel": "Cancel",
+      "exportLabel": "demo-export downloaden"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "intro": "Today's operations at a glance.",
+      "orders": "Orders",
+      "revenue": "Revenue",
+      "demoHint": "Demo data",
+      "inTransit": "In transit",
+      "issues": "Delivery problems",
+      "recent": "Latest orders",
+      "allOrders": "All orders",
+      "topRoutes": "Top routes",
+      "reports": "Rapporten",
+      "pricing": "Prijzen bewerken",
+      "attention": "Vraagt aandacht",
+      "attentionCount": "{count, plural, =0 {Geen bezorgproblemen} one {# bezorgprobleem} other {# bezorgproblemen}}",
+      "noIssues": "Er zijn nu geen bezorgproblemen.",
+      "vsLastMonth": "t.o.v. vorige maand",
+      "period": "Periode",
+      "ordersMonth": "Orders deze maand",
+      "revenueMonth": "Omzet deze maand",
+      "activeOrders": "{count, plural, one {Van # lopende order} other {Van # lopende orders}}",
+      "issuesHint": "Vragen om opvolging",
+      "chartTitle": "Omzet per week",
+      "chartMeta": "Laatste 8 weken, alle orders",
+      "seriesRevenue": "Omzet",
+      "ordersCount": "{count, plural, one {# order} other {# orders}}",
+      "recentMeta": "De nieuwste boekingen",
+      "splitTitle": "Omzet per service",
+      "splitMeta": "Alle orders",
+      "total": "Totaal",
+      "service": {
+        "standard": "Standaard",
+        "express": "Express"
+      }
+    },
+    "orders": {
+      "title": "Orders",
+      "intro": "Search, filter and manage all bookings.",
+      "searchPlaceholder": "Number, customer, recipient or city"
+    },
+    "order": {
+      "back": "All orders",
+      "overview": "Overview",
+      "customer": "Customer",
+      "route": "Route",
+      "recipient": "Recipient",
+      "booked": "Booked on",
+      "total": "Total",
+      "updateStatus": "Update status",
+      "status": "Status",
+      "note": "Internal note",
+      "noteHint": "Visible to staff only. Saved in the audit log.",
+      "saveStatus": "Save status",
+      "statusSaved": "Status updated",
+      "actions": "Order actions",
+      "cancel": "Cancel order",
+      "cancelTitle": "Cancel this order?",
+      "cancelText": "De klant wordt geïnformeerd en het ophalen geannuleerd. Annuleren is gratis tot de dag vóór het ophalen; daarna geldt de volledige prijs.",
+      "cancelled": "Order cancelled",
+      "refund": "Refund",
+      "refundTitle": "Refund this order?",
+      "refundText": "The full amount is refunded via the payment provider and a credit note is issued.",
+      "refunded": "Refund started"
+    },
+    "customers": {
+      "title": "Customers",
+      "intro": "Private and business customers.",
+      "type": {
+        "private": "Private",
+        "business": "Business"
+      },
+      "orders": "{count, plural, =0 {No orders} one {# order} other {# orders}}",
+      "blocked": "Blocked",
+      "back": "All customers",
+      "since": "Customer since {date}",
+      "actions": "Customer actions",
+      "block": "Block customer",
+      "unblock": "Unblock customer",
+      "blockTitle": "Change block status?",
+      "blockText": "Blocked customers can't log in or place new bookings.",
+      "blockDone": "Block status updated",
+      "export": "Export data (GDPR)",
+      "exportTitle": "Export this customer's data?",
+      "exportText": "A file with all personal data is prepared for the customer's data request.",
+      "exportDone": "Export started",
+      "delete": "Delete customer",
+      "deleteTitle": "Delete this customer?",
+      "deleteText": "Personal data is deleted. Invoices are kept for the legal retention period.",
+      "deleteDone": "Deletion started"
+    },
+    "pricing": {
+      "title": "Pricing",
+      "intro": "Weight brackets, surcharges, VAT and promo codes. Prices on the site always come from these tables.",
+      "liveNote": "Changes go live on the website immediately once the backend is connected.",
+      "tabsLabel": "Pricing sections",
+      "tabs": {
+        "weights": "Weight brackets",
+        "surcharges": "Surcharges",
+        "vat": "VAT",
+        "promo": "Promo codes"
+      },
+      "weightsIntro": "Base price (incl. VAT) for each weight bracket. Brackets must increase in weight.",
+      "maxKg": "Up to (kg)",
+      "basePrice": "Base price (€)",
+      "addBracket": "Add bracket",
+      "save": "Save",
+      "bracketsSaved": "Weight brackets saved",
+      "surchargesSaved": "Surcharges saved",
+      "percentOfBase": "Percentage of the base price",
+      "fixedAmount": "Fixed amount in €",
+      "surcharges": {
+        "express": "Express",
+        "remote": "Remote area",
+        "fuel": "Fuel",
+        "insurance": "Extra insurance",
+        "saturday": "Saturday delivery",
+        "oversize": "Oversize"
+      },
+      "vatCurrent": "Current standard rate: {rate}%",
+      "vatNote": "Prijzen zijn inclusief 19% Duitse btw. Voor zakelijke klanten in andere EU-landen met een geldig btw-nummer geldt de verleggingsregeling.",
+      "promoEmpty": "No promo codes",
+      "promoText": "Maak codes met een procentuele of vaste korting, een geldigheidsperiode en een gebruikslimiet.",
+      "errors": {
+        "positive": "Enter a number greater than 0.",
+        "ascending": "Must be higher than the previous bracket."
+      }
+    },
+    "invoices": {
+      "title": "Invoices",
+      "intro": "Issued invoices can't be edited. Corrections are made with credit notes.",
+      "creditNote": "Credit note",
+      "creditTitle": "Create a credit note?",
+      "creditText": "A credit note cancels this invoice in full and gets the next number in the sequence.",
+      "creditDone": "Credit note created"
+    },
+    "content": {
+      "title": "Content",
+      "intro": "Pages, FAQ, blog, route pages, translations and SEO metadata.",
+      "types": {
+        "pages": {
+          "title": "Pages",
+          "text": "Marketing and legal pages."
+        },
+        "faq": {
+          "title": "FAQ",
+          "text": "Questions and answers by category."
+        },
+        "blog": {
+          "title": "Blog & guides",
+          "text": "Articles for long-tail search."
+        },
+        "services": {
+          "title": "Service pages",
+          "text": "One page per service."
+        },
+        "routes": {
+          "title": "Route & country pages",
+          "text": "Generated pages with live prices."
+        },
+        "translations": {
+          "title": "Translations",
+          "text": "Interface texts in every language."
+        },
+        "seo": {
+          "title": "SEO metadata",
+          "text": "Titles, descriptions and share images."
+        }
+      },
+      "cmsNote": "Pagina's, FAQ en blogberichten bewerkt u in het CMS, met één versie per taal."
+    },
+    "settings": {
+      "title": "Settings",
+      "intro": "Feature switches, app store links and company data.",
+      "switches": "Feature switches",
+      "flags": {
+        "appPromotion": {
+          "label": "App promotion",
+          "description": "Show App Store / Google Play badges. Needs at least one store URL."
+        },
+        "reviews": {
+          "label": "Customer reviews",
+          "description": "Only with a verified review provider."
+        },
+        "stats": {
+          "label": "Statistics",
+          "description": "Only numbers computed from real platform data."
+        },
+        "business": {
+          "label": "Business customers",
+          "description": "Business page, B2B booking fields and business accounts."
+        }
+      },
+      "apps": "App store links",
+      "appStoreUrl": "App Store URL",
+      "playUrl": "Google Play URL",
+      "appsNote": "Badges are hidden while the switch is off or no URL is set.",
+      "save": "Save settings",
+      "errors": {
+        "storeUrlRequired": "Add at least one store URL to turn on app promotion."
+      }
+    },
+    "users": {
+      "title": "Users & roles",
+      "intro": "Staff accounts and their permissions.",
+      "email": "Email",
+      "role": "Role",
+      "invite": "Send invitation",
+      "invited": "Invitation sent to {email}",
+      "lastActive": "Last active {date}",
+      "roles": {
+        "owner": "Owner",
+        "admin": "Admin",
+        "operations": "Operations",
+        "support": "Support",
+        "finance": "Finance"
+      },
+      "errors": {
+        "email": "Enter a valid email address."
+      }
+    },
+    "reports": {
+      "title": "Reports",
+      "intro": "Bookings and revenue over time.",
+      "bookingsPerWeek": "Bookings per week",
+      "week": "Week ending",
+      "bookings": "Bookings",
+      "revenue": "Revenue",
+      "demoNote": "De cijfers worden berekend uit de orders in het systeem."
+    },
+    "audit": {
+      "title": "Audit log",
+      "intro": "Every admin action, newest first."
+    },
+    "panelTitle": "Beheer",
+    "panelSubtitle": "Team Dire Transport",
+    "viewSite": "Website bekijken",
+    "logout": "Uitloggen",
+    "staffMenu": "Medewerkersmenu",
+    "search": {
+      "label": "Orders zoeken",
+      "placeholder": "Zoek orders op nummer, klant of plaats"
+    }
+  },
+  "ServicesPage": {
+    "meta": {
+      "title": "Koeriersdiensten door heel Europa",
+      "description": "Pakketten, documenten, express, pallets en zakelijke verzending: kies je dienst en zie direct de prijs."
+    },
+    "eyebrow": "Diensten",
+    "title": "Koeriersdiensten voor elke zending",
+    "intro": "Kies wat je verstuurt. Elke dienst boek je online met direct een prijs.",
+    "comparison": "Twijfelt u welke dienst past? Vul route en gewicht in de prijscalculator in en vergelijk standaard en express voordat u boekt.",
+    "included": "Bij elke boeking inbegrepen",
+    "includedItems": {
+      "pickup": "Ophalen op het adres dat je kiest",
+      "tracking": "Een trackingnummer direct na het boeken",
+      "price": "De eindprijs inclusief btw voordat je betaalt",
+      "support": "Hulp van ons supportteam"
+    },
+    "limitsTitle": "Limieten en levertijden",
+    "limits": "Pakketten tot 31,5 kg en 120 × 60 × 60 cm; pallets tot 1.000 kg. Standaard: 1–2 werkdagen binnen Duitsland en meestal 2–5 werkdagen naar andere EU-landen; express is sneller. Levertijden zijn indicaties, geen garantie.",
+    "packingLink": "Zo verpak je je zending"
+  },
+  "PricingPage": {
+    "meta": {
+      "title": "Prijzen",
+      "description": "Transparante koeriersprijzen door heel Europa, inclusief btw. Zie direct de prijs voor jouw route."
+    },
+    "eyebrow": "Prijzen",
+    "title": "Transparante prijzen, inclusief btw",
+    "intro": "De prijs hangt af van route, gewicht en dienst. Zie je exacte prijs in seconden.",
+    "cta": "Bereken je prijs",
+    "tableTitle": "Standaarddienst, prijzen vanaf",
+    "weight": "Gewicht",
+    "domestic": "Binnen Duitsland",
+    "eu": "Duitsland → Frankrijk",
+    "upTo": "tot {weight} kg",
+    "vatNote": "Alle prijzen zijn inclusief btw. De exacte prijs hangt af van de postcodes en de dienst.",
+    "demoNotice": "Vanafprijzen: uw exacte prijs hangt af van de postcodes en ziet u vóór het betalen.",
+    "surchargesTitle": "Mogelijke toeslagen",
+    "surcharges": "Sommige zendingen kosten extra: express, afgelegen gebieden en eilanden, extra verzekering, zaterdagbezorging en grote pakketten. Elke toeslag ziet u volledig vóór het betalen."
+  },
+  "BusinessPage": {
+    "meta": {
+      "title": "Koeriersverzending voor bedrijven",
+      "description": "Boek als bedrijf, ontvang e-facturen en beheer de zendingen van je hele team."
+    },
+    "eyebrow": "Zakelijk",
+    "title": "Verzenden voor bedrijven",
+    "intro": "Boek als bedrijf, voeg je btw-nummer toe en ontvang facturen die je boekhoudsoftware kan lezen.",
+    "imageAlt": "Ingepakte pakketten klaar voor zakelijke verzending",
+    "benefitsTitle": "Gemaakt voor zakelijke klanten",
+    "benefits": {
+      "invoicing": {
+        "title": "Maandfactuur",
+        "text": "Eén verzamelfactuur per maand in plaats van één per zending."
+      },
+      "einvoice": {
+        "title": "E-facturen",
+        "text": "ZUGFeRD en XRechnung voor je boekhoudsoftware."
+      },
+      "team": {
+        "title": "Teamtoegang",
+        "text": "Nodig collega’s uit en zie alle bedrijfszendingen."
+      },
+      "vat": {
+        "title": "Btw correct geregeld",
+        "text": "Je btw-nummer wordt gecontroleerd via de EU-dienst VIES."
+      }
+    },
+    "contactTitle": "Laten we praten",
+    "contactText": "Vertel ons over je verzendbehoeften, dan nemen we contact op."
+  },
+  "AboutPage": {
+    "meta": {
+      "title": "Over ons",
+      "description": "Wie we zijn en hoe we koeriersverzending in Europa eenvoudig maken."
+    },
+    "eyebrow": "Over ons",
+    "title": "Koeriersverzending zonder gedoe",
+    "intro": "Online boeken, duidelijke prijzen en tracking voor zendingen door heel Europa.",
+    "storyTitle": "Ons verhaal",
+    "story": "Dire Transport begon met een eenvoudig idee: een pakket naar een ander Europees land sturen moet net zo makkelijk zijn als naar de straat verderop. Geen ingewikkelde prijslijsten, geen account nodig en geen verrassingen bij het afrekenen. U vult de route en het gewicht in, ziet de eindprijs incl. btw en boekt in een paar stappen. Zodra uw zending onderweg is, volgt u die online van ophalen tot aan de voordeur. Of het nu een envelop is of een pallet, alles boekt u op dezelfde eenvoudige manier.",
+    "factsTitle": "Bedrijfsgegevens",
+    "legalName": "Bedrijf",
+    "address": "Adres"
+  },
+  "Contact": {
+    "meta": {
+      "title": "Contact en support",
+      "description": "Hulp bij een boeking, een zending of een factuur."
+    },
+    "eyebrow": "Support",
+    "title": "Hoe kunnen we helpen?",
+    "intro": "Stuur ons een bericht, we antwoorden per e-mail.",
+    "formTitle": "Stuur een bericht",
+    "quickHelp": "Snelle hulp",
+    "trackLink": "Zending volgen",
+    "faqLink": "Veelgestelde vragen",
+    "prohibitedLink": "Wat je niet mag versturen",
+    "detailsTitle": "Contactgegevens",
+    "hours": "Maandag t/m vrijdag, 8.00–18.00 uur (CET)",
+    "form": {
+      "errorSummary": "Corrigeer het volgende:",
+      "name": "Volledige naam",
+      "email": "E-mail",
+      "topic": "Onderwerp",
+      "chooseTopic": "Kies een onderwerp",
+      "topics": {
+        "booking": "Een nieuwe boeking",
+        "tracking": "Waar is mijn zending?",
+        "damage": "Schade of verlies",
+        "invoice": "Facturen en betaling",
+        "business": "Zakelijke verzending",
+        "other": "Iets anders"
+      },
+      "trackingNumber": "Trackingnummer",
+      "company": "Bedrijf",
+      "optional": "optioneel",
+      "message": "Je bericht",
+      "privacyNote": "We gebruiken je gegevens alleen om je bericht te beantwoorden. Zie ons privacybeleid.",
+      "submit": "Bericht versturen",
+      "successTitle": "Bericht verstuurd",
+      "successText": "Bedankt. We antwoorden zo snel mogelijk naar {email}.",
+      "errors": {
+        "nameRequired": "Vul je naam in.",
+        "emailInvalid": "Vul een geldig e-mailadres in, bijvoorbeeld naam@voorbeeld.nl.",
+        "topicRequired": "Kies een onderwerp.",
+        "messageTooShort": "Schrijf minstens 10 tekens.",
+        "tooLong": "Dit is te lang."
+      }
+    }
+  },
+  "FaqPage": {
+    "meta": {
+      "title": "Veelgestelde vragen",
+      "description": "Antwoorden over boeken, prijzen, bezorging, tracking en wat je mag versturen."
+    },
+    "eyebrow": "FAQ",
+    "title": "Veelgestelde vragen",
+    "intro": "Snelle antwoorden over boeken, prijzen, bezorging en tracking.",
+    "categoriesLabel": "FAQ-categorieën",
+    "categories": {
+      "booking": "Boeken",
+      "prices": "Prijzen en betaling",
+      "delivery": "Ophalen en bezorgen",
+      "tracking": "Tracking",
+      "shipping": "Verpakking en verzekering"
+    },
+    "items": {
+      "booking": {
+        "account": {
+          "q": "Heb ik een account nodig om te boeken?",
+          "a": "Nee. Je hebt alleen een e-mailadres nodig. We maken automatisch een account aan, zodat je je zending kunt volgen en je factuur kunt downloaden."
+        },
+        "steps": {
+          "q": "Hoe werkt boeken?",
+          "a": "Kies route en gewicht, vul de adressen en ophaaldatum in en betaal. Drie stappen."
+        },
+        "change": {
+          "q": "Kan ik een boeking wijzigen of annuleren?",
+          "a": "U kunt een boeking tot de dag vóór het ophalen gratis wijzigen of annuleren, in uw account of via de klantenservice. Na het ophalen kan de boeking niet meer worden geannuleerd."
+        }
+      },
+      "prices": {
+        "price": {
+          "q": "Hoe wordt de prijs berekend?",
+          "a": "Op basis van route, gewicht en dienst. Je ziet de eindprijs inclusief btw en alle toeslagen voordat je betaalt."
+        },
+        "payment": {
+          "q": "Hoe kan ik betalen?",
+          "a": "U kunt betalen met creditcard of betaalpas, PayPal, Apple Pay, Google Pay of SEPA-incasso. Zakelijke klanten kunnen ook per maandfactuur betalen."
+        },
+        "vat": {
+          "q": "Zijn de prijzen inclusief btw?",
+          "a": "Ja. Prijzen voor particulieren zijn altijd inclusief btw."
+        }
+      },
+      "delivery": {
+        "countries": {
+          "q": "Naar welke landen bezorgen jullie?",
+          "a": "We bezorgen binnen en tussen alle 27 EU-landen. Bekijk elk land, met prijzen en informatie, op onze bestemmingenpagina."
+        },
+        "pickup": {
+          "q": "Wanneer wordt mijn zending opgehaald?",
+          "a": "Op de datum en in het tijdvak dat u bij het boeken kiest."
+        },
+        "times": {
+          "q": "Hoe lang duurt de bezorging?",
+          "a": "Binnen Duitsland duurt standaard 1–2 werkdagen. Naar andere EU-landen meestal 2–5 werkdagen met standaard en 1–3 werkdagen met express. Gerekend vanaf ophalen, zonder weekenden en feestdagen; indicaties, geen garantie."
+        }
+      },
+      "tracking": {
+        "tracking": {
+          "q": "Hoe volg ik mijn zending?",
+          "a": "Vul je trackingnummer in op de trackingpagina. Je kunt meerdere zendingen tegelijk volgen."
+        },
+        "notFound": {
+          "q": "Mijn trackingnummer wordt niet gevonden. Wat nu?",
+          "a": "Nieuwe zendingen verschijnen na een paar uur. Wordt hij dan nog niet gevonden, neem contact op."
+        }
+      },
+      "shipping": {
+        "prohibited": {
+          "q": "Wat mag ik niet versturen?",
+          "a": "Sommige artikelen mogen niet per koerier worden verstuurd. Bekijk onze lijst met verboden artikelen."
+        },
+        "packing": {
+          "q": "Hoe verpak ik mijn zending?",
+          "a": "Gebruik een stevige doos, vul lege ruimte op en sluit alle naden. Onze verpakkingsgids legt het uit."
+        },
+        "insurance": {
+          "q": "Is mijn zending verzekerd?",
+          "a": "Elke zending is tot € 500 verzekerd tegen verlies en schade. Bij het boeken kunt u extra dekking voor de opgegeven waarde tot € 2.500 toevoegen."
+        }
+      }
+    },
+    "stillQuestions": "Nog een vraag?",
+    "contactLink": "Contact opnemen"
+  },
+  "PackingGuide": {
+    "meta": {
+      "title": "Verpakkingsgids",
+      "description": "Zo verpak je pakketten veilig voor koeriersverzending."
+    },
+    "eyebrow": "Hulp",
+    "title": "Verpakkingsgids",
+    "intro": "Goede verpakking beschermt je zending en voorkomt vertraging.",
+    "tocLabel": "Op deze pagina",
+    "sections": {
+      "box": {
+        "title": "Kies de juiste doos",
+        "text": "Gebruik een stevige, onbeschadigde doos die iets groter is dan de inhoud. Voor zware artikelen zijn dubbelgolfdozen het best. Verwijder oude labels."
+      },
+      "padding": {
+        "title": "Vul lege ruimte op",
+        "text": "Wikkel elk artikel in en vul alle ruimtes op zodat niets kan schuiven. Schud de doos licht: hoor je beweging, voeg dan meer vulling toe."
+      },
+      "sealing": {
+        "title": "Goed afsluiten",
+        "text": "Sluit alle naden met sterke verpakkingstape, in H-vorm aan boven- en onderkant. Gebruik geen touw of pakpapier aan de buitenkant."
+      },
+      "labels": {
+        "title": "Labels en documenten",
+        "text": "Plak het label op de grootste platte kant en verwijder of bedek oude labels en barcodes."
+      },
+      "fragile": {
+        "title": "Breekbare artikelen",
+        "text": "Wikkel breekbare artikelen apart in, houd ze weg van de wanden en vul rondom extra op. Een sticker ‘breekbaar’ vervangt geen goede verpakking."
+      },
+      "measure": {
+        "title": "Wegen en meten",
+        "text": "Weeg de ingepakte doos en meet lengte, breedte en hoogte in centimeters. Juiste gegevens voorkomen toeslagen en vertraging."
+      }
+    }
+  },
+  "ProhibitedPage": {
+    "meta": {
+      "title": "Verboden artikelen",
+      "description": "Artikelen die niet per koerier mogen en artikelen met beperkingen."
+    },
+    "eyebrow": "Hulp",
+    "title": "Verboden en beperkte artikelen",
+    "intro": "Bekijk deze lijst voordat je boekt.",
+    "tocLabel": "Op deze pagina",
+    "sections": {
+      "prohibited": {
+        "title": "Artikelen die we niet versturen",
+        "text": "Gevaarlijke goederen en alles wat niet verzonden mag worden, kunnen we niet vervoeren. Denk aan explosieven, vuurwerk en munitie; wapens en replica's; brandbare, giftige of bijtende stoffen; drugs; contant geld, cheques en edelmetalen; levende dieren; en namaakproducten. Twijfelt u? Vraag het onze klantenservice voordat u boekt."
+      },
+      "restricted": {
+        "title": "Artikelen met beperkingen",
+        "text": "Sommige artikelen mogen alleen onder voorwaarden of met extra verpakking worden verzonden, zoals lithiumbatterijen, parfum en spuitbussen, alcohol, medicijnen, bederfelijk voedsel en breekbare of waardevolle spullen. Neem vóór het boeken contact op met onze klantenservice als uw zending zoiets bevat."
+      },
+      "countries": {
+        "title": "Regels per land",
+        "text": "Binnen de douane-unie van de EU is geen douaneaangifte nodig. Voor bestemmingen daarbuiten is een douaneaangifte verplicht en gelden de invoerregels van het land van bestemming, die strenger kunnen zijn dan de lijsten hierboven."
+      },
+      "questions": {
+        "title": "Twijfel je?",
+        "text": "Weet je niet zeker of een artikel is toegestaan? Neem dan contact op voordat je boekt."
+      }
+    }
+  },
+  "InsurancePage": {
+    "meta": {
+      "title": "Verzekering",
+      "description": "Wat gedekt is, extra dekking en hoe je schade meldt."
+    },
+    "eyebrow": "Hulp",
+    "title": "Verzekering en aansprakelijkheid",
+    "intro": "Wat er gebeurt als er iets misgaat.",
+    "tocLabel": "Op deze pagina",
+    "sections": {
+      "covered": {
+        "title": "Wat gedekt is",
+        "text": "Elke zending is tijdens het transport tot € 500 verzekerd tegen verlies en schade, inbegrepen in de prijs. De dekking begint bij het ophalen en eindigt bij de bezorging."
+      },
+      "extra": {
+        "title": "Extra dekking",
+        "text": "Voor waardevolle inhoud voegt u bij het boeken extra dekking toe voor de opgegeven waarde tot € 2.500, vanaf € 4,90. De exacte prijs ziet u vóór het betalen. Bewaar een bewijs van de waarde, zoals een bon of factuur."
+      },
+      "excluded": {
+        "title": "Wat niet gedekt is",
+        "text": "Niet gedekt zijn verboden of beperkte artikelen die zonder toestemming zijn verzonden, schade door onvoldoende verpakking, contant geld en edelmetalen, indirecte schade zoals gederfde winst, en vertragingen."
+      },
+      "claims": {
+        "title": "Schade melden",
+        "text": "Komt uw zending beschadigd of helemaal niet aan? Neem dan zo snel mogelijk contact op met onze klantenservice met uw trackingnummer. Bewaar de verpakking en de inhoud en maak foto's van de schade. Wij begeleiden u bij de claim."
+      }
+    }
+  },
+  "Destinations": {
+    "meta": {
+      "title": "Bestemmingen",
+      "description": "Verstuur pakketten naar landen in heel Europa. Bekijk de prijzen per bestemming."
+    },
+    "eyebrow": "Bestemmingen",
+    "title": "Waar we bezorgen",
+    "intro": "Kies een bestemming voor prijzen, bezorginformatie en douane-informatie.",
+    "mapNote": "Illustratie. De lijst toont de landen die je kunt boeken.",
+    "listLabel": "Landen",
+    "countryTitle": "Pakket versturen naar {country}",
+    "countryDescription": "Koeriersprijzen en bezorginformatie voor pakketten naar {country}. Boek online in een paar minuten.",
+    "countryIntro": "Prijzen, bezorginformatie en douane-informatie voor pakketten naar {country}. Zie je exacte prijs in seconden.",
+    "pricesTo": "Prijzen {from} → {to}",
+    "weight": "Gewicht",
+    "standard": "Standaard",
+    "express": "Express",
+    "upTo": "tot {weight} kg",
+    "vatNote": "Prijzen inclusief btw. De exacte prijs hangt af van de postcodes.",
+    "demoNotice": "Vanafprijzen: uw exacte prijs hangt af van de postcodes en ziet u vóór het betalen.",
+    "timesTitle": "Levertijden",
+    "times": "Standaard: meestal 2–5 werkdagen. Express: meestal 1–3 werkdagen. Vanaf ophalen, zonder weekenden en feestdagen; indicaties, geen garantie.",
+    "customsTitle": "Douane",
+    "customsEu": "Voor zendingen binnen de EU-douane-unie is geen douaneaangifte nodig.",
+    "customsNonEu": "Deze route verlaat het EU-douanegebied, dus een douaneaangifte is nodig. We vragen de gegevens bij het boeken.",
+    "faqTitle": "Vragen over deze bestemming",
+    "faq": {
+      "priceQ": "Wat kost een pakket naar {country}?",
+      "priceA": "Dat hangt af van gewicht en dienst. De tabel toont prijzen vanuit Duitsland; je exacte prijs verschijnt zodra je beide postcodes invult.",
+      "customsQ": "Heb ik douanepapieren nodig voor {country}?"
+    },
+    "relatedRoutes": "Andere bestemmingen",
+    "routeEyebrow": "Route",
+    "routeTitle": "Koerier {from} → {to}",
+    "routeDescription": "Koeriersbezorging van {from} naar {to}: live prijzen per gewicht, bezorginformatie en online boeken.",
+    "routeIntro": "Verstuur pakketten van {from} naar {to} met direct een prijs en online boeken.",
+    "routeCta": "Deze route boeken"
+  },
+  "Blog": {
+    "meta": {
+      "title": "Blog en gidsen",
+      "description": "Gidsen en nieuws over pakketten versturen in Europa."
+    },
+    "eyebrow": "Blog",
+    "title": "Blog en gidsen",
+    "intro": "Praktische gidsen over verzenden door heel Europa.",
+    "readingTime": "{minutes} min lezen",
+    "guidesTitle": "Hulpgidsen"
+  },
+  "LegalNotice": {
+    "meta": {
+      "title": "Colofon",
+      "description": "Bedrijfsgegevens volgens § 5 DDG."
+    },
+    "title": "Colofon",
+    "sections": {
+      "provider": {
+        "title": "Dienstverlener",
+        "text": "Dire Transport wordt geëxploiteerd door [CLIENT: legal company name], [CLIENT: company address]."
+      },
+      "contact": {
+        "title": "Contact",
+        "text": "Telefoon: [CLIENT: phone number] · E-mail: [CLIENT: contact email]"
+      },
+      "register": {
+        "title": "Inschrijving in het register",
+        "text": "Ingeschreven in het handelsregister van de rechtbank [CLIENT: register court] onder [CLIENT: register number]. Directeur: [CLIENT: managing director]."
+      },
+      "vat": {
+        "title": "Btw-nummer",
+        "text": "Btw-identificatienummer volgens § 27a UStG: [CLIENT: VAT ID]"
+      },
+      "responsible": {
+        "title": "Verantwoordelijk voor de inhoud",
+        "text": "Verantwoordelijk voor de inhoud (§ 18 lid 2 MStV): [CLIENT: name], adres als hierboven."
+      },
+      "disputes": {
+        "title": "Geschillenbeslechting voor consumenten",
+        "text": "Wij zijn niet bereid en niet verplicht deel te nemen aan geschillenbeslechting bij een consumentengeschillencommissie (§ 36 VSBG). Heeft u een klacht, neem dan eerst contact op met onze klantenservice."
+      },
+      "images": {
+        "title": "Beeldverantwoording",
+        "text": "Foto's en illustraties op deze website zijn gemaakt voor Dire Transport. Screenshots van het klantaccount tonen onze eigen software met demogegevens."
+      }
+    }
+  },
+  "Privacy": {
+    "meta": {
+      "title": "Privacybeleid",
+      "description": "Hoe we je persoonsgegevens verwerken."
+    },
+    "title": "Privacybeleid",
+    "sections": {
+      "controller": {
+        "title": "Verwerkingsverantwoordelijke",
+        "text": "Verwerkingsverantwoordelijke voor uw persoonsgegevens is [CLIENT: legal company name], [CLIENT: company address], e-mail: [CLIENT: privacy email]."
+      },
+      "data": {
+        "title": "Welke gegevens we verwerken",
+        "text": "Wij verwerken de gegevens die u ons geeft (naam, adressen, e-mail, telefoon, zendinggegevens, betaalstatus) en technische gegevens voor een veilige werking van de website (IP-adres, browser, tijdstip). Wij gebruiken geen advertentietrackers."
+      },
+      "booking": {
+        "title": "Boekingen",
+        "text": "Wij gebruiken uw boekingsgegevens om de zending uit te voeren, de factuur op te stellen en u over de status te informeren (art. 6 lid 1 sub b AVG). Gegevens van afzender en ontvanger worden gedeeld met de vervoerder."
+      },
+      "account": {
+        "title": "Automatisch account aanmaken",
+        "text": "Als u een klantaccount heeft, bewaren wij uw profiel, adressen, zendingen en facturen zodat u ze altijd kunt inzien. Onder 'Privacy en gegevens' kunt u uw gegevens downloaden of verwijderen."
+      },
+      "contact": {
+        "title": "Contactformulier",
+        "text": "Als u contact met ons opneemt, gebruiken wij uw gegevens alleen om uw vraag te beantwoorden (art. 6 lid 1 sub b en f AVG) en verwijderen wij ze zodra ze niet meer nodig zijn."
+      },
+      "storage": {
+        "title": "Opslag in je browser",
+        "text": "Wij gebruiken alleen cookies en lokale opslag die nodig zijn voor de werking van de website, zoals taal, thema en inlogsessie. Optionele cookies plaatsen wij alleen met uw toestemming, die u altijd kunt wijzigen onder 'Cookie-instellingen'."
+      },
+      "processors": {
+        "title": "Verwerkers (allemaal in de EU)",
+        "text": "Wij werken met dienstverleners die gegevens namens ons verwerken op basis van een verwerkersovereenkomst: hosting, e-mailverzending, betalingen en de vervoerders. Gegevens blijven waar mogelijk binnen de EU."
+      },
+      "retention": {
+        "title": "Bewaartermijnen",
+        "text": "Wij bewaren uw gegevens alleen zolang nodig voor de genoemde doelen. Facturen en boekhouding bewaren wij gedurende de termijnen van het Duitse fiscale en handelsrecht (tot 10 jaar)."
+      },
+      "rights": {
+        "title": "Je rechten",
+        "text": "U heeft recht op inzage, rectificatie, wissing en beperking van de verwerking, op overdraagbaarheid en op bezwaar. Berust de verwerking op toestemming, dan kunt u die altijd intrekken."
+      },
+      "complaints": {
+        "title": "Recht om een klacht in te dienen",
+        "text": "U kunt een klacht indienen bij een toezichthoudende autoriteit, met name in het EU-land waar u woont of waar de vermeende inbreuk plaatsvond."
+      }
+    }
+  },
+  "Terms": {
+    "meta": {
+      "title": "Algemene voorwaarden",
+      "description": "Algemene voorwaarden voor koeriersdiensten."
+    },
+    "title": "Algemene voorwaarden",
+    "sections": {
+      "scope": {
+        "title": "Toepassingsgebied",
+        "text": "Deze voorwaarden gelden voor alle koeriers- en transportdiensten die via Dire Transport bij [CLIENT: legal company name] worden geboekt, voor consumenten en bedrijven. Afwijkende voorwaarden van de klant gelden alleen met onze schriftelijke instemming."
+      },
+      "contract": {
+        "title": "Totstandkoming van de overeenkomst",
+        "text": "De overeenkomst komt tot stand wanneer u de boeking afrondt met 'Bestellen met betalingsverplichting' en wij deze per e-mail bevestigen. Vóór het boeken kunt u uw gegevens bij elke stap corrigeren."
+      },
+      "prices": {
+        "title": "Prijzen en betaling",
+        "text": "De prijs die vóór de betaling wordt getoond geldt, inclusief btw en alle toeslagen. Wijken gewicht of afmetingen af van de boeking, dan kunnen wij het verschil volgens de geldende prijslijst berekenen en informeren wij u vooraf."
+      },
+      "pickup": {
+        "title": "Ophalen en bezorgen",
+        "text": "Zorg dat het pakket op de afgesproken datum verpakt, gelabeld en klaar staat op het ophaaladres. Is het niet klaar of is er niemand, dan kan een nieuwe poging kosten met zich meebrengen of de boeking worden geannuleerd."
+      },
+      "liability": {
+        "title": "Aansprakelijkheid",
+        "text": "Wij zijn aansprakelijk voor verlies of beschadiging van de zending van ophalen tot bezorging tot € 500 per zending, of tot de verzekerde waarde bij extra verzekering. Aansprakelijkheid voor opzet, grove nalatigheid en letsel is onbeperkt."
+      },
+      "law": {
+        "title": "Toepasselijk recht",
+        "text": "Het Duitse recht is van toepassing, met uitsluiting van het Weens Koopverdrag. Voor consumenten blijven dwingende beschermingsregels van hun woonland gelden. Voor bedrijven is de bevoegde rechter die van onze vestigingsplaats."
+      }
+    }
+  },
+  "AccessibilityStatement": {
+    "meta": {
+      "title": "Toegankelijkheidsverklaring",
+      "description": "Hoe toegankelijk deze website is en hoe je feedback geeft."
+    },
+    "title": "Toegankelijkheidsverklaring",
+    "sections": {
+      "status": {
+        "title": "Nalevingsstatus",
+        "text": "We hebben deze website ontworpen en getest volgens WCAG 2.2 niveau AA, inclusief toetsenbordgebruik, schermlezers, zoomen tot 400% en beperkte beweging. Een onafhankelijke audit is nog niet gedaan; het resultaat publiceren we hier."
+      },
+      "limitations": {
+        "title": "Bekende beperkingen",
+        "text": "Sommige oranje knoppen, links en kleine oranje teksten hebben een kleurcontrast onder de WCAG 2.2 AA-eis voor tekst van normale grootte (4,5:1). We bekijken dit samen met onze merkkleuren."
+      },
+      "feedback": {
+        "title": "Feedback en contact",
+        "text": "Werkt er iets op deze website niet voor u? Laat het ons weten via het contactformulier en beschrijf de pagina en het probleem. We antwoorden u per e-mail."
+      },
+      "enforcement": {
+        "title": "Handhavingsprocedure",
+        "text": "Bent u niet tevreden met ons antwoord, dan kunt u contact opnemen met de markttoezichthouder van de Duitse deelstaten voor de toegankelijkheid van producten en diensten (MLBF) in Maagdenburg."
+      }
+    }
+  },
+  "Cancellation": {
+    "meta": {
+      "title": "Herroepingsrecht",
+      "description": "Je herroepingsrecht als consument."
+    },
+    "title": "Herroepingsrecht",
+    "sections": {
+      "right": {
+        "title": "Herroepingsrecht",
+        "text": "Als consument kunt u deze overeenkomst binnen 14 dagen zonder opgave van redenen herroepen. De termijn begint op de dag van het sluiten van de overeenkomst. Laat het ons ([CLIENT: legal company name], [CLIENT: company address], e-mail: [CLIENT: contact email]) weten met een duidelijke verklaring, bijvoorbeeld per e-mail of met het formulier hieronder."
+      },
+      "consequences": {
+        "title": "Gevolgen van de herroeping",
+        "text": "Als u herroept, betalen wij alle ontvangen betalingen onverwijld en uiterlijk binnen 14 dagen na ontvangst van uw herroeping terug, via hetzelfde betaalmiddel. U betaalt hiervoor geen kosten."
+      },
+      "earlyStart": {
+        "title": "Vroegtijdig begin van de dienst",
+        "text": "Heeft u gevraagd de dienst vóór het einde van de termijn te starten, dan betaalt u bij herroeping een evenredig bedrag voor het reeds uitgevoerde deel. Het herroepingsrecht vervalt zodra wij de dienst op uw uitdrukkelijke verzoek volledig hebben uitgevoerd."
+      },
+      "modelForm": {
+        "title": "Modelformulier voor herroeping",
+        "text": "Modelformulier voor herroeping: Aan [CLIENT: legal company name], [CLIENT: company address], [CLIENT: contact email]. Hierbij herroep ik de overeenkomst voor de volgende dienst: … Besteld op: … Naam: … Adres: … Datum: … (Handtekening alleen op papier.)"
+      }
+    }
+  },
+  "CookieSettings": {
+    "meta": {
+      "title": "Cookie-instellingen",
+      "description": "Welke gegevens deze website in je browser opslaat."
+    },
+    "title": "Cookie-instellingen",
+    "sections": {
+      "summary": {
+        "title": "Samenvatting",
+        "text": "This website sets no cookies and uses no tracking or analytics. It only stores what is strictly necessary for the functions you use, directly in your browser."
+      },
+      "storage": {
+        "title": "Wat we opslaan",
+        "text": "The table above lists every item. Nothing is sent to third parties."
+      },
+      "consent": {
+        "title": "Toestemming",
+        "text": "Because only strictly necessary storage is used, no consent is required. If that changes, you'll be asked first and can reject as easily as accept."
+      }
+    },
+    "tableTitle": "Browser storage used by this website",
+    "columns": {
+      "name": "Name",
+      "type": "Type",
+      "purpose": "Purpose"
+    },
+    "purposes": {
+      "booking": "Keeps your booking details while you book (deleted when you close the tab).",
+      "confirmation": "Shows your booking confirmation (deleted when you close the tab).",
+      "theme": "Remembers the light/dark theme you chose."
+    }
+  },
+  "Legal": {
+    "lastUpdated": "Laatst bijgewerkt: {date}",
+    "lawyerNotice": "Concepttekst: deze pagina wordt nagekeken door onze juridisch adviseur.",
+    "toc": "Inhoud",
+    "withdrawal": {
+      "title": "Withdraw online",
+      "intro": "Use this form to withdraw from your contract. We'll confirm receipt by email.",
+      "name": "Full name",
+      "email": "Email",
+      "address": "Address",
+      "order": "Booking or tracking number",
+      "orderHint": "You'll find it in your confirmation email.",
+      "orderedOn": "Booked on",
+      "statement": "I hereby withdraw from the contract I concluded for the service named above.",
+      "submit": "Send withdrawal",
+      "successTitle": "Withdrawal received",
+      "successText": "We've received your withdrawal and will confirm it to {email}.",
+      "errors": {
+        "nameRequired": "Enter your name.",
+        "emailInvalid": "Enter a valid email address, for example name@example.com.",
+        "addressRequired": "Enter your address.",
+        "orderRequired": "Enter the booking or tracking number.",
+        "dateRequired": "Choose the booking date."
+      }
+    }
+  },
+  "Newsletter": {
+    "home": "Back to the homepage",
+    "confirmed": {
+      "title": "Subscription confirmed",
+      "text": "Thank you. You'll now receive our news and offers. You can unsubscribe at any time."
+    },
+    "unsubscribed": {
+      "title": "You're unsubscribed",
+      "text": "You won't receive any more news or offers from us."
+    },
+    "expired": {
+      "title": "This link has expired",
+      "text": "The link is invalid or has expired. Please request a new one."
+    }
+  },
+  "Dashboard": {
+    "tracker": {
+      "title": "Track & trace",
+      "meta": "Actuele status van een lopende zending",
+      "number": "Trackingnummer",
+      "details": "Zendingdetails bekijken",
+      "from": "Van",
+      "to": "Naar",
+      "steps": "Voortgang van de zending",
+      "stepDone": "afgerond",
+      "stepCurrent": "huidige stap",
+      "stepUpcoming": "nog niet bereikt"
+    }
+  },
+  "TabStats": {
+    "vsLastMonth": "t.o.v. vorige maand",
+    "shipments": {
+      "total": "Alle zendingen",
+      "totalSub": "Geboekt met dit account",
+      "active": "Onderweg",
+      "activeSub": "Geboekt, opgehaald of onderweg",
+      "delivered": "Bezorgd",
+      "deliveredSub": "{percent} van alle zendingen",
+      "problems": "Aandacht nodig",
+      "problemsSub": "{count, plural, =0 {Geen bezorgproblemen} one {# bezorgprobleem} other {# bezorgproblemen}}"
+    },
+    "invoices": {
+      "month": "Deze maand gefactureerd",
+      "open": "Openstaand bedrag",
+      "openSub": "{count, plural, =0 {Niets te betalen} one {# factuur te betalen} other {# facturen te betalen}}",
+      "paid": "Betaalde facturen",
+      "paidSub": "{amount} in totaal",
+      "average": "Gemiddelde factuur",
+      "averageSub": "{count, plural, one {Over # factuur} other {Over # facturen}}"
+    },
+    "addresses": {
+      "recipients": "Ontvangers",
+      "recipientsSub": "Mensen naar wie u verstuurde",
+      "countries": "Bestemmingslanden",
+      "countriesSub": "Landen waarnaar u verstuurde",
+      "top": "Populairste bestemming",
+      "topSub": "{count, plural, one {# zending} other {# zendingen}}",
+      "origins": "Ophaalsteden",
+      "originsSub": "Waar uw pakketten vertrekken"
+    },
+    "paymentMethods": {
+      "saved": "Opgeslagen methoden",
+      "savedSub": "{count, plural, one {# bruikbaar} other {# bruikbaar}}",
+      "default": "Standaardmethode",
+      "defaultSub": "Vooraf geselecteerd bij afrekenen",
+      "none": "Geen",
+      "attention": "Actie nodig",
+      "attentionSub": "Verlopen of verloopt binnen 60 dagen",
+      "stored": "Kaartnummers die wij bewaren",
+      "storedValue": "Geen",
+      "storedSub": "Bewaard door onze betaalprovider"
+    },
+    "profile": {
+      "shipments": "Geboekte zendingen",
+      "spent": "Totaal besteed",
+      "spentSub": "Alle zendingen, incl. btw",
+      "language": "Taal van e-mails",
+      "languageSub": "Voor bevestigingen en updates",
+      "type": "Accounttype",
+      "private": "Particulier",
+      "business": "Zakelijk"
+    },
+    "privacy": {
+      "shipments": "Opgeslagen zendingen",
+      "invoices": "Opgeslagen facturen",
+      "addresses": "Opgeslagen adressen",
+      "oldest": "Oudste gegeven",
+      "sub": "Opgenomen in uw gegevensexport"
+    },
+    "business": {
+      "month": "Zendingen deze maand",
+      "spent": "Besteed deze maand",
+      "express": "Aandeel express",
+      "expressSub": "Van alle zendingen"
+    },
+    "orders": {
+      "total": "Alle orders",
+      "totalSub": "In het systeem",
+      "active": "Actieve orders",
+      "delivered": "Bezorgpercentage",
+      "deliveredSub": "{count, plural, one {# order bezorgd} other {# orders bezorgd}}",
+      "problems": "Problemen"
+    },
+    "customers": {
+      "total": "Klanten",
+      "totalSub": "Met minstens één order",
+      "business": "Zakelijke klanten",
+      "businessSub": "{percent} van de klanten",
+      "average": "Gemiddelde besteding",
+      "averageSub": "Per klant, totaal",
+      "blocked": "Geblokkeerd",
+      "blockedSub": "Kunnen niet bestellen"
+    },
+    "pricing": {
+      "brackets": "Gewichtsklassen",
+      "bracketsSub": "Tot {kg} kg",
+      "surcharges": "Actieve toeslagen",
+      "surchargesSub": "Van {count} ingesteld",
+      "vat": "Btw-tarief",
+      "vatSub": "Inbegrepen in elke getoonde prijs",
+      "base": "Laagste basisprijs",
+      "baseSub": "Kleinste gewichtsklasse"
+    },
+    "content": {
+      "languages": "Talen",
+      "languagesSub": "Website, e-mails en app",
+      "services": "Diensten",
+      "servicesSub": "Dienstpagina's",
+      "destinations": "Bestemmingen",
+      "destinationsSub": "Landpagina's",
+      "types": "Contenttypes",
+      "typesSub": "Beheerd in het CMS"
+    },
+    "reports": {
+      "bookings": "Boekingen, 8 weken",
+      "revenue": "Omzet, 8 weken",
+      "weekly": "Boekingen per week",
+      "weeklySub": "Gemiddelde over 8 weken",
+      "aov": "Gemiddelde orderwaarde",
+      "aovSub": "Incl. btw"
+    },
+    "users": {
+      "staff": "Medewerkeraccounts",
+      "staffSub": "Met toegang tot dit paneel",
+      "roles": "Rollen in gebruik",
+      "rolesSub": "Van {count} rollen",
+      "active": "Actief deze week",
+      "activeSub": "Ingelogd in de afgelopen 7 dagen",
+      "owners": "Eigenaren",
+      "ownersSub": "Volledige toegang, incl. facturatie"
+    },
+    "settings": {
+      "features": "Functies aan",
+      "featuresSub": "Van {count} schakelaars"
+    },
+    "audit": {
+      "events": "Gelogde gebeurtenissen",
+      "eventsSub": "Alleen-lezen, bewaard door de backend",
+      "recent": "Laatste 24 uur",
+      "recentSub": "Vóór de nieuwste gebeurtenis",
+      "actors": "Personen",
+      "actorsSub": "Medewerkers met wijzigingen",
+      "top": "Meest voorkomende actie"
+    }
+  },
+  "Placeholders": {
+    "name": "bijv. Jan Jansen",
+    "company": "bijv. Voorbeeld B.V.",
+    "label": "bijv. Kantoor, Mama, Magazijn",
+    "street": "bijv. Dorpsstraat 12",
+    "postcode": "bijv. 1012 AB",
+    "city": "bijv. Amsterdam",
+    "email": "naam@voorbeeld.nl",
+    "colleagueEmail": "collega@voorbeeld.nl",
+    "phone": "bijv. +31 20 123 4567",
+    "password": "Voer uw wachtwoord in",
+    "currentPassword": "Uw huidige wachtwoord",
+    "newPassword": "Kies een sterk wachtwoord",
+    "confirmPassword": "Herhaal het nieuwe wachtwoord",
+    "code": "6-cijferige code",
+    "trackingNumber": "bijv. DT1A2B3C4D",
+    "trackingNumbers": "bijv. DT1A2B3C4D, DT77777777",
+    "weightKg": "bijv. 2,5",
+    "sizeCm": "bijv. 40",
+    "contents": "bijv. 2 boeken en een trui",
+    "amount": "bijv. 50,00",
+    "tariffCode": "bijv. 4901 10 00",
+    "vatId": "bijv. NL123456789B01",
+    "poReference": "bijv. PO-2026-001",
+    "leitwegId": "bijv. 04011000-12345-67",
+    "message": "Vertel ons waarmee we kunnen helpen…",
+    "fullAddress": "Straat, postcode, plaats, land",
+    "internalNote": "Voeg een interne notitie toe voor het team…",
+    "appStoreUrl": "https://apps.apple.com/…",
+    "playUrl": "https://play.google.com/…",
+    "price": "0,00"
+  },
+  "Visuals": {
+    "monthlyInvoice": "Maandfactuur",
+    "month": "November",
+    "combined": "{count} zendingen · 1 factuur",
+    "roles": {
+      "owner": "Eigenaar",
+      "admin": "Admin",
+      "finance": "Financiën"
+    },
+    "invite": "Collega uitnodigen",
+    "vatId": "Btw-nummer",
+    "valid": "Geldig · VIES",
+    "email": "E-mail",
+    "continueGuest": "Doorgaan als gast",
+    "price": {
+      "base": "Basisprijs",
+      "surcharges": "Toeslagen",
+      "vat": "Btw",
+      "total": "Totaal"
+    },
+    "steps": {
+      "booked": "Geboekt",
+      "transit": "Onderweg",
+      "delivered": "Bezorgd"
+    }
+  }
+}

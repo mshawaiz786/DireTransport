@@ -1,0 +1,98 @@
+import localFont from "next/font/local";
+
+/**
+ * Inter v4 (SIL Open Font License), self-hosted from /src/assets/fonts.
+ * Variable font with weight (100–900) and optical-size axes: large headings
+ * automatically use Inter's tighter "Display" design (font-optical-sizing: auto).
+ * Never load fonts from Google's servers (PROJECT_BRIEF §9.2).
+ *
+ * Each script subset is its own @font-face with a unicode-range, all sharing
+ * the family name "Inter". Browsers only download a subset when the page
+ * actually uses those characters. Only Latin (used on every page) is preloaded.
+ */
+//
+// next/font requires literal options (no shared variables or spreads), hence the repetition.
+
+export const interLatin = localFont({
+  display: "swap",
+  weight: "100 900",
+  adjustFontFallback: false,
+  src: "../assets/fonts/inter-latin-opsz-normal.woff2",
+  preload: true,
+  declarations: [
+    { prop: "font-family", value: "Inter" },
+    {
+      prop: "unicode-range",
+      value:
+        "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+    },
+  ],
+});
+
+// Polish, Czech, Romanian, etc.
+export const interLatinExt = localFont({
+  display: "swap",
+  weight: "100 900",
+  adjustFontFallback: false,
+  src: "../assets/fonts/inter-latin-ext-opsz-normal.woff2",
+  preload: false,
+  declarations: [
+    { prop: "font-family", value: "Inter" },
+    {
+      prop: "unicode-range",
+      value:
+        "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+    },
+  ],
+});
+
+export const interGreek = localFont({
+  display: "swap",
+  weight: "100 900",
+  adjustFontFallback: false,
+  src: "../assets/fonts/inter-greek-opsz-normal.woff2",
+  preload: false,
+  declarations: [
+    { prop: "font-family", value: "Inter" },
+    { prop: "unicode-range", value: "U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF" },
+  ],
+});
+
+// Bulgarian and other Cyrillic-script languages (Phase 2).
+export const interCyrillic = localFont({
+  display: "swap",
+  weight: "100 900",
+  adjustFontFallback: false,
+  src: "../assets/fonts/inter-cyrillic-opsz-normal.woff2",
+  preload: false,
+  declarations: [
+    { prop: "font-family", value: "Inter" },
+    { prop: "unicode-range", value: "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116" },
+  ],
+});
+
+export const interCyrillicExt = localFont({
+  display: "swap",
+  weight: "100 900",
+  adjustFontFallback: false,
+  src: "../assets/fonts/inter-cyrillic-ext-opsz-normal.woff2",
+  preload: false,
+  declarations: [
+    { prop: "font-family", value: "Inter" },
+    { prop: "unicode-range", value: "U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F" },
+  ],
+});
+
+/**
+ * Apply to <html> so every subset's @font-face is included.
+ * All faces share the family name "Inter" (set via `declarations`), which is what
+ * --font-sans in globals.css uses. next/font's generated class/variable names refer
+ * to per-subset names, so don't use `.variable` for font-family.
+ */
+export const fontClassNames = [
+  interLatin.className,
+  interLatinExt.className,
+  interGreek.className,
+  interCyrillic.className,
+  interCyrillicExt.className,
+].join(" ");
